@@ -1,0 +1,706 @@
+{
+  "slug": "seo-course-in-chandigarh",
+  "section": "courses",
+  "kind": "course",
+  "sourceFile": "courses/SEO-Course-in-Chandigarh.html",
+  "meta": {
+    "title": "SEO Course in Chandigarh | Best SEO Training Institute - Rank Up Digitaly",
+    "description": "Join the best SEO Course in Chandigarh at Rank Up Digitaly. Learn On-Page SEO, Off-Page SEO, Technical SEO, Keyword Research, Local SEO, Google Search Console, SEO Audits, and real-world ranking strategies with practical training.",
+    "keywords": "SEO Course in Chandigarh, Best SEO Course in Chandigarh, SEO Training Institute Chandigarh, Advanced SEO Course Chandigarh, Learn SEO in Chandigarh, SEO Classes in Chandigarh, Technical SEO Training, On Page SEO Course, Off Page SEO Course, Local SEO Training Chandigarh, Professional SEO Course, Search Engine Optimization Course",
+    "ogTitle": "SEO Course in Chandigarh | Rank Up Digitaly",
+    "ogDescription": "Learn SEO with practical training at Rank Up Digitaly. Master On-Page SEO, Off-Page SEO, Technical SEO, Keyword Research, Local SEO, SEO Tools, and website ranking strategies through live projects and hands-on learning."
+  },
+  "hero": {
+    "badge": "⭐ SEO Course in Chandigarh with AI Tools",
+    "title": "SEO Course in Chandigarh",
+    "subtitle": "Build professional SEO skills with the <strong>SEO Course in Chandigarh</strong> at Rank Up Digitaly. Learn On-Page SEO, Off-Page SEO, Technical SEO, Keyword Research, Local SEO, SEO Audits, Google Search Console, and ranking strategies through practical implementation, real websites, and industry-focused training.",
+    "features": [
+      "Beginner to Advanced SEO Training",
+      "100% Practical SEO Implementation",
+      "Free Demo Class Available",
+      "On-Page, Off-Page & Technical SEO",
+      "Live SEO Projects & Website Ranking",
+      "Certification & Career Guidance"
+    ],
+    "ctas": [
+      "Start Free Demo Class →",
+      "Download SEO Course Curriculum"
+    ],
+    "stats": [
+      {
+        "value": "2000+",
+        "label": "Students Trained"
+      },
+      {
+        "value": "95%",
+        "label": "Practical SEO Focus"
+      },
+      {
+        "value": "100%",
+        "label": "Project-Based Learning"
+      },
+      {
+        "value": "4.9★",
+        "label": "Student Rating"
+      }
+    ],
+    "mediaText": "Watch SEO Course Demo (2 min)",
+    "cards": [
+      {
+        "title": "Advanced SEO Training",
+        "text": "Rank Websites on Google"
+      },
+      {
+        "title": "Keyword Research & Audits",
+        "text": "Improve Search Visibility"
+      },
+      {
+        "title": "Local & Technical SEO",
+        "text": "Practical SEO Implementation"
+      }
+    ]
+  },
+  "problem": {
+    "badge": "The Reality Check",
+    "title": "Struggling to Rank Websites on Google?<br>Learn Practical Skills with the SEO Course in Chandigarh.",
+    "subtitle": "Many students watch random SEO videos but still fail to rank websites or generate real traffic. At Rank Up Digitaly, our <strong>SEO Course in Chandigarh</strong> focuses on practical implementation, live SEO projects, keyword research, Technical SEO, On-Page SEO, Off-Page SEO, and real-world ranking strategies used in the digital industry.",
+    "problemTitle": "The Problem",
+    "problems": [
+      {
+        "title": "Watching Tutorials Without Practical SEO Skills",
+        "text": "Many students consume endless SEO content but cannot rank websites independently."
+      },
+      {
+        "title": "Confusion in Technical & On-Page SEO",
+        "text": "Beginners often struggle with keyword research, indexing, website audits, optimization, and SEO structure."
+      },
+      {
+        "title": "No Real Website Ranking Experience",
+        "text": "Many courses focus only on theory instead of practical SEO implementation on live websites."
+      },
+      {
+        "title": "Outdated SEO Strategies",
+        "text": "Students often learn old SEO methods instead of modern ranking strategies and search engine updates."
+      },
+      {
+        "title": "Lack of Practical Portfolio & Client Skills",
+        "text": "Many learners complete SEO courses without live project experience, audit practice, or real client optimization knowledge."
+      }
+    ],
+    "solutionTitle": "Our Solution",
+    "solutions": [
+      {
+        "title": "Complete SEO Training",
+        "text": "Learn SEO from beginner to advanced level with structured and practical SEO training."
+      },
+      {
+        "title": "Practical On-Page & Technical SEO Learning",
+        "text": "Master keyword research, website optimization, SEO audits, indexing, content strategy, and search visibility improvement."
+      },
+      {
+        "title": "Live SEO Project Experience",
+        "text": "Work on real websites, optimize pages, and implement ranking strategies with practical SEO execution."
+      },
+      {
+        "title": "Modern SEO Workflow & Tools",
+        "text": "Learn Google Search Console, SEO analysis, competitor research, Local SEO, and performance tracking techniques."
+      },
+      {
+        "title": "Career-Focused SEO Training",
+        "text": "Build strong SEO skills and prepare for freelancing, internships, digital marketing jobs, and client projects."
+      }
+    ],
+    "stats": [
+      {
+        "value": "2000+",
+        "label": "Students Trained"
+      },
+      {
+        "value": "95%",
+        "label": "Practical SEO Focus"
+      },
+      {
+        "value": "100%",
+        "label": "Project-Based Learning"
+      },
+      {
+        "value": "4.9★",
+        "label": "Student Rating"
+      }
+    ],
+    "cta": {
+      "label": "Join the SEO Course in Chandigarh →",
+      "text": "Learn practical SEO with live projects, website optimization training, and real ranking strategies at Rank Up Digitaly."
+    }
+  },
+  "highlights": {
+    "badge": "What You'll Master",
+    "title": "What Makes This the Best SEO Course in Chandigarh",
+    "subtitle": "Everything you need to become a professional SEO expert with practical training, website optimization strategies, keyword research, Technical SEO, Local SEO, content optimization, and real-world SEO project experience.",
+    "cards": [
+      {
+        "title": "Complete SEO Training",
+        "text": "Learn SEO from beginner to advanced level including search engine optimization, website structure, ranking strategies, and practical SEO implementation.",
+        "tag": "SEO Mastery"
+      },
+      {
+        "title": "Keyword Research & On-Page SEO",
+        "text": "Master keyword research, title optimization, content structure, meta tags, internal linking, and search intent optimization techniques.",
+        "tag": "Ranking Strategies"
+      },
+      {
+        "title": "Technical SEO & Website Audits",
+        "text": "Learn indexing, crawling, SEO audits, website speed optimization, sitemap setup, and technical issue fixing for better rankings.",
+        "tag": "Technical SEO"
+      },
+      {
+        "title": "Local SEO Optimization",
+        "text": "Optimize local business visibility using Google Business Profile, local keywords, map ranking strategies, and location-based SEO techniques.",
+        "tag": "Local Ranking"
+      },
+      {
+        "title": "Modern SEO Workflow",
+        "text": "Learn Google Search Console, competitor analysis, SEO tracking, optimization workflows, and modern search engine practices.",
+        "tag": "Industry Ready"
+      },
+      {
+        "title": "Career-Focused SEO Training",
+        "text": "Develop practical SEO skills required for digital marketing jobs, freelancing, internships, and real client SEO projects.",
+        "tag": "Career Focused"
+      },
+      {
+        "title": "Daily Practical SEO Sessions",
+        "text": "Practice real SEO implementation daily with live websites, optimization exercises, and ranking-focused practical sessions.",
+        "tag": "Hands-On Learning"
+      },
+      {
+        "title": "Certification & Live Project Experience",
+        "text": "Build practical SEO experience with real projects and receive a professional course completion certificate.",
+        "tag": "Professional Growth"
+      }
+    ],
+    "stats": [
+      {
+        "value": "2000+",
+        "label": "Students Trained"
+      },
+      {
+        "value": "95%",
+        "label": "Practical SEO Focus"
+      },
+      {
+        "value": "100%",
+        "label": "Project-Based Learning"
+      },
+      {
+        "value": "4.9★",
+        "label": "Student Rating"
+      }
+    ]
+  },
+  "why": {
+    "badge": "Why Rank Up Digitaly",
+    "title": "Why We Offer the Best SEO Course in Chandigarh",
+    "subtitle": "Our SEO Course in Chandigarh focuses on practical SEO implementation, modern ranking strategies, live website optimization, and industry-focused SEO training for real-world growth.",
+    "cards": [
+      {
+        "title": "Industry-Experienced SEO Trainers",
+        "text": "Learn SEO from experienced professionals who simplify complex concepts like Technical SEO, keyword research, audits, and ranking strategies."
+      },
+      {
+        "title": "Structured SEO Curriculum",
+        "text": "Our SEO training program is designed step-by-step to help students master search engine optimization properly."
+      },
+      {
+        "title": "Complete SEO Support & Mentorship",
+        "text": "Get doubt-solving sessions, website optimization guidance, and personalized mentorship throughout your SEO learning journey."
+      },
+      {
+        "title": "Daily Practical SEO Practice",
+        "text": "Practice SEO regularly with live website optimization sessions that improve real-world ranking confidence."
+      },
+      {
+        "title": "Small Batch Interactive Learning",
+        "text": "Smaller batch sizes ensure better interaction, personal attention, and deeper SEO understanding."
+      },
+      {
+        "title": "Trusted by Future SEO Professionals",
+        "text": "Thousands of students have improved their SEO and digital marketing skills through our SEO Course in Chandigarh."
+      }
+    ],
+    "impact": {
+      "title": "Our Impact",
+      "text": "Helping students become confident SEO professionals with practical SEO training and live website optimization experience",
+      "stats": [
+        {
+          "value": "2000+",
+          "label": "Students Trained"
+        },
+        {
+          "value": "95%",
+          "label": "Practical SEO Focus"
+        },
+        {
+          "value": "100%",
+          "label": "Project-Based Learning"
+        },
+        {
+          "value": "4.9★",
+          "label": "Student Rating"
+        }
+      ],
+      "ratingTitle": "⭐ Rated Among the Best SEO Courses in Chandigarh",
+      "ratingText": "Based on feedback from students learning SEO, website optimization, keyword research, and ranking strategies."
+    }
+  },
+  "curriculum": {
+    "badge": "Detailed Curriculum",
+    "title": "Complete SEO Course Curriculum in Chandigarh",
+    "subtitle": "A complete step-by-step SEO training program designed for students who want to master search engine optimization, keyword research, Technical SEO, website audits, content optimization, Local SEO, and practical ranking strategies.",
+    "tabs": [
+      {
+        "name": "SEO Fundamentals",
+        "modules": [
+          {
+            "number": "1",
+            "title": "Introduction to SEO",
+            "topics": [
+              "How Search Engines Work",
+              "SEO Fundamentals",
+              "Google Ranking Basics",
+              "Search Intent Understanding"
+            ],
+            "tag": "SEO Basics"
+          },
+          {
+            "number": "2",
+            "title": "Keyword Research & On-Page SEO",
+            "topics": [
+              "Keyword Research Techniques",
+              "Title & Meta Optimization",
+              "Content Optimization",
+              "Internal Linking Strategies"
+            ],
+            "tag": "On-Page SEO"
+          },
+          {
+            "number": "3",
+            "title": "Technical SEO Fundamentals",
+            "topics": [
+              "Website Crawling & Indexing",
+              "XML Sitemap Setup",
+              "Robots.txt Optimization",
+              "Website Speed Basics"
+            ],
+            "tag": "Technical SEO"
+          }
+        ]
+      },
+      {
+        "name": "Advanced SEO Training",
+        "modules": [
+          {
+            "number": "1",
+            "title": "Advanced Technical SEO",
+            "topics": [
+              "Core Web Vitals",
+              "Schema Markup Basics",
+              "SEO Audit Techniques",
+              "Mobile SEO Optimization"
+            ],
+            "tag": "Advanced SEO"
+          },
+          {
+            "number": "2",
+            "title": "Off-Page SEO & Link Building",
+            "topics": [
+              "Backlink Building Strategies",
+              "Guest Posting Techniques",
+              "Authority Building",
+              "Competitor Analysis"
+            ],
+            "tag": "Off-Page SEO"
+          },
+          {
+            "number": "3",
+            "title": "SEO Tools & Analytics",
+            "topics": [
+              "Google Search Console",
+              "Google Analytics Basics",
+              "SEO Performance Tracking",
+              "Website Audit Tools"
+            ],
+            "tag": "SEO Tools"
+          }
+        ]
+      },
+      {
+        "name": "Live SEO Projects",
+        "modules": [
+          {
+            "number": "1",
+            "title": "Local SEO Optimization",
+            "topics": [
+              "Google Business Profile Setup",
+              "Local Keyword Optimization",
+              "Map Ranking Strategies",
+              "Location-Based SEO"
+            ],
+            "tag": "Local SEO"
+          },
+          {
+            "number": "2",
+            "title": "Live Website Optimization",
+            "topics": [
+              "Real Website SEO Audits",
+              "On-Page Optimization Practice",
+              "Technical Issue Fixing",
+              "SEO Performance Improvements"
+            ],
+            "tag": "Practical SEO"
+          },
+          {
+            "number": "3",
+            "title": "Real SEO Projects & Portfolio",
+            "topics": [
+              "Live SEO Projects",
+              "Ranking Strategy Implementation",
+              "SEO Portfolio Development",
+              "Industry-Level Optimization"
+            ],
+            "tag": "Real Projects"
+          }
+        ]
+      }
+    ],
+    "cta": {
+      "label": "Download Full SEO Course Curriculum →",
+      "text": "Get complete details of our SEO Course in Chandigarh, including Technical SEO, keyword research, website optimization, and live SEO project training."
+    }
+  },
+  "benefits": {
+    "badge": "Rank Up Digitaly Advantage",
+    "title": "SEO Course in Chandigarh<br><span>Practical SEO Training Benefits</span>",
+    "subtitle": "Learn keyword research, Technical SEO, website optimization, Local SEO, and ranking strategies with the <strong>SEO Course in Chandigarh</strong> through practical implementation, live SEO projects, and industry-focused training.",
+    "cards": [
+      {
+        "icon": "search",
+        "title": "Complete SEO Training",
+        "text": "Learn SEO from beginner to advanced level with structured and practical SEO learning."
+      },
+      {
+        "icon": "chart-line",
+        "title": "Keyword Research & SEO Strategy",
+        "text": "Master keyword research, competitor analysis, search intent, and modern SEO ranking strategies."
+      },
+      {
+        "icon": "sitemap",
+        "title": "Technical SEO Optimization",
+        "text": "Learn indexing, crawling, sitemap optimization, website audits, and technical SEO workflows."
+      },
+      {
+        "icon": "globe",
+        "title": "Local SEO & Website Ranking",
+        "text": "Learn Local SEO strategies, Google Business Profile optimization, and practical website ranking techniques."
+      },
+      {
+        "icon": "laptop-code",
+        "title": "100% Practical SEO Training",
+        "text": "Work on real websites daily with practical SEO sessions and live optimization practice."
+      },
+      {
+        "icon": "user-graduate",
+        "title": "Beginner-Friendly SEO Learning",
+        "text": "Learn SEO step-by-step with simple explanations and guided practical implementation."
+      },
+      {
+        "icon": "users",
+        "title": "Small Batch Interactive Sessions",
+        "text": "Smaller batches ensure better interaction, mentorship, and personal SEO attention."
+      },
+      {
+        "icon": "certificate",
+        "title": "Certification & Live Projects",
+        "text": "Build practical SEO experience and receive a recognized SEO course certificate."
+      },
+      {
+        "icon": "comments",
+        "title": "Complete SEO Support",
+        "text": "Get full SEO guidance, doubt-solving sessions, and mentorship throughout your SEO learning journey."
+      },
+      {
+        "icon": "tasks",
+        "title": "Live SEO Assignments",
+        "text": "Practice search engine optimization with real-world assignments and practical SEO implementation tasks."
+      },
+      {
+        "icon": "briefcase",
+        "title": "Career-Focused SEO Training",
+        "text": "Prepare for SEO jobs, freelancing, internships, and digital marketing opportunities."
+      }
+    ],
+    "steps": {
+      "badge": "your journey",
+      "title": "Your SEO Learning Journey in 4 Steps",
+      "text": "At <strong>Rank Up Digitaly</strong>, we guide you step-by-step toward becoming an SEO professional.",
+      "items": [
+        {
+          "title": "Learn SEO Fundamentals",
+          "text": "Start with search engine basics, keyword research, and website optimization fundamentals."
+        },
+        {
+          "title": "Master Advanced SEO",
+          "text": "Learn Technical SEO, On-Page SEO, Off-Page SEO, and Local SEO strategies."
+        },
+        {
+          "title": "Work on Live SEO Projects",
+          "text": "Optimize real websites, perform audits, and implement practical ranking strategies."
+        },
+        {
+          "title": "Launch Your SEO Career",
+          "text": "Build your portfolio, improve SEO confidence, and prepare for freelancing and digital marketing opportunities."
+        }
+      ],
+      "trust": "Trusted by future SEO professionals • <strong>Rank Up Digitaly</strong>"
+    },
+    "footer": "<strong>Rank Up Digitaly</strong> — SEO Course in Chandigarh • Practical SEO Training • Live Projects • Website Ranking Skills"
+  },
+  "group": {
+    "badge": "Rank Up Digitaly Exclusive",
+    "title": "SEO Course in Chandigarh<br><span>Learn Practical SEO Together</span>",
+    "discountTitle": "Join with Friends & Unlock Special Group Discounts",
+    "discountText": "Join our <strong> SEO Course in Chandigarh </strong> with three or more students and get exclusive group discounts. Learn keyword research, Technical SEO, website optimization, Local SEO, and live SEO project implementation together while saving more.",
+    "discountCta": "GET GROUP DISCOUNT",
+    "skillsTitle": "Skills You Will Gain with Our SEO Course in Chandigarh",
+    "skillsBadge": "Practical SEO Training Program",
+    "skills": [
+      {
+        "icon": "search",
+        "name": "Search Engine Optimization",
+        "text": "Learn practical website ranking strategies"
+      },
+      {
+        "icon": "chart-line",
+        "name": "Keyword Research",
+        "text": "Find high-ranking SEO keywords"
+      },
+      {
+        "icon": "file-alt",
+        "name": "On-Page SEO",
+        "text": "Optimize content and website structure"
+      },
+      {
+        "icon": "code",
+        "name": "Technical SEO",
+        "text": "Improve indexing and website performance"
+      },
+      {
+        "icon": "link",
+        "name": "Off-Page SEO",
+        "text": "Build authority with backlink strategies"
+      },
+      {
+        "icon": "map-marker-alt",
+        "name": "Local SEO Optimization",
+        "text": "Rank businesses in local search results"
+      },
+      {
+        "icon": "chart-pie",
+        "name": "SEO Analytics & Tracking",
+        "text": "Monitor rankings and traffic performance"
+      },
+      {
+        "icon": "tools",
+        "name": "SEO Tools Mastery",
+        "text": "Use professional SEO analysis tools"
+      },
+      {
+        "icon": "globe",
+        "name": "Website SEO Audits",
+        "text": "Analyze and improve website SEO health"
+      },
+      {
+        "icon": "laptop-code",
+        "name": "Live SEO Projects",
+        "text": "Work on practical website optimization"
+      },
+      {
+        "icon": "lightbulb",
+        "name": "SEO Problem Solving",
+        "text": "Improve optimization and ranking strategies"
+      },
+      {
+        "icon": "briefcase",
+        "name": "Career-Ready SEO Skills",
+        "text": "Prepare for SEO and digital marketing jobs"
+      }
+    ],
+    "requestCta": "REQUEST FOR A FREE DEMO CLASS",
+    "requestText": "Limited seats available • Next SEO batch starts soon — reserve your spot now at Rank Up Digitaly",
+    "footer": "<strong>Rank Up Digitaly</strong> — transform your future with the SEO Course in Chandigarh"
+  },
+  "faq": {
+    "badge": "got questions?",
+    "title": "Frequently Asked <span>Questions</span>",
+    "items": [
+      {
+        "q": "Do I need any experience to join this SEO course?",
+        "a": "No, our SEO Course in Chandigarh is beginner-friendly. We start with SEO fundamentals and gradually move toward advanced website optimization strategies."
+      },
+      {
+        "q": "What will I learn in this SEO training program?",
+        "a": "You will learn keyword research, On-Page SEO, Off-Page SEO, Technical SEO, Local SEO, SEO audits, Google Search Console, and practical website ranking techniques."
+      },
+      {
+        "q": "Why is this considered one of the best SEO courses in Chandigarh?",
+        "a": "Our training focuses on practical SEO implementation, live website optimization, ranking strategies, and modern SEO workflows with complete mentorship support."
+      },
+      {
+        "q": "Will I work on live SEO projects during the training?",
+        "a": "Yes, students work on real SEO projects including website audits, content optimization, Local SEO, and practical ranking improvement strategies."
+      },
+      {
+        "q": "Can I start freelancing after completing this SEO course?",
+        "a": "Yes, this course helps students build practical SEO skills required for freelancing, internships, digital marketing jobs, and client SEO projects."
+      },
+      {
+        "q": "Do you provide certification after course completion?",
+        "a": "Yes, students receive a recognized SEO course completion certificate along with practical SEO project guidance."
+      },
+      {
+        "q": "Is this SEO course practical or theory-based?",
+        "a": "Our SEO training is highly practical, focused on live website optimization, keyword research, audits, and ranking implementation."
+      },
+      {
+        "q": "Do you provide online and offline SEO classes in Chandigarh?",
+        "a": "Yes, we provide both classroom and online SEO training for flexible learning and practical implementation."
+      },
+      {
+        "q": "Is a free demo class available before joining?",
+        "a": "Yes, students can attend a free demo class to understand our SEO teaching style and practical workflow."
+      },
+      {
+        "q": "Will you help with career guidance and client projects?",
+        "a": "Yes, we help students improve SEO confidence, build practical experience, and prepare for freelancing and SEO career opportunities."
+      }
+    ],
+    "info": [
+      {
+        "title": "Related Digital Marketing Skills",
+        "tags": [
+          "Keyword Research",
+          "Technical SEO",
+          "Local SEO",
+          "SEO Training",
+          "Website Optimization"
+        ],
+        "links": []
+      },
+      {
+        "title": "Important SEO Skills",
+        "tags": [
+          "On-Page SEO",
+          "Off-Page SEO",
+          "SEO Audits",
+          "Google Search Console",
+          "SEO Analytics"
+        ],
+        "links": [],
+        "text": "Learn practical SEO skills required for website ranking, traffic growth, and professional digital marketing careers."
+      },
+      {
+        "title": "SEO Learning Topics",
+        "tags": [],
+        "links": [
+          "Search Engine Optimization",
+          "Keyword Research",
+          "Technical SEO",
+          "Website Optimization",
+          "Local SEO"
+        ]
+      }
+    ],
+    "help": "Still have questions? Talk to our SEO course advisor"
+  },
+  "contact": {
+    "badge": "GET IN TOUCH",
+    "title": "SEO Course in Chandigarh",
+    "titleSub": "Start Your SEO Career Today",
+    "paragraphs": [
+      "Looking for the <strong>Best SEO Course in Chandigarh</strong>? At <strong>Rank Up Digitaly</strong>, we provide practical SEO training focused on keyword research, On-Page SEO, Off-Page SEO, Technical SEO, Local SEO, SEO audits, and live website ranking projects.",
+      "Join <strong>2000+ students</strong> learning search engine optimization through our practical SEO training program. Rank real websites, build ranking case studies, and prepare for SEO jobs and freelancing with expert mentorship."
+    ],
+    "tags": [
+      "Best SEO Course in Chandigarh",
+      "SEO Training Institute Chandigarh",
+      "Technical SEO Training",
+      "Local SEO Course Chandigarh",
+      "On-Page & Off-Page SEO Course",
+      "Digital Marketing & SEO Course"
+    ],
+    "info": [
+      {
+        "icon": "phone-alt",
+        "title": "Call Us",
+        "lines": [
+          "+91 62846 86544"
+        ]
+      },
+      {
+        "icon": "envelope",
+        "title": "Email Us",
+        "lines": [
+          "rankupdigitaly@gmail.com",
+          "info@rankupdigitaly.com"
+        ]
+      },
+      {
+        "icon": "map-marker-alt",
+        "title": "Visit Us",
+        "lines": [
+          "SCO 78, near Sohana Gurudwara",
+          "Mohali-Chandigarh"
+        ]
+      },
+      {
+        "icon": "clock",
+        "title": "Working Hours",
+        "lines": [
+          "Mon - Sat: 9:00 AM - 8:00 PM",
+          "Sunday: 10:00 AM - 4:00 PM"
+        ]
+      }
+    ],
+    "trust": [
+      "Practical SEO Training",
+      "Live Website Ranking Projects",
+      "Technical & Local SEO",
+      "2000+ Students Trained"
+    ],
+    "form": {
+      "title": "Get Free SEO Course Counseling",
+      "text": "Fill the form and our team will contact you shortly",
+      "courses": [
+        "SEO Course",
+        "Advanced SEO Course",
+        "Local SEO Course",
+        "Digital Marketing Course"
+      ],
+      "consent": "I agree to receive calls/WhatsApp messages regarding my SEO course inquiry",
+      "submit": "Request Free Callback",
+      "secure": "Your information is 100% secure.",
+      "successTitle": "Thank You!",
+      "successText": "Our SEO course advisor will contact you shortly."
+    },
+    "location": {
+      "title": "Visit Our Chandigarh Center",
+      "text": "Learn SEO and website ranking in a practical learning environment",
+      "lines": [
+        "SCO 78, near Sohana Gurudwara, Mohali-Chandigarh",
+        "20 mins from Railway Station",
+        "10 mins from Bus Stand"
+      ]
+    }
+  },
+  "tagline": "⚡ Rank Up Digitaly — Elevate Your Digital Presence ⚡"
+}

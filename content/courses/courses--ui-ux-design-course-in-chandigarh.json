@@ -1,0 +1,706 @@
+{
+  "slug": "ui-ux-design-course-in-chandigarh",
+  "section": "courses",
+  "kind": "course",
+  "sourceFile": "courses/UI-UX-Design-Course-in-Chandigarh.html",
+  "meta": {
+    "title": "UI UX Design Course in Chandigarh | Best UI UX Training Institute - Rank Up Digitaly",
+    "description": "Join the best UI UX Design Course in Chandigarh at Rank Up Digitaly. Learn UI Design, UX Design, Figma, Wireframing, Prototyping, User Research, Responsive Design, and real-world design skills with practical training and live projects.",
+    "keywords": "UI UX Design Course in Chandigarh, Best UI UX Design Course in Chandigarh, UI UX Training Institute Chandigarh, Figma Course in Chandigarh, UI Design Course, UX Design Training, User Interface Design Course, User Experience Design Course, Graphic and UI UX Design Course, UI UX Classes Chandigarh, UI UX Designer Training, Best UI UX Institute in Chandigarh",
+    "ogTitle": "UI UX Design Course in Chandigarh | Rank Up Digitaly",
+    "ogDescription": "Learn UI UX Design with practical training at Rank Up Digitaly. Master Figma, Wireframing, Prototyping, User Research, Responsive Design, and real-world UI UX project creation with expert mentorship."
+  },
+  "hero": {
+    "badge": "⭐ UI UX Design Course in Chandigarh with AI Tools",
+    "title": "UI UX Design Course in Chandigarh",
+    "subtitle": "Become a professional UI UX designer with the <strong>UI UX Design Course in Chandigarh</strong> at Rank Up Digitaly. Learn UI Design, UX Design, Wireframing, Prototyping, Figma, User Research, Responsive Design, and real-world design workflows through practical training, live projects, and industry-focused learning.",
+    "features": [
+      "Beginner to Advanced UI UX Training",
+      "100% Practical Design Learning",
+      "Free Demo Class Available",
+      "Figma, Wireframing & Prototyping",
+      "Live Projects & Portfolio Building",
+      "Certification & Career Guidance"
+    ],
+    "ctas": [
+      "Start Free Demo Class →",
+      "Download UI UX Course Curriculum"
+    ],
+    "stats": [
+      {
+        "value": "2000+",
+        "label": "Students Trained"
+      },
+      {
+        "value": "95%",
+        "label": "Practical Design Focus"
+      },
+      {
+        "value": "100%",
+        "label": "Project-Based Learning"
+      },
+      {
+        "value": "4.9★",
+        "label": "Student Rating"
+      }
+    ],
+    "mediaText": "Watch UI UX Design Course Demo (2 min)",
+    "cards": [
+      {
+        "title": "UI Design Training",
+        "text": "Create Modern User Interfaces"
+      },
+      {
+        "title": "Wireframing & Prototyping",
+        "text": "Build Smart User Experiences"
+      },
+      {
+        "title": "Responsive App Design",
+        "text": "Design Mobile & Web Interfaces"
+      }
+    ]
+  },
+  "problem": {
+    "badge": "The Reality Check",
+    "title": "Struggling to Learn UI UX Design?<br>Build Real Design Skills with the UI UX Design Course in Chandigarh.",
+    "subtitle": "Many students watch random UI UX tutorials but still fail to create professional designs or real user experiences. At Rank Up Digitaly, our <strong>UI UX Design Course in Chandigarh</strong> focuses on practical design workflows, live projects, Figma training, wireframing, prototyping, and industry-focused UI UX learning.",
+    "problemTitle": "The Problem",
+    "problems": [
+      {
+        "title": "Watching Tutorials Without Real Design Skills",
+        "text": "Many students watch endless UI UX tutorials but cannot design projects independently."
+      },
+      {
+        "title": "Confusion in UX Process & Design Thinking",
+        "text": "Beginners often struggle with wireframing, user flow creation, prototyping, and interface structure."
+      },
+      {
+        "title": "No Real UI UX Project Experience",
+        "text": "Many courses focus only on theory instead of practical UI UX project creation and real workflows."
+      },
+      {
+        "title": "Outdated Design Methods",
+        "text": "Students often learn outdated design practices instead of modern UI UX workflows and responsive design systems."
+      },
+      {
+        "title": "Lack of Portfolio & Client-Ready Skills",
+        "text": "Many learners complete UI UX courses without live projects, case studies, or portfolio development experience."
+      }
+    ],
+    "solutionTitle": "Our Solution",
+    "solutions": [
+      {
+        "title": "Complete UI UX Design Training",
+        "text": "Learn UI UX Design from beginner to advanced level with structured practical training."
+      },
+      {
+        "title": "Practical Figma & Prototyping Learning",
+        "text": "Master Figma, wireframing, responsive layouts, prototyping, and user-centered design workflows."
+      },
+      {
+        "title": "Live UI UX Project Development",
+        "text": "Design mobile apps, websites, dashboards, and user interfaces through practical projects."
+      },
+      {
+        "title": "Modern UI UX Workflow",
+        "text": "Learn design systems, responsive layouts, user experience strategy, and modern interface design techniques."
+      },
+      {
+        "title": "Career-Focused UI UX Training",
+        "text": "Build a strong design portfolio and prepare for internships, freelancing, and UI UX designer opportunities."
+      }
+    ],
+    "stats": [
+      {
+        "value": "2000+",
+        "label": "Students Trained"
+      },
+      {
+        "value": "95%",
+        "label": "Practical Design Focus"
+      },
+      {
+        "value": "100%",
+        "label": "Project-Based Learning"
+      },
+      {
+        "value": "4.9★",
+        "label": "Student Rating"
+      }
+    ],
+    "cta": {
+      "label": "Join the UI UX Design Course in Chandigarh →",
+      "text": "Learn UI UX Design with live projects, practical design training, and real-world user interface workflows at Rank Up Digitaly."
+    }
+  },
+  "highlights": {
+    "badge": "What You'll Master",
+    "title": "What Makes This the Best UI UX Design Course in Chandigarh",
+    "subtitle": "Everything you need to become a professional UI UX designer with practical design training, wireframing, prototyping, responsive interface creation, user research, and real-world UI UX project experience.",
+    "cards": [
+      {
+        "title": "UI Design Fundamentals",
+        "text": "Learn modern UI Design principles including layouts, typography, color theory, spacing, and professional interface creation.",
+        "tag": "UI Design"
+      },
+      {
+        "title": "Wireframing & User Flow Design",
+        "text": "Master wireframing, user journey mapping, navigation structure, and intuitive user experience planning.",
+        "tag": "UX Strategy"
+      },
+      {
+        "title": "Responsive UI UX Design",
+        "text": "Learn responsive design techniques for websites, mobile apps, dashboards, and cross-device user experiences.",
+        "tag": "Responsive Design"
+      },
+      {
+        "title": "Figma & Prototyping",
+        "text": "Build interactive prototypes, design systems, components, and professional UI UX projects using Figma.",
+        "tag": "Figma Mastery"
+      },
+      {
+        "title": "Modern UI UX Workflow",
+        "text": "Learn user-centered design processes, design thinking, usability concepts, and modern UI UX workflows used in the industry.",
+        "tag": "Industry Ready"
+      },
+      {
+        "title": "Career-Focused UI UX Training",
+        "text": "Develop practical design skills required for UI UX designer jobs, internships, and freelance design projects.",
+        "tag": "Career Focused"
+      },
+      {
+        "title": "Daily Practical Design Sessions",
+        "text": "Practice UI UX Design daily with hands-on design exercises to improve creativity, design thinking, and project confidence.",
+        "tag": "Hands-On Learning"
+      },
+      {
+        "title": "Certification & Portfolio Development",
+        "text": "Build a professional UI UX portfolio with live projects and receive a recognized course completion certificate.",
+        "tag": "Professional Growth"
+      }
+    ],
+    "stats": [
+      {
+        "value": "2000+",
+        "label": "Students Trained"
+      },
+      {
+        "value": "95%",
+        "label": "Practical Design Focus"
+      },
+      {
+        "value": "100%",
+        "label": "Project-Based Learning"
+      },
+      {
+        "value": "4.9★",
+        "label": "Student Rating"
+      }
+    ]
+  },
+  "why": {
+    "badge": "Why Rank Up Digitaly",
+    "title": "Why We Offer the Best UI UX Design Course in Chandigarh",
+    "subtitle": "Our UI UX Design Course in Chandigarh focuses on practical design learning, modern UI UX workflows, live project creation, and industry-ready UI UX designer training.",
+    "cards": [
+      {
+        "title": "Industry-Experienced UI UX Trainers",
+        "text": "Learn UI UX Design from experienced designers who simplify complex concepts like wireframing, prototyping, responsive layouts, and user experience strategy."
+      },
+      {
+        "title": "Structured UI UX Curriculum",
+        "text": "Our UI UX training program is designed step-by-step to help students master professional design workflows properly."
+      },
+      {
+        "title": "Complete Design Support & Mentorship",
+        "text": "Get doubt-solving sessions, design project guidance, and personalized mentorship throughout your UI UX learning journey."
+      },
+      {
+        "title": "Daily Practical Design Practice",
+        "text": "Practice UI UX Design regularly with live design sessions that improve creativity and real-world project confidence."
+      },
+      {
+        "title": "Small Batch Interactive Learning",
+        "text": "Smaller batch sizes ensure better interaction, personal attention, and deeper UI UX understanding."
+      },
+      {
+        "title": "Trusted by Future UI UX Designers",
+        "text": "Thousands of students have improved their UI UX design skills through our UI UX Design Course in Chandigarh."
+      }
+    ],
+    "impact": {
+      "title": "Our Impact",
+      "text": "Helping students become confident UI UX designers with practical design training and live project experience",
+      "stats": [
+        {
+          "value": "2000+",
+          "label": "Students Trained"
+        },
+        {
+          "value": "95%",
+          "label": "Practical Design Focus"
+        },
+        {
+          "value": "100%",
+          "label": "Project-Based Learning"
+        },
+        {
+          "value": "4.9★",
+          "label": "Student Rating"
+        }
+      ],
+      "ratingTitle": "⭐ Rated Among the Best UI UX Design Courses in Chandigarh",
+      "ratingText": "Based on feedback from students learning UI UX Design, Figma, wireframing, prototyping, and responsive design workflows."
+    }
+  },
+  "curriculum": {
+    "badge": "Detailed Curriculum",
+    "title": "Complete UI UX Design Course Curriculum in Chandigarh",
+    "subtitle": "A complete step-by-step UI UX Design training program designed for students who want to master user interface design, user experience strategy, wireframing, prototyping, responsive layouts, and modern design workflows with practical project learning.",
+    "tabs": [
+      {
+        "name": "Design Fundamentals",
+        "modules": [
+          {
+            "number": "1",
+            "title": "UI Design Fundamentals",
+            "topics": [
+              "Color Theory & Typography",
+              "Spacing & Layout Principles",
+              "Visual Hierarchy",
+              "Modern Interface Design"
+            ],
+            "tag": "UI Basics"
+          },
+          {
+            "number": "2",
+            "title": "UX Design & User Research",
+            "topics": [
+              "User Research Basics",
+              "User Flow Creation",
+              "Design Thinking Process",
+              "Understanding User Behavior"
+            ],
+            "tag": "UX Strategy"
+          },
+          {
+            "number": "3",
+            "title": "Design Workflow & Tools",
+            "topics": [
+              "Figma Interface Setup",
+              "Design File Management",
+              "Components & Assets",
+              "Professional Workflow"
+            ],
+            "tag": "Workflow"
+          }
+        ]
+      },
+      {
+        "name": "UI UX Design Training",
+        "modules": [
+          {
+            "number": "1",
+            "title": "Wireframing & UI Layouts",
+            "topics": [
+              "Low & High Fidelity Wireframes",
+              "Responsive Layout Design",
+              "Grid Systems",
+              "User-Centered Layouts"
+            ],
+            "tag": "Wireframing"
+          },
+          {
+            "number": "2",
+            "title": "Figma & Interactive Prototyping",
+            "topics": [
+              "Interactive Prototypes",
+              "Auto Layout in Figma",
+              "Components & Variants",
+              "Clickable Design Flows"
+            ],
+            "tag": "Figma Design"
+          },
+          {
+            "number": "3",
+            "title": "Mobile App & Website Design",
+            "topics": [
+              "Mobile UI Design",
+              "Website Interface Design",
+              "Dashboard UI Creation",
+              "Responsive Design Systems"
+            ],
+            "tag": "Real Interfaces"
+          }
+        ]
+      },
+      {
+        "name": "Advanced Projects & Workflow",
+        "modules": [
+          {
+            "number": "1",
+            "title": "Advanced UI UX Workflow",
+            "topics": [
+              "Design Systems",
+              "Usability Principles",
+              "Accessibility Basics",
+              "Professional Design Standards"
+            ],
+            "tag": "Advanced UI UX"
+          },
+          {
+            "number": "2",
+            "title": "Portfolio & Case Study Creation",
+            "topics": [
+              "Portfolio Design",
+              "UI UX Case Studies",
+              "Presentation Techniques",
+              "Professional Project Showcase"
+            ],
+            "tag": "Portfolio Building"
+          },
+          {
+            "number": "3",
+            "title": "Live UI UX Projects",
+            "topics": [
+              "Mobile App Design Projects",
+              "Website UI Projects",
+              "Dashboard Interface Design",
+              "Industry-Level UI UX Workflows"
+            ],
+            "tag": "Real Projects"
+          }
+        ]
+      }
+    ],
+    "cta": {
+      "label": "Download Full UI UX Design Course Curriculum →",
+      "text": "Get complete details of our UI UX Design Course in Chandigarh, including Figma, wireframing, responsive design, and live UI UX project training."
+    }
+  },
+  "benefits": {
+    "badge": "Rank Up Digitaly Advantage",
+    "title": "UI UX Design Course in Chandigarh<br><span>Practical UI UX Design Training Benefits</span>",
+    "subtitle": "Learn UI Design, UX Design, wireframing, prototyping, Figma, and responsive interface creation with the <strong>UI UX Design Course in Chandigarh</strong> through practical training, live projects, and industry-focused design learning.",
+    "cards": [
+      {
+        "icon": "palette",
+        "title": "Complete UI UX Design Training",
+        "text": "Learn UI UX Design from beginner to advanced level with structured practical design learning."
+      },
+      {
+        "icon": "pen-ruler",
+        "title": "Modern UI Design Principles",
+        "text": "Master typography, spacing, color theory, layouts, and modern interface design concepts."
+      },
+      {
+        "icon": "object-group",
+        "title": "Wireframing & Prototyping",
+        "text": "Learn user flows, wireframes, prototypes, and interactive design workflows using Figma."
+      },
+      {
+        "icon": "mobile-screen",
+        "title": "Responsive App & Website Design",
+        "text": "Create responsive interfaces, mobile app designs, and user-friendly website layouts."
+      },
+      {
+        "icon": "laptop-code",
+        "title": "100% Practical Design Training",
+        "text": "Build design projects daily with practical UI UX sessions and live interface design practice."
+      },
+      {
+        "icon": "user-graduate",
+        "title": "Beginner-Friendly UI UX Learning",
+        "text": "Learn UI UX Design step-by-step with easy explanations and guided practical learning."
+      },
+      {
+        "icon": "users",
+        "title": "Small Batch Interactive Sessions",
+        "text": "Smaller batches ensure better design interaction, mentorship, and personalized creative guidance."
+      },
+      {
+        "icon": "certificate",
+        "title": "Certification & Portfolio Building",
+        "text": "Build a professional UI UX portfolio and receive a recognized UI UX course certificate."
+      },
+      {
+        "icon": "comments",
+        "title": "Complete Design Support",
+        "text": "Get full design guidance, doubt-solving sessions, and mentorship throughout your UI UX learning journey."
+      },
+      {
+        "icon": "tasks",
+        "title": "Live UI UX Assignments",
+        "text": "Practice UI UX Design with real-world assignments and practical interface design tasks."
+      },
+      {
+        "icon": "briefcase",
+        "title": "Career-Focused UI UX Training",
+        "text": "Prepare for UI UX designer jobs, internships, and freelance design opportunities."
+      }
+    ],
+    "steps": {
+      "badge": "your journey",
+      "title": "Your UI UX Design Learning Journey in 4 Steps",
+      "text": "At <strong>Rank Up Digitaly</strong>, we guide you step-by-step toward becoming a professional UI UX designer.",
+      "items": [
+        {
+          "title": "Learn UI UX Fundamentals",
+          "text": "Start with UI Design basics, typography, layouts, and user experience principles."
+        },
+        {
+          "title": "Master Figma & Prototyping",
+          "text": "Learn wireframing, prototypes, responsive layouts, and interactive design workflows."
+        },
+        {
+          "title": "Build Live UI UX Projects",
+          "text": "Create real-world mobile apps, website interfaces, and professional design projects."
+        },
+        {
+          "title": "Launch Your UI UX Career",
+          "text": "Build your portfolio, improve design confidence, and prepare for UI UX designer opportunities."
+        }
+      ],
+      "trust": "Trusted by future UI UX designers • <strong>Rank Up Digitaly</strong>"
+    },
+    "footer": "<strong>Rank Up Digitaly</strong> — UI UX Design Course in Chandigarh • Practical Design Training • Live Projects • Creative Learning"
+  },
+  "group": {
+    "badge": "Rank Up Digitaly Exclusive",
+    "title": "UI UX Design Course in Chandigarh<br><span>Learn UI UX Design Together</span>",
+    "discountTitle": "Join with Friends & Unlock Special Group Discounts",
+    "discountText": "Join our <strong> UI UX Design Course in Chandigarh </strong> with three or more students and get exclusive group discounts. Learn UI Design, UX Design, wireframing, prototyping, Figma, and live design project creation together while saving more.",
+    "discountCta": "GET GROUP DISCOUNT",
+    "skillsTitle": "Skills You Will Gain with Our UI UX Design Course in Chandigarh",
+    "skillsBadge": "Practical UI UX Design Training Program",
+    "skills": [
+      {
+        "icon": "palette",
+        "name": "UI Design",
+        "text": "Create modern user interfaces"
+      },
+      {
+        "icon": "users-viewfinder",
+        "name": "UX Design",
+        "text": "Build smooth user experiences"
+      },
+      {
+        "icon": "object-group",
+        "name": "Wireframing",
+        "text": "Plan structured interface layouts"
+      },
+      {
+        "icon": "diagram-project",
+        "name": "Interactive Prototyping",
+        "text": "Design clickable user flows"
+      },
+      {
+        "icon": "figma",
+        "name": "Figma Design Workflow",
+        "text": "Create professional design systems"
+      },
+      {
+        "icon": "mobile-screen",
+        "name": "Responsive UI Design",
+        "text": "Build mobile-friendly interfaces"
+      },
+      {
+        "icon": "magnifying-glass-chart",
+        "name": "User Research",
+        "text": "Understand user behavior & needs"
+      },
+      {
+        "icon": "layer-group",
+        "name": "Design Systems",
+        "text": "Build scalable UI components"
+      },
+      {
+        "icon": "globe",
+        "name": "Website & App Design",
+        "text": "Design modern digital interfaces"
+      },
+      {
+        "icon": "laptop-code",
+        "name": "Live UI UX Projects",
+        "text": "Build portfolio-ready design projects"
+      },
+      {
+        "icon": "lightbulb",
+        "name": "Creative Problem Solving",
+        "text": "Improve design thinking & usability"
+      },
+      {
+        "icon": "briefcase",
+        "name": "Career-Ready UI UX Skills",
+        "text": "Prepare for UI UX designer jobs"
+      }
+    ],
+    "requestCta": "REQUEST FOR A FREE DEMO CLASS",
+    "requestText": "Limited seats available • Next UI UX batch starts soon — reserve your spot now at Rank Up Digitaly",
+    "footer": "<strong>Rank Up Digitaly</strong> — transform your future with the UI UX Design Course in Chandigarh"
+  },
+  "faq": {
+    "badge": "got questions?",
+    "title": "Frequently Asked <span>Questions</span>",
+    "items": [
+      {
+        "q": "Do I need design experience to join this UI UX course?",
+        "a": "No, our UI UX Design Course in Chandigarh is beginner-friendly. We start with UI UX fundamentals and gradually move toward advanced interface design workflows."
+      },
+      {
+        "q": "What will I learn in this UI UX Design course?",
+        "a": "You will learn UI Design, UX Design, Figma, wireframing, prototyping, responsive layouts, user research, and live UI UX project creation."
+      },
+      {
+        "q": "Why is this considered one of the best UI UX Design courses in Chandigarh?",
+        "a": "Our training focuses on practical design learning, live projects, responsive UI creation, and modern UI UX workflows with complete mentorship support."
+      },
+      {
+        "q": "Will I build live projects during the UI UX training?",
+        "a": "Yes, students create real-world UI UX projects including mobile apps, website interfaces, dashboards, and portfolio-ready design case studies."
+      },
+      {
+        "q": "Can I become a UI UX designer after completing this course?",
+        "a": "Yes, this course helps students develop practical UI UX skills required for UI UX designer jobs, internships, and freelance opportunities."
+      },
+      {
+        "q": "Do you provide certification after course completion?",
+        "a": "Yes, students receive a recognized UI UX Design course completion certificate along with portfolio development guidance."
+      },
+      {
+        "q": "Is this UI UX course practical or theory-based?",
+        "a": "Our UI UX training is highly practical, focused on live design projects, wireframing, prototyping, and responsive interface creation."
+      },
+      {
+        "q": "Do you provide online and offline UI UX classes in Chandigarh?",
+        "a": "Yes, we provide both classroom and online UI UX Design training for flexible and practical learning."
+      },
+      {
+        "q": "Is a free demo class available before joining?",
+        "a": "Yes, students can attend a free demo class to understand our UI UX teaching style and practical workflow."
+      },
+      {
+        "q": "Will you help with portfolio building and career guidance?",
+        "a": "Yes, we help students build professional UI UX portfolios, improve design confidence, and prepare for UI UX designer opportunities."
+      }
+    ],
+    "info": [
+      {
+        "title": "Related Design Skills",
+        "tags": [
+          "UI Design",
+          "UX Design",
+          "Figma Training",
+          "Responsive Design",
+          "Wireframing"
+        ],
+        "links": []
+      },
+      {
+        "title": "Important UI UX Skills",
+        "tags": [
+          "Prototyping",
+          "User Research",
+          "Design Systems",
+          "Mobile UI Design",
+          "Interface Design"
+        ],
+        "links": [],
+        "text": "Learn practical UI UX Design skills required for modern digital products and professional design careers."
+      },
+      {
+        "title": "UI UX Learning Topics",
+        "tags": [],
+        "links": [
+          "UI Design",
+          "UX Design",
+          "Figma",
+          "Wireframing",
+          "Responsive Design"
+        ]
+      }
+    ],
+    "help": "Still have questions? Talk to our UI UX course advisor"
+  },
+  "contact": {
+    "badge": "GET IN TOUCH",
+    "title": "UI UX Design Course in Chandigarh",
+    "titleSub": "Start Your UI UX Design Journey Today",
+    "paragraphs": [
+      "Looking for the <strong>UI UX Design Course in Chandigarh</strong>? At <strong>Rank Up Digitaly</strong>, we provide practical UI UX training focused on UI Design, UX Design, wireframing, prototyping, responsive interface creation, and live design project development.",
+      "Join <strong>2000+ students</strong> learning UI UX Design through our practical design training program. Create modern website interfaces, mobile app designs, and portfolio-ready UI UX projects with expert mentorship."
+    ],
+    "tags": [
+      "UI UX Design Course in Chandigarh",
+      "Best UI UX Design Course",
+      "UI UX Training Institute",
+      "Figma Course in Chandigarh",
+      "UX Design Training",
+      "Responsive UI Design"
+    ],
+    "info": [
+      {
+        "icon": "phone-alt",
+        "title": "Call Us",
+        "lines": [
+          "+91 62846 86544"
+        ]
+      },
+      {
+        "icon": "envelope",
+        "title": "Email Us",
+        "lines": [
+          "rankupdigitaly@gmail.com",
+          "info@rankupdigitaly.com"
+        ]
+      },
+      {
+        "icon": "map-marker-alt",
+        "title": "Visit Us",
+        "lines": [
+          "SCO 78, near Sohana Gurudwara",
+          "Mohali-Chandigarh"
+        ]
+      },
+      {
+        "icon": "clock",
+        "title": "Working Hours",
+        "lines": [
+          "Mon - Sat: 9:00 AM - 8:00 PM",
+          "Sunday: 10:00 AM - 4:00 PM"
+        ]
+      }
+    ],
+    "trust": [
+      "Practical UI UX Training",
+      "Live Design Projects",
+      "Figma & Prototyping Training",
+      "2000+ Students Trained"
+    ],
+    "form": {
+      "title": "Get Free UI UX Course Counseling",
+      "text": "Fill the form and our team will contact you shortly",
+      "courses": [
+        "UI UX Design Course",
+        "Figma Course",
+        "UX Design Training",
+        "UI Design Course"
+      ],
+      "consent": "I agree to receive calls/WhatsApp messages regarding my UI UX course inquiry",
+      "submit": "Request Free Callback",
+      "secure": "Your information is 100% secure.",
+      "successTitle": "Thank You!",
+      "successText": "Our UI UX course advisor will contact you shortly."
+    },
+    "location": {
+      "title": "Visit Our Chandigarh Center",
+      "text": "Learn UI UX Design in a practical and creative learning environment",
+      "lines": [
+        "SCO 78, near Sohana Gurudwara, Mohali-Chandigarh",
+        "20 mins from Railway Station",
+        "10 mins from Bus Stand"
+      ]
+    }
+  },
+  "tagline": "⚡ Rank Up Digitaly — Elevate Your Digital Presence ⚡"
+}

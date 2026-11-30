@@ -1,0 +1,518 @@
+{
+  "meta": {
+    "title": "Web Development & Digital Marketing Company in Mohali | Chandigarh | Rank Up Digitaly",
+    "description": "Rank Up Digitaly provides professional web development and digital marketing services in Mohali and Chandigarh. We specialize in SEO, Google Ads, social media marketing, and high-performance website development.",
+    "keywords": "web development in Mohali, web development company Mohali, web development in Chandigarh, web development company Chandigarh, digital marketing in Mohali, digital marketing company Mohali, digital marketing in Chandigarh, digital marketing company Chandigarh, SEO services Mohali, Google Ads agency Chandigarh",
+    "ogTitle": "Web Development & Digital Marketing Company in Mohali & Chandigarh",
+    "ogDescription": "Professional web development and digital marketing services including SEO, Google Ads, and social media marketing.",
+    "robots": "index, follow",
+    "googleSiteVerification": "4yoKrxeDljU2KrjtVvwFrEJoBcj0vyej1q0PikE-4F"
+  },
+  "hero": {
+    "badge": "AI Powered Courses",
+    "title": "Digital Marketing &amp;<br>Full Stack Web Dev <span>with AI</span>",
+    "text": "Learn with live projects, real client campaigns, and industry tools. Build your portfolio and launch your career in tech.",
+    "features": [
+      "✔ 100% Job Assistance",
+      "✔ Portfolio Development",
+      "✔ Industry Tools Training"
+    ]
+  },
+  "whatWeDo": {
+    "title": "What We Do<br><span>redefine the future</span>",
+    "text": "We provide Digital marketing, web development, industry-ready training and services—all in one place. We help to grow your business and make students' futures in the IT sector.",
+    "cards": [
+      {
+        "icon": "bullhorn",
+        "title": "Digital Marketing Solutions",
+        "text": "We help businesses grow online with data-driven marketing strategies. From SEO to paid ads, we focus on generating real leads, traffic, and measurable results—not just impressions.",
+        "items": [
+          "SEO & Google Ranking",
+          "Social Media Marketing",
+          "Google & Meta Ads"
+        ]
+      },
+      {
+        "icon": "graduation-cap",
+        "title": "Job Ready Skills Development",
+        "text": "We provide practical training to students in digital marketing, web development, and real-world skills. Learn what actually matters in the industry and start building your career from day one.",
+        "items": [
+          "Digital Marketing Training with AI",
+          "Full-Stack Web Development",
+          "Freelancing Guidance"
+        ]
+      },
+      {
+        "icon": "code",
+        "title": "Web Development Services",
+        "text": "We design and develop modern, responsive websites that help businesses grow online. From landing pages to full websites, we focus on performance, user experience, and conversions.",
+        "items": [
+          "Responsive, Fast & SEO-Friendly Websites",
+          "E-commerce Website Development",
+          "Modern Responsive UI/UX Systems"
+        ]
+      }
+    ]
+  },
+  "skills": {
+    "title": "Master In-Demand<br><span>Digital Skills</span>",
+    "text": "Our programs are designed to help students build real-world skills and launch careers in technology. Learn modern development and marketing tools through hands-on projects, practical training, and industry-driven learning paths.",
+    "cards": [
+      {
+        "icon": "html5",
+        "title": "Frontend Development",
+        "subtitle": "Build modern and responsive websites",
+        "items": [
+          "HTML, CSS & JavaScript with Frameworks",
+          "Responsive, fast and SEO friendly UI & layouts",
+          "Project Based Training"
+        ],
+        "link": "View Curriculum"
+      },
+      {
+        "icon": "react",
+        "title": "MERN Stack Development",
+        "subtitle": "Become a full-stack web developer",
+        "items": [
+          "MongoDB, Express, React & Node",
+          "Develop full-stack projects",
+          "Industry Project System"
+        ],
+        "link": "View Curriculum"
+      },
+      {
+        "icon": "chart-line",
+        "title": "Digital Marketing",
+        "subtitle": "Grow brands and businesses online",
+        "items": [
+          "SEO, Paid Ads & Social Media",
+          "Analytics & lead generation",
+          "Live Campaign Training"
+        ],
+        "link": "View Curriculum"
+      }
+    ]
+  },
+  "technologies": {
+    "title": "Technologies &amp; Platforms<br><span>You Will Master</span>",
+    "text": "Our training programs are built around real industry tools used by developers and digital marketers worldwide.",
+    "cards": [
+      {
+        "icon": "node-js",
+        "title": "Node.js",
+        "text": "Build scalable backend APIs, real-time applications, and microservices with event-driven architecture.",
+        "items": [
+          "REST APIs & WebSockets",
+          "Express.js & NestJS",
+          "Microservices"
+        ]
+      },
+      {
+        "icon": "database",
+        "title": "MongoDB",
+        "text": "Master NoSQL database design, aggregation pipelines, and scalable data modeling.",
+        "items": [
+          "Aggregation Pipeline",
+          "MongoDB Atlas",
+          "Sharding & Indexing"
+        ]
+      },
+      {
+        "icon": "js",
+        "title": "JavaScript",
+        "text": "Deep dive into modern ES6+, asynchronous programming, closures, and design patterns.",
+        "items": [
+          "ES2024 Features",
+          "Promises & Async/Await",
+          "TypeScript Basics"
+        ]
+      },
+      {
+        "icon": "react",
+        "title": "React",
+        "text": "Build component-driven SPAs, manage state with Redux/Zustand, and leverage Next.js.",
+        "items": [
+          "Hooks & Context API",
+          "Next.js Framework",
+          "Tailwind CSS"
+        ]
+      },
+      {
+        "icon": "html5",
+        "title": "HTML5",
+        "text": "Semantic markup, accessibility standards, and modern web APIs for cross-platform excellence.",
+        "items": [
+          "Semantic SEO Structure",
+          "Canvas & SVG",
+          "Web Components"
+        ]
+      },
+      {
+        "icon": "chart-simple",
+        "title": "SEO",
+        "text": "Master on-page, off-page, and technical SEO to dominate search rankings.",
+        "items": [
+          "Google Analytics & Console",
+          "Keyword Strategy",
+          "Core Web Vitals"
+        ]
+      },
+      {
+        "icon": "google",
+        "title": "Google Ads",
+        "text": "Run high-conversion PPC campaigns, optimize bidding strategies, and master audience targeting.",
+        "items": [
+          "Search & Display Ads",
+          "Remarketing Campaigns",
+          "Performance Max"
+        ]
+      },
+      {
+        "icon": "css3-alt",
+        "title": "CSS & Frameworks",
+        "text": "Modern styling with Tailwind, Sass, and CSS-in-JS for pixel-perfect interfaces.",
+        "items": [
+          "Tailwind & Sass",
+          "Flexbox & Grid",
+          "Figma to Code"
+        ]
+      }
+    ],
+    "footer": "Industry-recognized certification • Hands-on projects • 24/7 mentor support"
+  },
+  "banner": {
+    "title": "<span>Let's Build</span> the Future of Technology Together",
+    "text": "At Rank Up Digitaly, we use modern tools and technologies for digital marketing, website development, and 100% practical training with placement support.",
+    "cta": "Talk to an Expert →",
+    "icons": [
+      "html5",
+      "css3-alt",
+      "js",
+      "react",
+      "node",
+      "python",
+      "php",
+      "laravel",
+      "git-alt",
+      "github",
+      "docker",
+      "aws",
+      "wordpress",
+      "figma",
+      "bootstrap",
+      "angular"
+    ]
+  },
+  "whyLearn": {
+    "title": "Why you should learn <span>Digital Skills?</span>",
+    "subtitle": "Best Web Development and Digital Marketing Training in Chandigarh",
+    "text": "There are so many web development training institutes out there in Mohali & Chandigarh. Here's why we outshine them all",
+    "cards": [
+      {
+        "icon": "briefcase",
+        "title": "<span>35,00,000+</span> Jobs Available",
+        "text": "Over 3.5 million jobs available only in India according to Indeed & other big portals.",
+        "tag": "high demand"
+      },
+      {
+        "icon": "graduation-cap",
+        "title": "No Degree Required",
+        "text": "If you have no degree, you can still join this training & become a web designer today. Skills over certificates.",
+        "tag": "barrier-free"
+      },
+      {
+        "icon": "database",
+        "title": "Rich Resources",
+        "text": "Premium design assets, code libraries, and mentorship. You will find many useful resources during your training.",
+        "tag": "join now"
+      },
+      {
+        "icon": "user-check",
+        "title": "Interview Preparation",
+        "text": "Mock interviews, resume building, portfolio review. We will prepare you thoroughly for interviews.",
+        "tag": "100% ready"
+      },
+      {
+        "icon": "laptop-house",
+        "title": "Freelancing Freedom",
+        "text": "After completing training, you can do freelancing and make money from home. Global clients, flexible hours.",
+        "tag": "earn from home"
+      },
+      {
+        "icon": "building",
+        "title": "Work At A Company",
+        "text": "Top placement assistance & corporate network. You can work at an IT company after completing training.",
+        "tag": "corporate career"
+      },
+      {
+        "icon": "chalkboard-user",
+        "title": "Start Your Own Business",
+        "text": "Become an entrepreneur, build agencies. You will be able to start your own web design business after training.",
+        "tag": "join now"
+      },
+      {
+        "icon": "lightbulb",
+        "title": "Room For Innovation",
+        "text": "AI tools, modern frameworks, creative thinking. You will learn many innovative things during training.",
+        "tag": "future-ready"
+      },
+      {
+        "icon": "face-grin-tongue-squint",
+        "title": "Excited Industry",
+        "text": "Dynamic, creative, ever-evolving. You will become a part of an exciting industry after completing your training.",
+        "tag": "join the vibe"
+      },
+      {
+        "icon": "chart-line",
+        "title": "Growing Industry",
+        "text": "25%+ year-over-year expansion. You will become a part of a rapidly growing industry.",
+        "tag": "limitless potential"
+      },
+      {
+        "icon": "medal",
+        "title": "Highly Demanded",
+        "text": "Every business needs a web presence — secure your future now in this high-demand field.",
+        "tag": "#1 most wanted"
+      },
+      {
+        "icon": "users-viewfinder",
+        "title": "Live Projects + Mentorship",
+        "text": "Real-world client projects & 1:1 mentorship from industry experts. Build a portfolio that stands out.",
+        "tag": "practical edge"
+      }
+    ],
+    "cta": {
+      "title": "Still confused? Let's talk!",
+      "text": "Your career transformation is one call away. Talk to our course advisors, attend a free demo, and experience the neon difference.",
+      "button": "CALL US NOW",
+      "note": "Limited seats for the upcoming batch | 24/7 career support"
+    },
+    "footer": "Trusted by 4500+ students • 98% placement assistance • Chandigarh & Mohali hub"
+  },
+  "benefits": {
+    "badge": "Rank Up Digitaly advantage",
+    "title": "Best Web Development Training in Chandigarh<br><span>Course Benefits</span>",
+    "subtitle": "Supercharge your career with industry-driven curriculum, live mentorship, and next-gen tools — only at Rank Up Digitaly.",
+    "cards": [
+      {
+        "icon": "code",
+        "title": "Basic & Advance Web Development",
+        "text": "From HTML/CSS to MERN stack, master both fundamentals and advanced frameworks."
+      },
+      {
+        "icon": "circle-check",
+        "title": "Assured Job",
+        "text": "Placement assistance with guaranteed interview opportunities. We don't just train — we get you hired."
+      },
+      {
+        "icon": "tv",
+        "title": "LED Screen Based Classes",
+        "text": "High-tech classrooms with interactive LED displays for immersive learning."
+      },
+      {
+        "icon": "laptop-code",
+        "title": "100% Practical Training",
+        "text": "No boring theory — build real projects, components, and full-stack apps from day one."
+      },
+      {
+        "icon": "flask",
+        "title": "2 Days Free Trials",
+        "text": "Experience our teaching style before you commit. Join free demo classes."
+      },
+      {
+        "icon": "globe",
+        "title": "Earn from Internet",
+        "text": "Learn freelancing, remote work & passive income strategies alongside coding."
+      },
+      {
+        "icon": "user-friends",
+        "title": "One to One Session",
+        "text": "Personalized mentorship with industry experts. Get your doubts solved instantly."
+      },
+      {
+        "icon": "project-diagram",
+        "title": "Live Projects",
+        "text": "Work on real client projects & build a stunning portfolio that stands out."
+      },
+      {
+        "icon": "chalkboard-user",
+        "title": "Free Spoken & PD Classes",
+        "text": "Enhance communication & personality development — crucial for IT interviews."
+      },
+      {
+        "icon": "certificate",
+        "title": "Certifications",
+        "text": "Earn industry-recognized certificates from Rank Up Digitaly & partners."
+      },
+      {
+        "icon": "tasks",
+        "title": "Assignment Based Training",
+        "text": "Regular coding assignments & weekly challenges to sharpen logic."
+      },
+      {
+        "icon": "handshake",
+        "title": "5 Interviews Will Be Held",
+        "text": "Guaranteed 5 interview drives with top IT partners after course completion."
+      },
+      {
+        "icon": "users",
+        "title": "Learn from Developers",
+        "text": "Train directly with working developers & industry experts — not just trainers."
+      }
+    ],
+    "steps": {
+      "badge": "your journey",
+      "title": "Get a Job with Four Easy Steps",
+      "text": "At <strong>Rank Up Digitaly</strong>, we've streamlined the path from enrollment to employment.",
+      "items": [
+        {
+          "title": "Enroll",
+          "text": "Choose from full-stack, frontend, or backend specialization and begin your journey."
+        },
+        {
+          "title": "Master",
+          "text": "Complete courses with mentoring, live projects & weekly 1:1 guidance from experts."
+        },
+        {
+          "title": "Placement Prep",
+          "text": "Build resume, LinkedIn optimization & attend mock interviews."
+        },
+        {
+          "title": "Get a Job",
+          "text": "Get hired with our placement partners & top MNCs. Your new career begins."
+        }
+      ],
+      "trust": "Trusted by 150+ hiring partners • <strong>Rank Up Digitaly</strong> placement cell"
+    },
+    "footer": "<strong>Rank Up Digitaly</strong> — Leading Web Development Training in Chandigarh • 100% Job Assistance • LED Smart Classes"
+  },
+  "group": {
+    "badge": "Rank Up Digitaly exclusive",
+    "title": "Group Discount<br><span>Save More Together</span>",
+    "discountTitle": "If you have Three or more people in your training",
+    "discountText": "We will be delighted to offer you a <strong>special group discount</strong>. Bring your team, friends, or colleagues — everyone saves.",
+    "discountCta": "GET DISCOUNT",
+    "requestCta": "REQUEST FOR A DEMO CLASS",
+    "requestText": "Limited seats • Next batch starts soon — reserve your spot now at Rank Up Digitaly",
+    "footer": "<strong>Rank Up Digitaly</strong> — transform your future with modern web dev skills"
+  },
+  "galleryTitle": {
+    "badge": "digital showcase",
+    "title": "High-Tech <span>Gallery</span> • Moments of Excellence",
+    "button": "VIEW FULL GALLERY"
+  },
+  "faq": {
+    "badge": "got questions?",
+    "title": "Frequently Asked <span>Questions</span>",
+    "items": [
+      {
+        "q": "Is prior programming knowledge required for enrolling?",
+        "a": "No prior programming knowledge is required. At <strong>Rank Up Digitaly</strong>, we start from absolute basics and guide you to advanced full-stack development."
+      },
+      {
+        "q": "What technologies are covered in the training?",
+        "a": "We cover HTML5, CSS3, JavaScript, React, Node.js, PHP, MySQL, WordPress, and modern frameworks. We also integrate digital marketing basics &amp; SEO principles."
+      },
+      {
+        "q": "Are there hands-on projects as part of the training?",
+        "a": "Yes! You'll work on 8+ live projects including e-commerce sites, portfolio websites, CRM dashboards, and digital marketing campaigns."
+      },
+      {
+        "q": "How is the training delivered – in-person, online, or hybrid?",
+        "a": "We offer flexible modes: classroom training in Chandigarh/Mohali, LIVE online instructor-led classes, and a hybrid model. All sessions are recorded for revision."
+      },
+      {
+        "q": "What support is available for doubt resolution during training?",
+        "a": "24/7 doubt support via dedicated Slack channel, weekly mentorship calls, and one-to-one sessions. Our instructors are industry experts available for instant query resolution."
+      },
+      {
+        "q": "Can I access course materials after completing training?",
+        "a": "Yes, you get 2 years of access to our LMS including all code bases, video tutorials, notes, and future updates."
+      },
+      {
+        "q": "Is the training suitable for beginners?",
+        "a": "100% — Our training is designed for beginners, students, career-switchers, and even entrepreneurs. No prior coding experience needed."
+      },
+      {
+        "q": "Will I receive a certificate upon completing training?",
+        "a": "Yes, you will receive a government recognized certificate + 3 additional certifications from <strong>Rank Up Digitaly</strong> that are globally accepted."
+      },
+      {
+        "q": "Are there opportunities for interaction with instructors?",
+        "a": "Definitely! We provide weekly Q&amp;A live sessions, group projects with mentor feedback, and direct chat access to instructors via our app."
+      },
+      {
+        "q": "Does the training cover the latest industry trends?",
+        "a": "Yes, curriculum is updated every 3 months. We include AI tools for developers, Web3 basics, performance marketing, and modern deployment workflows."
+      }
+    ],
+    "info": [
+      {
+        "title": "Related Courses",
+        "tags": [
+          "PHP Training in Chandigarh",
+          "Android Training",
+          "Java Training",
+          "Web Designing",
+          "Digital Marketing",
+          "Python Training",
+          "C/C++ Training",
+          "Networking Training",
+          "Short Term Computer Course"
+        ],
+        "links": []
+      },
+      {
+        "title": "Trending Courses",
+        "tags": [
+          "Digital Marketing",
+          "Web Development",
+          "SEO Mastery",
+          "Social Media Marketing",
+          "Google Ads"
+        ],
+        "links": [],
+        "text": "Learn the most in-demand skills that businesses are actively hiring for."
+      },
+      {
+        "title": "Tutorials",
+        "tags": [],
+        "links": [
+          "Trending Technologies",
+          "Web Technology",
+          "Python Tutorials",
+          "Java Technology",
+          "Database Tutorials",
+          "PHP Tutorials",
+          "Testing Tutorials"
+        ]
+      }
+    ],
+    "help": "Still have questions? Talk to our advisor"
+  },
+  "contact": {
+    "title": "READY TO <span>RANK UP</span>?",
+    "text": "Every serious brand reaches a moment where growth requires precision, strategy, and execution. This is that moment.",
+    "stats": [
+      {
+        "value": "50+",
+        "label": "Brands Scaled"
+      },
+      {
+        "value": "120%",
+        "label": "Avg Growth"
+      },
+      {
+        "value": "100%",
+        "label": "Performance Focused"
+      }
+    ],
+    "fields": [
+      "Full Name",
+      "Email Address",
+      "Business / Brand",
+      "Let's Talk About Your Dream/Goal"
+    ],
+    "submit": "Initiate Growth"
+  }
+}

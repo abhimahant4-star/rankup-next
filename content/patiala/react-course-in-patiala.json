@@ -1,0 +1,816 @@
+{
+  "slug": "react-course-in-patiala",
+  "oldFile": "patiala-branch/Best-React-Course-in-Patiala.html",
+  "meta": {
+    "title": "Best React Course in Patiala | React JS Training Institute - Rank Up Digitaly",
+    "description": "Join the best React Course in Patiala. Learn JavaScript, React.js, Hooks, Redux Toolkit & Next.js with live projects and placement support.",
+    "keywords": "React Course in Patiala, best React course in Patiala, React JS course in Patiala, React JS training in Patiala, Next.js course Patiala, frontend development course Patiala, JavaScript course in Patiala, coding classes in Patiala",
+    "ogTitle": "Best React Course in Patiala | Rank Up Digitaly",
+    "ogDescription": "100% practical React Course in Patiala with React 19, Redux Toolkit, Next.js, live projects and placement support. Book a free demo.",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1"
+  },
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "EducationalOrganization",
+          "@id": "https://www.rankupdigitaly.com/react-course-in-patiala#org",
+          "name": "Rank Up Digitaly - Patiala",
+          "url": "https://www.rankupdigitaly.com/react-course-in-patiala",
+          "logo": "https://rankupdigitaly.com/images/rank-logo.png",
+          "telephone": "+91-6284686544",
+          "email": "rankupdigitaly@gmail.com",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Patiala",
+            "addressRegion": "Punjab",
+            "postalCode": "147001",
+            "addressCountry": "IN"
+          },
+          "parentOrganization": {
+            "@type": "Organization",
+            "name": "Rank Up Digitaly",
+            "url": "https://www.rankupdigitaly.com/"
+          }
+        },
+        {
+          "@type": "Course",
+          "name": "React Course in Patiala",
+          "description": "Join the best React Course in Patiala. Learn JavaScript, React.js, Hooks, Redux Toolkit & Next.js with live projects and placement support.",
+          "url": "https://www.rankupdigitaly.com/react-course-in-patiala",
+          "provider": {
+            "@id": "https://www.rankupdigitaly.com/react-course-in-patiala#org"
+          },
+          "educationalCredentialAwarded": "Rank Up Digitaly Certificate",
+          "teaches": [
+            "JavaScript ES6+",
+            "React.js",
+            "React Hooks",
+            "React Router",
+            "Redux Toolkit",
+            "TanStack Query",
+            "Tailwind CSS",
+            "TypeScript",
+            "Next.js",
+            "Testing",
+            "Deployment"
+          ],
+          "hasCourseInstance": [
+            {
+              "@type": "CourseInstance",
+              "courseMode": "Onsite",
+              "location": "Patiala, Punjab",
+              "courseWorkload": "P3M"
+            },
+            {
+              "@type": "CourseInstance",
+              "courseMode": "Onsite",
+              "location": "Patiala, Punjab",
+              "courseWorkload": "P4M"
+            },
+            {
+              "@type": "CourseInstance",
+              "courseMode": "Online",
+              "courseWorkload": "P3M"
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Which is the best React Course in Patiala?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Rank Up Digitaly offers a 100% practical React Course in Patiala covering React 19, Hooks, Redux Toolkit, Next.js and TypeScript, with live projects, AI coding tools, certification and placement assistance."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is the duration of the React Course in Patiala?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "We offer a 3-month React program and a 4-month advanced program with Next.js, TypeScript and a capstone project. Weekend and online batches are also available."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is the fee for the React Course in Patiala?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The fee depends on the program you choose. Easy instalments and group discounts are available. Message us on WhatsApp for the latest fee and opening offer."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do I need to know JavaScript before learning React?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. The course starts with HTML, CSS and JavaScript foundations before moving into React, so beginners can join comfortably."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is Next.js included in the course?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. You learn Next.js with the App Router and Server Components, which many companies now use for React projects."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Will I get a job after completing the course?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "You get 100% placement assistance, including resume, LinkedIn and GitHub building, mock interviews and 5 interview drives with our hiring partners."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I move to full stack development after React?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. After React you can join our MERN or MEAN stack course to learn Node.js and MongoDB and become a full stack developer."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I attend a free demo class?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. You can attend two days of free demo classes at our Patiala branch before you enrol."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "hero",
+      "badge": "Admissions Open at Our New Patiala Branch",
+      "title": "Best React Course in Patiala",
+      "lead": "Join the most practical <strong>React Course in Patiala</strong> and become a job-ready React developer. Master JavaScript, React.js, Hooks, Redux Toolkit, Next.js, Tailwind CSS and AI coding tools by building real applications, with certification and placement support from Rank Up Digitaly.",
+      "ctas": [
+        {
+          "label": "Book Free Demo Class",
+          "href": "https://wa.me/916284686544?text=Hi%20Rank%20Up%20Digitaly%2C%20I%20want%20a%20free%20demo%20of%20the%20React%20Course%20in%20Patiala."
+        },
+        {
+          "label": "View Syllabus",
+          "href": "#syllabus"
+        }
+      ],
+      "points": [
+        "2 Days Free Trial",
+        "Live React Projects",
+        "100% Placement Assistance",
+        "AI-Powered Coding"
+      ],
+      "code": "// App.jsx\nfunction Career() {\n  const [skills, setSkills] = useState([]);\n  useEffect(() => {\n    setSkills(['React', 'Hooks', 'Redux', 'Next.js']);\n  }, []);\n  return <Developer city=\"Patiala\" hired />;\n}",
+      "marquee": [
+        "React.js",
+        "JavaScript ES6+",
+        "Hooks",
+        "Redux Toolkit",
+        "React Router",
+        "Next.js",
+        "Tailwind CSS",
+        "TypeScript",
+        "REST APIs"
+      ]
+    },
+    {
+      "type": "highlights",
+      "items": [
+        {
+          "value": "3 & 4",
+          "label": "Month Programs"
+        },
+        {
+          "value": "20",
+          "label": "Modules"
+        },
+        {
+          "value": "18+",
+          "label": "Tools & Libraries"
+        },
+        {
+          "value": "8+",
+          "label": "Live Projects"
+        },
+        {
+          "value": "1:1",
+          "label": "Mentorship"
+        },
+        {
+          "value": "5",
+          "label": "Interview Drives"
+        }
+      ]
+    },
+    {
+      "type": "about",
+      "title": "Why Our React Course in Patiala Is Different",
+      "paragraphs": [
+        "React is the most popular frontend library in the world, used by Meta, Netflix, Airbnb and thousands of Indian startups. At <strong>Rank Up Digitaly</strong>, you learn React from working developers who build React and Next.js applications for real clients every day.",
+        "Our React Course in Patiala takes you from modern JavaScript to advanced React patterns, state management and Next.js. You write code in every class, build real applications and leave with a GitHub portfolio that recruiters want to see."
+      ],
+      "cta": {
+        "label": "Talk to a Course Advisor",
+        "href": "#contact"
+      },
+      "checks": [
+        "Learn Directly From Working React Developers",
+        "LED Smart Classrooms at the Patiala Branch",
+        "Latest React 19 & Next.js Covered",
+        "Classroom, Live Online & Hybrid Batches"
+      ]
+    },
+    {
+      "type": "cards",
+      "title": "Benefits of the React Course in Patiala",
+      "sub": "Everything you need to go from beginner to job-ready React developer, in one program.",
+      "cols": 3,
+      "cards": [
+        {
+          "icon": "code",
+          "title": "100% Practical Coding",
+          "text": "Write React code in every class. Each module ends with a component or mini app you build yourself."
+        },
+        {
+          "icon": "refresh",
+          "title": "Latest React & Next.js",
+          "text": "Learn React 19, Server Components and Next.js App Router, exactly what companies use today."
+        },
+        {
+          "icon": "layout",
+          "title": "Live React Projects",
+          "text": "Build real dashboards, stores and apps so your portfolio shows real-world experience."
+        },
+        {
+          "icon": "server",
+          "title": "State Management Mastery",
+          "text": "Context API, Redux Toolkit and Zustand to manage data in large applications with confidence."
+        },
+        {
+          "icon": "zap",
+          "title": "AI Coding Tools",
+          "text": "Build faster with GitHub Copilot, ChatGPT and Claude, and learn to review AI-written React code."
+        },
+        {
+          "icon": "users",
+          "title": "Placement Assistance",
+          "text": "Resume, LinkedIn, GitHub review, mock interviews and 5 interview drives with hiring partners."
+        },
+        {
+          "icon": "link",
+          "title": "Strong GitHub Portfolio",
+          "text": "Graduate with 8+ deployed React projects and a portfolio website recruiters can check."
+        },
+        {
+          "icon": "globe",
+          "title": "Deploy Live Apps",
+          "text": "Put your React and Next.js apps live on Vercel and Netlify with your own domain."
+        },
+        {
+          "icon": "bug",
+          "title": "One-to-One Doubt Sessions",
+          "text": "Stuck on a bug? Get personal help from mentors during the course and support after it."
+        },
+        {
+          "icon": "trend",
+          "title": "Freelancing Guidance",
+          "text": "Learn how to win React projects on Upwork and Fiverr and price your frontend work."
+        },
+        {
+          "icon": "mail",
+          "title": "Free Spoken & PD Classes",
+          "text": "Communication and personality development sessions so you can explain your code in interviews."
+        },
+        {
+          "icon": "star",
+          "title": "Industry Certification",
+          "text": "Earn a Rank Up Digitaly certificate listing your React skills and projects."
+        }
+      ]
+    },
+    {
+      "type": "modules",
+      "id": "syllabus",
+      "title": "React Course in Patiala: Complete Syllabus",
+      "sub": "A step-by-step curriculum that starts with JavaScript foundations and finishes with advanced React, Next.js and deployment.",
+      "modules": [
+        {
+          "number": "01",
+          "title": "HTML5 & CSS3 Refresher",
+          "text": "Semantic markup, Flexbox, Grid and responsive layouts."
+        },
+        {
+          "number": "02",
+          "title": "JavaScript Fundamentals",
+          "text": "Variables, functions, arrays, objects and problem solving."
+        },
+        {
+          "number": "03",
+          "title": "Modern JavaScript (ES6+)",
+          "text": "Arrow functions, destructuring, spread, modules and classes."
+        },
+        {
+          "number": "04",
+          "title": "Async JavaScript & APIs",
+          "text": "Promises, async/await, fetch and working with REST APIs."
+        },
+        {
+          "number": "05",
+          "title": "Git & GitHub",
+          "text": "Version control, branches, pull requests and teamwork."
+        },
+        {
+          "number": "06",
+          "title": "React Fundamentals",
+          "text": "Vite setup, JSX, components, props and rendering lists."
+        },
+        {
+          "number": "07",
+          "title": "State & Events",
+          "text": "useState, event handling, conditional rendering and forms."
+        },
+        {
+          "number": "08",
+          "title": "React Hooks",
+          "text": "useEffect, useRef, useMemo, useCallback and custom hooks."
+        },
+        {
+          "number": "09",
+          "title": "React Router",
+          "text": "Multi-page apps, dynamic routes, nested routes and protected pages."
+        },
+        {
+          "number": "10",
+          "title": "Forms & Validation",
+          "text": "Controlled forms, React Hook Form and Zod validation."
+        },
+        {
+          "number": "11",
+          "title": "Context API",
+          "text": "Share data across components without prop drilling."
+        },
+        {
+          "number": "12",
+          "title": "Redux Toolkit & Zustand",
+          "text": "Global state, slices, async thunks and simple stores."
+        },
+        {
+          "number": "13",
+          "title": "Data Fetching with TanStack Query",
+          "text": "Caching, loading states and syncing server data."
+        },
+        {
+          "number": "14",
+          "title": "Styling in React",
+          "text": "Tailwind CSS, CSS Modules and component libraries."
+        },
+        {
+          "number": "15",
+          "title": "TypeScript with React",
+          "text": "Typed props, state, hooks and safer React code."
+        },
+        {
+          "number": "16",
+          "title": "Performance Optimisation",
+          "text": "Memoisation, lazy loading, code splitting and React DevTools."
+        },
+        {
+          "number": "17",
+          "title": "Next.js",
+          "text": "App Router, Server Components, SEO and full stack features."
+        },
+        {
+          "number": "18",
+          "title": "Testing React Apps",
+          "text": "Unit and component testing with Vitest and React Testing Library."
+        },
+        {
+          "number": "19",
+          "title": "AI Tools & Deployment",
+          "text": "GitHub Copilot, ChatGPT, Claude, and deploying to Vercel and Netlify."
+        },
+        {
+          "number": "20",
+          "title": "Capstone Project & Interview Prep",
+          "text": "Build a complete React app, then prepare with mock interviews and coding rounds."
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Get Syllabus on WhatsApp",
+          "href": "https://wa.me/916284686544?text=Hi%20Rank%20Up%20Digitaly%2C%20please%20send%20me%20the%20React%20Course%20in%20Patiala%20syllabus%20PDF."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "title": "React Projects You Will Build",
+      "sub": "Real projects that go straight into your portfolio and GitHub profile.",
+      "cols": 3,
+      "cards": [
+        {
+          "icon": "star",
+          "title": "Developer Portfolio",
+          "text": "An animated, responsive portfolio built with React and Tailwind CSS."
+        },
+        {
+          "icon": "target",
+          "title": "E-Commerce Store",
+          "text": "Product listing, filters, cart and checkout with Redux Toolkit."
+        },
+        {
+          "icon": "bar",
+          "title": "Admin Dashboard",
+          "text": "Charts, tables, dark mode and user management."
+        },
+        {
+          "icon": "video",
+          "title": "Movie / Video App",
+          "text": "Search and browse movies from a live API with routing."
+        },
+        {
+          "icon": "globe",
+          "title": "Weather & News App",
+          "text": "Real-time data from public APIs with TanStack Query."
+        },
+        {
+          "icon": "wp",
+          "title": "Next.js Blog",
+          "text": "An SEO-friendly blog with Server Components and dynamic pages."
+        }
+      ]
+    },
+    {
+      "type": "chips",
+      "title": "Tools & Technologies You Will Master",
+      "sub": "Hands-on practice on the same tools professional React developers use every day.",
+      "chips": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "TypeScript",
+        "React.js",
+        "Vite",
+        "React Router",
+        "Redux Toolkit",
+        "Zustand",
+        "TanStack Query",
+        "React Hook Form",
+        "Next.js",
+        "Tailwind CSS",
+        "Git",
+        "GitHub",
+        "VS Code",
+        "React DevTools",
+        "Vercel",
+        "GitHub Copilot",
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "type": "cards",
+      "title": "Career Opportunities After the React Course in Patiala",
+      "sub": "React developers are among the most hired frontend developers in India, at IT companies, startups and product companies.",
+      "cols": 3,
+      "cards": [
+        {
+          "title": "React Developer",
+          "text": "Build fast, modern user interfaces and single-page apps.",
+          "note": "Fresher: ₹3 – 5.5 LPA*"
+        },
+        {
+          "title": "Frontend Developer",
+          "text": "Turn designs into responsive, interactive web applications.",
+          "note": "Fresher: ₹3 – 5 LPA*"
+        },
+        {
+          "title": "Next.js Developer",
+          "text": "Build SEO-friendly, production-ready React applications.",
+          "note": "Fresher: ₹3.5 – 6 LPA*"
+        },
+        {
+          "title": "UI Developer",
+          "text": "Build reusable component libraries and design systems.",
+          "note": "Fresher: ₹3 – 5 LPA*"
+        },
+        {
+          "title": "React Native Developer (Next Step)",
+          "text": "Use your React skills to move into mobile app development.",
+          "note": "Fresher: ₹3.5 – 6 LPA*"
+        },
+        {
+          "title": "Freelance React Developer",
+          "text": "Build web apps and dashboards for local and global clients.",
+          "note": "Earning depends on clients"
+        }
+      ],
+      "note": "*Indicative fresher salary ranges in India. Actual offers depend on skills, portfolio, company and location."
+    },
+    {
+      "type": "checks",
+      "title": "Who Can Join This Course?",
+      "items": [
+        "B.Tech, BCA, MCA and B.Sc IT students",
+        "Graduates of any stream interested in coding",
+        "Freshers looking for their first IT job",
+        "HTML and CSS learners who want to level up",
+        "Web designers who want to build interactive apps",
+        "Backend developers who want frontend skills",
+        "Working professionals switching to development",
+        "Freelancers who want to offer React services"
+      ]
+    },
+    {
+      "type": "offer",
+      "title": "Grand Opening Offer on React Course in Patiala",
+      "text": "To celebrate our new branch, the first batches get special launch benefits. Join with three or more friends and save even more with our group discount. Seats are limited.",
+      "chips": [
+        "Free 2-day demo classes",
+        "Group discount for 3+ students",
+        "Free career counselling",
+        "Free spoken English & PD sessions",
+        "Easy fee instalments",
+        "Free domain for your portfolio"
+      ],
+      "ctas": [
+        {
+          "label": "Claim Opening Offer",
+          "href": "https://wa.me/916284686544?text=Hi%20Rank%20Up%20Digitaly%2C%20please%20share%20the%20opening%20offer%20for%20the%20React%20Course%20in%20Patiala."
+        }
+      ]
+    },
+    {
+      "type": "timeline",
+      "title": "Your Journey From Beginner to React Developer",
+      "items": [
+        {
+          "number": "01",
+          "title": "Free Counselling & 2-Day Demo",
+          "text": "Visit our Patiala branch, meet the trainers and attend two free classes before you decide."
+        },
+        {
+          "number": "02",
+          "title": "Master Modern JavaScript",
+          "text": "ES6+, async JavaScript and APIs, the foundation every React developer needs."
+        },
+        {
+          "number": "03",
+          "title": "Build With React",
+          "text": "Components, hooks, routing, forms and state management with daily projects."
+        },
+        {
+          "number": "04",
+          "title": "Next.js, TypeScript & Deployment",
+          "text": "Build production-ready apps, deploy them live and polish your GitHub portfolio."
+        },
+        {
+          "number": "05",
+          "title": "Interviews, Job or Freelance",
+          "text": "Mock interviews, 5 interview drives with hiring partners, or start your freelance career."
+        }
+      ]
+    },
+    {
+      "type": "compare",
+      "title": "Rank Up Digitaly vs Other Institutes",
+      "head": [
+        "Feature",
+        "Rank Up Digitaly",
+        "Typical Institute"
+      ],
+      "rows": [
+        [
+          "Trainers",
+          "Working React developers",
+          "Theory-based trainers"
+        ],
+        [
+          "Latest React 19 & Next.js",
+          "Covered",
+          "Old class components"
+        ],
+        [
+          "Redux Toolkit & TanStack Query",
+          "Included",
+          "Basic Redux only"
+        ],
+        [
+          "TypeScript with React",
+          "Included",
+          "Not covered"
+        ],
+        [
+          "Deployed projects",
+          "8+ live apps",
+          "1 or 2 projects"
+        ],
+        [
+          "AI coding tools",
+          "Included",
+          "Not covered"
+        ],
+        [
+          "Interview drives",
+          "5 drives",
+          "Job board only"
+        ],
+        [
+          "Free demo classes",
+          "2 days",
+          "1 class or none"
+        ]
+      ]
+    },
+    {
+      "type": "counters",
+      "title": "Our Students in Numbers",
+      "items": [
+        {
+          "value": "4500+",
+          "label": "Students Trained"
+        },
+        {
+          "value": "150+",
+          "label": "Hiring Partners"
+        },
+        {
+          "value": "98%",
+          "label": "Placement Assistance"
+        },
+        {
+          "value": "8+",
+          "label": "Projects per Student"
+        }
+      ]
+    },
+    {
+      "type": "chips",
+      "title": "Students From All Over Patiala Join Us",
+      "sub": "Students joining our React Course in Patiala come from every part of the city and nearby towns, and from across India through live online batches.",
+      "chips": [
+        "Leela Bhawan",
+        "Urban Estate",
+        "Model Town",
+        "Tripuri",
+        "Bhupindra Road",
+        "Sanaur",
+        "Rajpura",
+        "Nabha",
+        "Samana",
+        "Patran",
+        "Sirhind",
+        "Online Across India"
+      ]
+    },
+    {
+      "type": "branch",
+      "id": "visit",
+      "title": "Visit Our Patiala Branch",
+      "rows": [
+        {
+          "icon": "pin",
+          "title": "Address",
+          "text": "Rank Up Digitaly, Patiala, Punjab 147001"
+        },
+        {
+          "icon": "phone",
+          "title": "Call / WhatsApp",
+          "text": "<a href=\"tel:+916284686544\">+91 62846-86544</a>"
+        },
+        {
+          "icon": "mail",
+          "title": "Email",
+          "text": "<a href=\"mailto:rankupdigitaly@gmail.com\">rankupdigitaly@gmail.com</a>"
+        },
+        {
+          "icon": "zap",
+          "title": "Batch Timings",
+          "text": "Morning, afternoon, evening &amp; weekend batches<br>Monday to Saturday: 9:00 AM to 7:00 PM"
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Get Directions",
+          "href": "https://www.google.com/maps/search/?api=1&query=Rank+Up+Digitaly+Patiala"
+        },
+        {
+          "label": "Call Now",
+          "href": "tel:+916284686544"
+        }
+      ],
+      "map": "https://www.google.com/maps?q=Patiala,Punjab&output=embed"
+    },
+    {
+      "type": "faq",
+      "title": "Frequently Asked Questions",
+      "items": [
+        {
+          "q": "Which is the best React Course in Patiala?",
+          "a": "Rank Up Digitaly offers a 100% practical React Course in Patiala covering React 19, Hooks, Redux Toolkit, Next.js and TypeScript, with live projects, AI coding tools, certification and placement assistance."
+        },
+        {
+          "q": "What is the duration of the React Course in Patiala?",
+          "a": "We offer a 3-month React program and a 4-month advanced program with Next.js, TypeScript and a capstone project. Weekend and online batches are also available."
+        },
+        {
+          "q": "What is the fee for the React Course in Patiala?",
+          "a": "The fee depends on the program you choose. Easy instalments and group discounts are available. Message us on WhatsApp for the latest fee and opening offer."
+        },
+        {
+          "q": "Do I need to know JavaScript before learning React?",
+          "a": "No. The course starts with HTML, CSS and JavaScript foundations before moving into React, so beginners can join comfortably."
+        },
+        {
+          "q": "Is Next.js included in the course?",
+          "a": "Yes. You learn Next.js with the App Router and Server Components, which many companies now use for React projects."
+        },
+        {
+          "q": "Will I get a job after completing the course?",
+          "a": "You get 100% placement assistance, including resume, LinkedIn and GitHub building, mock interviews and 5 interview drives with our hiring partners."
+        },
+        {
+          "q": "Can I move to full stack development after React?",
+          "a": "Yes. After React you can join our MERN or MEAN stack course to learn Node.js and MongoDB and become a full stack developer."
+        },
+        {
+          "q": "Can I attend a free demo class?",
+          "a": "Yes. You can attend two days of free demo classes at our Patiala branch before you enrol."
+        }
+      ]
+    },
+    {
+      "type": "ctaBand",
+      "title": "Join the Best React Course in Patiala",
+      "text": "New batches are starting soon. Book your free demo today and reserve your seat at our Patiala branch.",
+      "ctas": [
+        {
+          "label": "Book Free Demo Class",
+          "href": "https://wa.me/916284686544?text=Hi%20Rank%20Up%20Digitaly%2C%20I%20want%20a%20free%20demo%20of%20the%20React%20Course%20in%20Patiala."
+        },
+        {
+          "label": "Call +91 62846-86544",
+          "href": "tel:+916284686544"
+        }
+      ]
+    },
+    {
+      "type": "contact",
+      "id": "contact",
+      "title": "Ready to Become a React Developer?",
+      "text": "Fill in the form and our Patiala course advisor will call you with batch timings, fees and the current opening offer.",
+      "counters": [
+        {
+          "value": "4500+",
+          "label": "Students Trained"
+        },
+        {
+          "value": "150+",
+          "label": "Hiring Partners"
+        },
+        {
+          "value": "100%",
+          "label": "Practical Training"
+        }
+      ],
+      "fields": [
+        "Full Name",
+        "Phone / WhatsApp",
+        "Email Address"
+      ],
+      "selects": [
+        {
+          "label": "Program",
+          "options": [
+            "React Course - 3 Months",
+            "Advanced React + Next.js - 4 Months",
+            "MERN Stack Course",
+            "Frontend Development",
+            "Other Course"
+          ]
+        },
+        {
+          "label": "Preferred Batch",
+          "options": [
+            "Morning",
+            "Afternoon",
+            "Evening",
+            "Weekend",
+            "Live Online"
+          ]
+        }
+      ],
+      "submit": "Book My Free Demo"
+    }
+  ]
+}

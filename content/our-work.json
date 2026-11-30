@@ -1,0 +1,69 @@
+{
+  "title": "OUR WORK",
+  "text": "At Rank Up Digitaly, we build high-performance websites and data-driven marketing systems that generate measurable growth. Here are selected projects that demonstrate our strategy, execution, and real business impact.",
+  "stats": [
+    {
+      "value": "50+",
+      "label": "Businesses Served"
+    },
+    {
+      "value": "120%",
+      "label": "Average Traffic Growth"
+    },
+    {
+      "value": "200+",
+      "label": "Campaigns Executed"
+    }
+  ],
+  "projects": [
+    {
+      "link": "https://grandhomeconstruction.com/",
+      "badge": "Construction",
+      "title": "Grand Home Construction LTD",
+      "service": "Website Design + Build",
+      "text": "Full website for a London construction company covering new builds, renovations, extensions, and loft conversions, with services, projects, and lead-capture pages built for local search visibility.",
+      "image": "/images/firstwork.png"
+    },
+    {
+      "badge": "E-Commerce",
+      "title": "High-Converting E-Commerce Store",
+      "service": "Performance Marketing + CRO",
+      "text": "Optimized checkout flow, product structure, and paid ads strategy to achieve profitable scaling within 60 days.",
+      "image": "/images/a1pro.png"
+    },
+    {
+      "link": "https://fooduclone.netlify.app/",
+      "badge": "Startup",
+      "title": "Food Ordering App UI",
+      "service": "Frontend Development",
+      "text": "Responsive food-ordering web app interface built to showcase clean UX, menu browsing, and cart flow for a food delivery brand concept.",
+      "image": "/images/strat up.png"
+    },
+    {
+      "link": "https://bloodcarelab.netlify.app/",
+      "badge": "Healthcare",
+      "title": "Blood Care Laboratory",
+      "service": "Website Design + Local SEO",
+      "text": "Full diagnostic lab website with test categories, health packages, home sample collection booking, and Google Maps integration for a Mohali-based clinical lab.",
+      "image": "/images/bloodcare.png"
+    },
+    {
+      "link": "https://udaanjobs.netlify.app/",
+      "badge": "Corporate",
+      "title": "UdaanJobs Portal",
+      "service": "UI/UX + Performance Optimization",
+      "text": "Jobs and careers portal website built with a modern, fast-loading interface for candidate browsing and applications.",
+      "image": "/images/corprote.png"
+    }
+  ],
+  "tools": [
+    "html",
+    "css",
+    "java",
+    "react",
+    "node",
+    "git",
+    "figma",
+    "ai"
+  ]
+}

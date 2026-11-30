@@ -1,0 +1,715 @@
+{
+  "slug": "best-mern-stack-course-in-chandigarh",
+  "section": "courses",
+  "kind": "course",
+  "sourceFile": "courses/Best-Mern-stack-Course-in-Chandigarh.html",
+  "meta": {
+    "title": "Best MERN Stack Course in Chandigarh | Full Stack Development Training - Rank Up Digitaly",
+    "description": "Join the Best MERN Stack Course in Chandigarh at Rank Up Digitaly. Learn MongoDB, Express.js, React.js, and Node.js with live projects, practical training, and job-oriented full stack development skills.",
+    "keywords": "Best MERN Stack Course in Chandigarh, MERN Stack Training in Chandigarh, Full Stack Development Course Chandigarh, React JS Course Chandigarh, Node JS Training Chandigarh, MongoDB Course Chandigarh, Full Stack Developer Course, MERN Stack Classes Near Me, Web Development Course Chandigarh",
+    "ogTitle": "Best MERN Stack Course in Chandigarh | Rank Up Digitaly",
+    "ogDescription": "Master full stack web development with our industry-focused MERN Stack Course in Chandigarh. Learn MongoDB, Express.js, React.js, and Node.js through practical projects and expert guidance."
+  },
+  "hero": {
+    "badge": "⭐ Best MERN Stack Course in Chandigarh with Live Projects & Career-Focused Training",
+    "title": "Best MERN Stack Course in Chandigarh",
+    "subtitle": "Become a skilled full stack developer with practical MERN Stack training at Rank Up Digitaly. Learn HTML, CSS, JavaScript, React.js, Node.js, Express.js, MongoDB, APIs, and deployment through live projects and real-world development practice.",
+    "features": [
+      "Beginner to Advanced Full Stack Training",
+      "100% Project-Based Learning",
+      "Free Demo Class Available",
+      "React JS, Node JS & MongoDB Training",
+      "Live Projects & Portfolio Building",
+      "Certification & Career Guidance"
+    ],
+    "ctas": [
+      "Start Free Demo Class →",
+      "Download MERN Stack Curriculum"
+    ],
+    "stats": [
+      {
+        "value": "2000+",
+        "label": "Students Trained"
+      },
+      {
+        "value": "95%",
+        "label": "Practical Learning Focus"
+      },
+      {
+        "value": "100%",
+        "label": "Project-Based Training"
+      },
+      {
+        "value": "4.9★",
+        "label": "Student Rating"
+      }
+    ],
+    "mediaText": "Watch MERN Stack Course Demo (2 min)",
+    "cards": [
+      {
+        "title": "React JS Development",
+        "text": "Build Modern Frontend Apps"
+      },
+      {
+        "title": "Node JS & Express",
+        "text": "Backend & API Development"
+      },
+      {
+        "title": "MongoDB Database",
+        "text": "Real-Time Data Management"
+      }
+    ]
+  },
+  "problem": {
+    "badge": "Why Students Choose Us",
+    "title": "Take The Smart Step Toward Your Career",
+    "subtitle": "Many students learn coding from random tutorials but still struggle to build real projects or get jobs. At Rank Up Digitaly, our MERN Stack Training in Chandigarh focuses on practical development skills, live projects, and industry-ready full stack training.",
+    "problemTitle": "The Problem",
+    "problems": [
+      {
+        "title": "Too Much Tutorial Dependency",
+        "text": "Many students watch endless coding tutorials but fail to build projects independently."
+      },
+      {
+        "title": "No Real Project Experience",
+        "text": "Most courses teach theory only and do not provide hands-on MERN Stack development practice."
+      },
+      {
+        "title": "Confusion in React & Backend",
+        "text": "Students struggle to connect React.js with Node.js, APIs, MongoDB, and authentication systems."
+      },
+      {
+        "title": "Outdated Course Content",
+        "text": "Many institutes still teach old technologies instead of modern full stack development workflows."
+      },
+      {
+        "title": "Lack of Job-Ready Skills",
+        "text": "Students complete courses but still lack portfolio projects and practical coding confidence."
+      }
+    ],
+    "solutionTitle": "Our Solution",
+    "solutions": [
+      {
+        "title": "Complete MERN Stack Training",
+        "text": "Learn MongoDB, Express.js, React.js, and Node.js step-by-step from beginner to advanced level."
+      },
+      {
+        "title": "Live Project Based Learning",
+        "text": "Build real-world websites and full stack applications using modern development practices."
+      },
+      {
+        "title": "Frontend + Backend Mastery",
+        "text": "Understand APIs, authentication, databases, React components, routing, and deployment properly."
+      },
+      {
+        "title": "Industry-Relevant Curriculum",
+        "text": "Learn modern web development tools and workflows used by professional full stack developers."
+      },
+      {
+        "title": "Career & Portfolio Focused",
+        "text": "Create strong projects, improve coding confidence, and prepare for internships and jobs."
+      }
+    ],
+    "stats": [
+      {
+        "value": "2000+",
+        "label": "Students Trained"
+      },
+      {
+        "value": "95%",
+        "label": "Practical Learning Focus"
+      },
+      {
+        "value": "100%",
+        "label": "Project Based Training"
+      },
+      {
+        "value": "4.9★",
+        "label": "Student Rating"
+      }
+    ],
+    "cta": {
+      "label": "Enroll in the Best MERN Stack Course in Chandigarh →",
+      "text": "Start your journey toward becoming a full stack developer with practical MERN Stack training and live projects."
+    }
+  },
+  "highlights": {
+    "badge": "Why Our MERN Program Stands Out",
+    "title": "What Makes This the Best MERN Stack Course in Chandigarh",
+    "subtitle": "Master modern full stack web development with practical MERN Stack training, real-world projects, frontend and backend development skills, and industry-focused mentorship designed for future developers.",
+    "cards": [
+      {
+        "title": "Complete React JS Development",
+        "text": "Learn React.js from beginner to advanced level including components, hooks, routing, state management, and dynamic UI development.",
+        "tag": "Frontend Mastery"
+      },
+      {
+        "title": "Node JS & Express Training",
+        "text": "Build powerful backend applications, APIs, authentication systems, and server-side logic using Node.js and Express.js.",
+        "tag": "Backend Development"
+      },
+      {
+        "title": "MongoDB Database Integration",
+        "text": "Understand database architecture, CRUD operations, schema design, and real-time data handling using MongoDB.",
+        "tag": "Database Skills"
+      },
+      {
+        "title": "Build Real Full Stack Projects",
+        "text": "Create responsive websites and dynamic web applications with complete frontend and backend integration.",
+        "tag": "Project Based Learning"
+      },
+      {
+        "title": "Modern Web Development Workflow",
+        "text": "Learn Git, GitHub, REST APIs, deployment, debugging, responsive design, and professional coding practices.",
+        "tag": "Industry Ready"
+      },
+      {
+        "title": "Job-Oriented MERN Stack Training",
+        "text": "Prepare for internships, freelance projects, and full stack developer jobs with practical coding experience.",
+        "tag": "Career Focused"
+      },
+      {
+        "title": "Live Coding & Practical Sessions",
+        "text": "Practice coding daily with guided development sessions that help you gain real development confidence.",
+        "tag": "Hands-On Training"
+      },
+      {
+        "title": "Certification & Portfolio Building",
+        "text": "Earn a course completion certificate and build a strong developer portfolio with real MERN Stack projects.",
+        "tag": "Professional Growth"
+      }
+    ],
+    "stats": [
+      {
+        "value": "2000+",
+        "label": "Students Trained"
+      },
+      {
+        "value": "95%",
+        "label": "Practical Learning Focus"
+      },
+      {
+        "value": "100%",
+        "label": "Project-Based Training"
+      },
+      {
+        "value": "4.9★",
+        "label": "Student Satisfaction"
+      }
+    ]
+  },
+  "why": {
+    "badge": "Why Students Choose Rank Up Digitaly",
+    "title": "Why We Offer the Best MERN Stack Course in Chandigarh",
+    "subtitle": "Our MERN Stack Training in Chandigarh focuses on practical development skills, real-world projects, industry-relevant technologies, and complete career-focused full stack learning.",
+    "cards": [
+      {
+        "title": "Industry-Focused MERN Stack Training",
+        "text": "Learn modern full stack development technologies including MongoDB, Express.js, React.js, and Node.js with practical implementation."
+      },
+      {
+        "title": "Project-Based Learning Approach",
+        "text": "Build responsive websites, dashboards, APIs, and dynamic web applications through hands-on coding sessions and live projects."
+      },
+      {
+        "title": "Modern Full Stack Curriculum",
+        "text": "Learn the latest web development workflow including REST APIs, GitHub, deployment, authentication systems, and responsive design."
+      },
+      {
+        "title": "Expert Developer Mentorship",
+        "text": "Get guidance from experienced trainers who simplify complex MERN Stack concepts and help students understand development practically."
+      },
+      {
+        "title": "Career & Job-Oriented Training",
+        "text": "Prepare for internships, freelance work, and full stack developer jobs with portfolio-ready projects and practical coding confidence."
+      },
+      {
+        "title": "Complete Student Support",
+        "text": "Receive doubt-solving support, coding assistance, project guidance, and personalized attention throughout your MERN Stack journey."
+      }
+    ],
+    "impact": {
+      "title": "Our Developer Community",
+      "text": "Helping students become confident full stack developers with practical MERN Stack training",
+      "stats": [
+        {
+          "value": "2000+",
+          "label": "Students Trained"
+        },
+        {
+          "value": "95%",
+          "label": "Practical Learning Focus"
+        },
+        {
+          "value": "100%",
+          "label": "Project-Based Training"
+        },
+        {
+          "value": "4.9★",
+          "label": "Student Satisfaction"
+        }
+      ],
+      "ratingTitle": "⭐ Rated Among the Best MERN Stack Courses in Chandigarh",
+      "ratingText": "Trusted by students for practical full stack development training and real-world project learning"
+    }
+  },
+  "curriculum": {
+    "badge": "Industry-Focused Curriculum",
+    "title": "Complete MERN Stack Course Curriculum in Chandigarh",
+    "subtitle": "Learn full stack web development from frontend to backend with practical MERN Stack training, live projects, API integration, database management, and deployment workflows.",
+    "tabs": [
+      {
+        "name": "Frontend Development",
+        "modules": [
+          {
+            "number": "1",
+            "title": "HTML5 & CSS3 Fundamentals",
+            "subtitle": "2 Weeks",
+            "topics": [
+              "HTML Structure & Semantic Tags",
+              "CSS Flexbox & Grid Layouts",
+              "Responsive Web Design",
+              "Modern UI Development"
+            ],
+            "tag": "Frontend Basics"
+          },
+          {
+            "number": "2",
+            "title": "JavaScript & ES6 Concepts",
+            "subtitle": "3 Weeks",
+            "topics": [
+              "Variables, Functions & Loops",
+              "DOM Manipulation",
+              "Events & API Handling",
+              "ES6 Modern JavaScript Features"
+            ],
+            "tag": "Core JavaScript"
+          },
+          {
+            "number": "3",
+            "title": "React JS Development",
+            "subtitle": "4 Weeks",
+            "topics": [
+              "React Components & Props",
+              "Hooks & State Management",
+              "React Router",
+              "Dynamic UI Development"
+            ],
+            "tag": "React JS"
+          }
+        ]
+      },
+      {
+        "name": "Backend Development",
+        "modules": [
+          {
+            "number": "1",
+            "title": "Node JS Fundamentals",
+            "subtitle": "2 Weeks",
+            "topics": [
+              "Node.js Architecture",
+              "NPM & Package Management",
+              "File System Handling",
+              "Server Creation"
+            ],
+            "tag": "Backend Core"
+          },
+          {
+            "number": "2",
+            "title": "Express JS & REST APIs",
+            "subtitle": "3 Weeks",
+            "topics": [
+              "Express Routing",
+              "REST API Development",
+              "Middleware Integration",
+              "Authentication & Authorization"
+            ],
+            "tag": "API Development"
+          },
+          {
+            "number": "3",
+            "title": "Full Stack Project Integration",
+            "subtitle": "2 Weeks",
+            "topics": [
+              "Frontend & Backend Connection",
+              "API Testing",
+              "User Authentication Systems",
+              "Real-Time Project Workflow"
+            ],
+            "tag": "Full Stack"
+          }
+        ]
+      },
+      {
+        "name": "Database & Deployment",
+        "modules": [
+          {
+            "number": "1",
+            "title": "MongoDB Database Training",
+            "subtitle": "2 Weeks",
+            "topics": [
+              "MongoDB Database Basics",
+              "CRUD Operations",
+              "Mongoose Integration",
+              "Schema & Model Design"
+            ],
+            "tag": "Database"
+          },
+          {
+            "number": "2",
+            "title": "GitHub & Deployment",
+            "subtitle": "1 Week",
+            "topics": [
+              "Git & GitHub Workflow",
+              "Version Control Basics",
+              "Website Deployment",
+              "Hosting Live MERN Projects"
+            ],
+            "tag": "Deployment"
+          },
+          {
+            "number": "3",
+            "title": "Capstone MERN Stack Projects",
+            "subtitle": "3 Weeks",
+            "topics": [
+              "Full Stack Web Applications",
+              "Admin Dashboard Projects",
+              "Portfolio Development",
+              "Industry-Level Project Practice"
+            ],
+            "tag": "Portfolio Projects"
+          }
+        ]
+      }
+    ],
+    "cta": {
+      "label": "Download Full MERN Stack Course Curriculum →",
+      "text": "Get complete module details of our Best MERN Stack Course in Chandigarh with project-based training structure."
+    }
+  },
+  "benefits": {
+    "badge": "Rank Up Digitaly Advantage",
+    "title": "Best MERN Stack Course in Chandigarh<br><span>Practical Full Stack Development Training</span>",
+    "subtitle": "Learn modern web development with industry-focused MERN Stack training, live projects, frontend and backend development skills, and career-oriented practical learning at Rank Up Digitaly.",
+    "cards": [
+      {
+        "icon": "code",
+        "title": "Complete Full Stack Development Training",
+        "text": "Master MongoDB, Express.js, React.js, and Node.js with a structured learning approach."
+      },
+      {
+        "icon": "laptop-code",
+        "title": "Frontend & Backend Mastery",
+        "text": "Learn responsive frontend development and powerful backend programming with real integration."
+      },
+      {
+        "icon": "react",
+        "title": "Advanced React JS Training",
+        "text": "Build modern dynamic user interfaces using React components, hooks, routing, and APIs."
+      },
+      {
+        "icon": "server",
+        "title": "Backend API Development",
+        "text": "Create REST APIs, authentication systems, and server-side applications using Node.js and Express.js."
+      },
+      {
+        "icon": "database",
+        "title": "MongoDB Database Integration",
+        "text": "Learn CRUD operations, schema creation, database management, and real-time data handling."
+      },
+      {
+        "icon": "project-diagram",
+        "title": "Live MERN Stack Projects",
+        "text": "Work on practical projects that help you build real development experience and coding confidence."
+      },
+      {
+        "icon": "user-graduate",
+        "title": "Beginner to Advanced Learning",
+        "text": "Start from the basics and gradually move toward advanced full stack application development."
+      },
+      {
+        "icon": "briefcase",
+        "title": "Job-Oriented MERN Stack Course",
+        "text": "Prepare for internships, freelance work, and full stack developer roles with practical skills."
+      },
+      {
+        "icon": "users",
+        "title": "Mentorship & Coding Support",
+        "text": "Get doubt-solving sessions, coding guidance, and personalized mentorship throughout the course."
+      },
+      {
+        "icon": "github",
+        "title": "GitHub & Deployment Training",
+        "text": "Learn version control, GitHub workflow, hosting, and deployment of full stack web applications."
+      },
+      {
+        "icon": "certificate",
+        "title": "Certification & Portfolio Building",
+        "text": "Build a strong developer portfolio and receive a certification after course completion."
+      }
+    ],
+    "steps": {
+      "badge": "Your Developer Journey",
+      "title": "Your MERN Stack Learning Journey in 4 Steps",
+      "text": "At <strong>Rank Up Digitaly</strong>, we train you step-by-step to become a confident full stack developer.",
+      "items": [
+        {
+          "title": "Start With Development Basics",
+          "text": "Learn HTML, CSS, JavaScript fundamentals, and frontend development concepts."
+        },
+        {
+          "title": "Master MERN Stack Technologies",
+          "text": "Learn React.js, Node.js, Express.js, and MongoDB through practical coding sessions."
+        },
+        {
+          "title": "Build Real Full Stack Projects",
+          "text": "Create responsive websites and dynamic applications with frontend and backend integration."
+        },
+        {
+          "title": "Launch Your Developer Career",
+          "text": "Build your portfolio, gain practical experience, and prepare for real-world opportunities."
+        }
+      ],
+      "trust": "Trusted by future developers • <strong>Rank Up Digitaly</strong>"
+    },
+    "footer": "<strong>Rank Up Digitaly</strong> — Best MERN Stack Course in Chandigarh • Full Stack Development Training • Live Projects • Career-Oriented Learning"
+  },
+  "group": {
+    "badge": "Rank Up Digitaly Exclusive",
+    "title": "Best MERN Stack Course in Chandigarh to<br><span>Learn &amp; Grow Together</span>",
+    "discountTitle": "Join With Friends & Get Exclusive Group Discounts",
+    "discountText": "If you join our MERN Stack Training in Chandigarh with <strong> three or more students </strong>, you can unlock a special group discount. Learn full stack development together and save more.",
+    "discountCta": "CLAIM GROUP OFFER",
+    "skillsTitle": "Skills You Will Gain with Our Best MERN Stack Course in Chandigarh",
+    "skillsBadge": "Full Stack Development Training Program",
+    "skills": [
+      {
+        "icon": "html5",
+        "name": "HTML5 & CSS3",
+        "text": "Create responsive website layouts"
+      },
+      {
+        "icon": "js",
+        "name": "Modern JavaScript",
+        "text": "Build interactive web applications"
+      },
+      {
+        "icon": "react",
+        "name": "React JS Development",
+        "text": "Create dynamic frontend interfaces"
+      },
+      {
+        "icon": "node-js",
+        "name": "Node JS Backend",
+        "text": "Develop scalable server-side applications"
+      },
+      {
+        "icon": "server",
+        "name": "Express JS APIs",
+        "text": "Create REST APIs & backend logic"
+      },
+      {
+        "icon": "database",
+        "name": "MongoDB Database",
+        "text": "Manage data & database operations"
+      },
+      {
+        "icon": "network-wired",
+        "name": "API Integration",
+        "text": "Connect frontend & backend systems"
+      },
+      {
+        "icon": "user-shield",
+        "name": "Authentication Systems",
+        "text": "Build login & security features"
+      },
+      {
+        "icon": "github",
+        "name": "Git & GitHub Workflow",
+        "text": "Learn professional version control"
+      },
+      {
+        "icon": "cloud-upload-alt",
+        "name": "Website Deployment",
+        "text": "Host live MERN Stack projects"
+      },
+      {
+        "icon": "laptop-code",
+        "name": "Real Project Development",
+        "text": "Build portfolio-ready applications"
+      },
+      {
+        "icon": "briefcase",
+        "name": "Career-Ready Coding Skills",
+        "text": "Prepare for jobs & freelancing"
+      }
+    ],
+    "requestCta": "REQUEST A FREE DEMO CLASS",
+    "requestText": "Limited seats available • Next MERN Stack batch starts soon at Rank Up Digitaly",
+    "footer": "<strong>Rank Up Digitaly</strong> — Build your future with the Best MERN Stack Course in Chandigarh"
+  },
+  "faq": {
+    "badge": "got questions?",
+    "title": "Frequently Asked <span>Questions</span>",
+    "items": [
+      {
+        "q": "Do I need any coding experience to join this MERN Stack course?",
+        "a": "No, our Best MERN Stack Course in Chandigarh is designed for both beginners and intermediate learners. We start from HTML, CSS, and JavaScript fundamentals before moving to advanced full stack development."
+      },
+      {
+        "q": "What technologies will I learn in this MERN Stack training?",
+        "a": "You will learn HTML5, CSS3, JavaScript, React.js, Node.js, Express.js, MongoDB, REST APIs, GitHub, deployment, and full stack project development."
+      },
+      {
+        "q": "Why is this considered one of the Best MERN Stack Courses in Chandigarh?",
+        "a": "Our course focuses on practical training, live projects, real-world coding experience, modern development workflow, and career-oriented full stack development skills."
+      },
+      {
+        "q": "Will I work on live projects during the course?",
+        "a": "Yes, students build responsive websites, REST APIs, dashboards, and complete MERN Stack applications through hands-on project development."
+      },
+      {
+        "q": "Can I become a full stack developer after completing this course?",
+        "a": "This course is designed to help students develop practical frontend and backend skills required for full stack developer internships, jobs, and freelance projects."
+      },
+      {
+        "q": "Do you provide a certificate after course completion?",
+        "a": "Yes, students receive a course completion certificate along with practical project experience and portfolio development support."
+      },
+      {
+        "q": "What is the duration of the MERN Stack course?",
+        "a": "The duration depends on the learning mode and batch structure, covering complete frontend and backend development with practical training."
+      },
+      {
+        "q": "Do you offer online and offline MERN Stack classes in Chandigarh?",
+        "a": "Yes, we provide both classroom and online MERN Stack training for students who want flexible learning options."
+      },
+      {
+        "q": "Is a free demo class available before joining?",
+        "a": "Yes, you can attend a free demo session to understand our teaching approach, practical workflow, and MERN Stack curriculum."
+      },
+      {
+        "q": "Will you help with portfolio building and career guidance?",
+        "a": "Yes, we help students build professional portfolios, improve coding confidence, and prepare for internships, jobs, and freelance opportunities."
+      }
+    ],
+    "info": [
+      {
+        "title": "Related Development Courses",
+        "tags": [
+          "Full Stack Development",
+          "React JS Course",
+          "Node JS Training",
+          "MongoDB Course",
+          "JavaScript Training"
+        ],
+        "links": []
+      },
+      {
+        "title": "Important Development Skills",
+        "tags": [
+          "Frontend Development",
+          "Backend Development",
+          "REST APIs",
+          "Database Management",
+          "Responsive Web Design"
+        ],
+        "links": [],
+        "text": "Learn practical full stack development skills required for modern web applications and developer careers."
+      },
+      {
+        "title": "MERN Stack Learning Topics",
+        "tags": [],
+        "links": [
+          "HTML & CSS",
+          "JavaScript",
+          "React JS",
+          "Node JS",
+          "MongoDB"
+        ]
+      }
+    ],
+    "help": "Still have questions? Talk to our MERN Stack course advisor"
+  },
+  "contact": {
+    "badge": "GET IN TOUCH",
+    "title": "Best MERN Stack Course in Chandigarh",
+    "titleSub": "Start Your Full Stack Developer Journey Today",
+    "paragraphs": [
+      "Looking for the <strong>Best MERN Stack Course in Chandigarh</strong>? At <strong>Rank Up Digitaly</strong>, we provide practical full stack development training designed for students, beginners, freelancers, and future software developers. Learn React.js, Node.js, Express.js, MongoDB, APIs, and modern web development step-by-step.",
+      "Join <strong>2000+ students</strong> who are building real-world coding skills with our project-based MERN Stack Training in Chandigarh. Develop responsive websites, backend systems, dynamic applications, and portfolio-ready projects with expert guidance."
+    ],
+    "tags": [
+      "Best MERN Stack Course in Chandigarh",
+      "MERN Stack Training in Chandigarh",
+      "Full Stack Development Course",
+      "React JS Course Chandigarh",
+      "Node JS Training Chandigarh",
+      "MongoDB Course Chandigarh"
+    ],
+    "info": [
+      {
+        "icon": "phone-alt",
+        "title": "Call Us",
+        "lines": [
+          "+91 62846 86544"
+        ]
+      },
+      {
+        "icon": "envelope",
+        "title": "Email Us",
+        "lines": [
+          "rankupdigitaly@gmail.com",
+          "info@rankupdigitaly.com"
+        ]
+      },
+      {
+        "icon": "map-marker-alt",
+        "title": "Visit Us",
+        "lines": [
+          "SCO 78, near Sohana Gurudwara",
+          "Mohali-Chandigarh"
+        ]
+      },
+      {
+        "icon": "clock",
+        "title": "Working Hours",
+        "lines": [
+          "Mon - Sat: 9:00 AM - 8:00 PM",
+          "Sunday: 10:00 AM - 4:00 PM"
+        ]
+      }
+    ],
+    "trust": [
+      "Project-Based MERN Training",
+      "Frontend & Backend Development",
+      "Live Projects & Portfolio Building",
+      "2000+ Students Trained"
+    ],
+    "form": {
+      "title": "Get Free MERN Stack Counseling",
+      "text": "Fill out the form and our team will contact you shortly",
+      "courses": [
+        "MERN Stack Development",
+        "React JS Course",
+        "Node JS Training",
+        "Full Stack Development"
+      ],
+      "consent": "I agree to receive calls/WhatsApp messages regarding my MERN Stack course inquiry",
+      "submit": "Request Free Callback",
+      "secure": "Your information is 100% secure.",
+      "successTitle": "Thank You!",
+      "successText": "Our MERN Stack counselor will contact you shortly."
+    },
+    "location": {
+      "title": "Visit Our Chandigarh Center",
+      "text": "Learn full stack web development in a practical coding environment",
+      "lines": [
+        "SCO 78, near Sohana Gurudwara, Mohali-Chandigarh",
+        "20 mins from Railway Station",
+        "10 mins from Bus Stand"
+      ]
+    }
+  },
+  "tagline": "⚡ Rank Up Digitaly — Elevate Your Digital Presence ⚡"
+}

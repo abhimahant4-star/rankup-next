@@ -1,0 +1,715 @@
+{
+  "slug": "php-course-in-chandigarh",
+  "section": "languages",
+  "kind": "language",
+  "sourceFile": "languages/PHP-Course-in-Chandigarh.html",
+  "meta": {
+    "title": "PHP Course in Chandigarh | Professional PHP Training Institute - Rank Up Digitaly",
+    "description": "Join the best PHP course in Chandigarh at Rank Up Digitaly and learn backend web development with PHP, MySQL, APIs, database handling, and live projects. Perfect for beginners, students, and future web developers.",
+    "keywords": "PHP course in Chandigarh, PHP training institute Chandigarh, backend development course Chandigarh, web development course Chandigarh, learn PHP and MySQL, PHP classes in Chandigarh, server side programming course, PHP developer training",
+    "ogTitle": "PHP Course in Chandigarh | Rank Up Digitaly",
+    "ogDescription": "Learn PHP development from basics to advanced with practical projects, database integration, backend programming, and real-world web development training in Chandigarh."
+  },
+  "hero": {
+    "badge": "⭐ Industry-Oriented PHP Course in Chandigarh",
+    "title": "PHP Course in Chandigarh",
+    "subtitle": "Build powerful and dynamic websites with practical backend development training at Rank Up Digitaly. Learn PHP, MySQL, database management, form handling, APIs, and real-world web application development step-by-step. Whether you are a beginner, student, or future developer, this course helps you gain the skills needed to create modern web projects with confidence.",
+    "features": [
+      "Beginner to Advanced PHP Training",
+      "100% Practical Coding Sessions",
+      "Live Website Development Projects",
+      "Learn PHP with MySQL Database",
+      "Personal Mentorship & Doubt Support",
+      "Certificate & Career Guidance"
+    ],
+    "ctas": [
+      "Start Free Demo Class →",
+      "Download Course Details"
+    ],
+    "stats": [
+      {
+        "value": "2000+",
+        "label": "Students Trained"
+      },
+      {
+        "value": "95%",
+        "label": "Practical Learning Focus"
+      },
+      {
+        "value": "100%",
+        "label": "Project-Based Training"
+      },
+      {
+        "value": "4.9★",
+        "label": "Student Rating"
+      }
+    ],
+    "mediaText": "Watch PHP Course Demo (2 min)",
+    "cards": [
+      {
+        "title": "Backend Development",
+        "text": "Build Dynamic Websites"
+      },
+      {
+        "title": "MySQL Database Training",
+        "text": "Learn Data Handling"
+      },
+      {
+        "title": "Live Project Experience",
+        "text": "Real-World Coding Practice"
+      }
+    ]
+  },
+  "problem": {
+    "badge": "The Developer Journey",
+    "title": "Struggling to Learn Backend Development?<br>We'll Help You Master PHP Step-by-Step.",
+    "subtitle": "Many students learn frontend design but get stuck when it comes to backend logic, databases, and dynamic website development. At Rank Up Digitaly, our PHP course in Chandigarh focuses on practical coding, real projects, and beginner-friendly learning to help you build strong web development skills with confidence.",
+    "problemTitle": "The Problem",
+    "problems": [
+      {
+        "title": "Confusion in Backend Development",
+        "text": "Many beginners understand HTML and CSS but struggle to connect forms, databases, and server-side functionality."
+      },
+      {
+        "title": "Too Much Theory, Less Practice",
+        "text": "Most coding courses focus heavily on concepts without giving enough real-world project experience."
+      },
+      {
+        "title": "Difficulty Understanding Databases",
+        "text": "Students often find MySQL queries, database connections, and data handling difficult without proper guidance."
+      },
+      {
+        "title": "Lack of Real Development Skills",
+        "text": "Watching tutorials alone does not help students build the confidence needed for freelance work or developer jobs."
+      },
+      {
+        "title": "No Proper Learning Roadmap",
+        "text": "Beginners often jump between technologies without understanding how real web applications actually work."
+      }
+    ],
+    "solutionTitle": "Our Solution",
+    "solutions": [
+      {
+        "title": "Beginner-Friendly PHP Training",
+        "text": "Learn backend development from the ground up with simple explanations and step-by-step practical implementation."
+      },
+      {
+        "title": "Hands-On Coding Practice",
+        "text": "Build dynamic websites, login systems, forms, and real PHP applications through practical exercises and live projects."
+      },
+      {
+        "title": "PHP with MySQL Integration",
+        "text": "Understand how databases work, store user information, and manage dynamic website content professionally."
+      },
+      {
+        "title": "Project-Based Learning Approach",
+        "text": "Gain real development experience by working on practical web development projects similar to industry-level applications."
+      },
+      {
+        "title": "Mentorship & Career Guidance",
+        "text": "Get personal support, coding guidance, and direction for internships, freelancing, and web development careers."
+      }
+    ],
+    "stats": [
+      {
+        "value": "2000+",
+        "label": "Students Trained"
+      },
+      {
+        "value": "95%",
+        "label": "Practical Learning Focus"
+      },
+      {
+        "value": "100%",
+        "label": "Project-Based Training"
+      },
+      {
+        "value": "4.9★",
+        "label": "Student Rating"
+      }
+    ],
+    "cta": {
+      "label": "Start Your PHP Development Journey →",
+      "text": "Learn backend web development with practical training, live coding sessions, and real-world project experience. Free demo class available."
+    }
+  },
+  "highlights": {
+    "badge": "What You'll Learn",
+    "title": "What Makes This PHP Course in Chandigarh a Smart Choice for Future Developers",
+    "subtitle": "Learn practical backend development skills, build real web applications, and understand how modern dynamic websites work through hands-on coding and project-based training.",
+    "cards": [
+      {
+        "title": "Core PHP Development",
+        "text": "Learn PHP programming from the basics and understand how server-side scripting is used to build dynamic websites and web applications.",
+        "tag": "Backend Skills"
+      },
+      {
+        "title": "MySQL Database Training",
+        "text": "Understand database creation, SQL queries, data storage, and how PHP connects with MySQL for real-world applications.",
+        "tag": "Database Learning"
+      },
+      {
+        "title": "Dynamic Website Development",
+        "text": "Build interactive and functional websites with login systems, forms, user authentication, and data management features.",
+        "tag": "Real Projects"
+      },
+      {
+        "title": "Form Handling & APIs",
+        "text": "Learn how websites process user data, manage forms, and connect with APIs to create modern web functionality.",
+        "tag": "Modern Development"
+      },
+      {
+        "title": "100% Practical Coding",
+        "text": "Focus on hands-on implementation with coding exercises, debugging, and project building instead of theory-heavy learning.",
+        "tag": "Hands-On Training"
+      },
+      {
+        "title": "Mentorship & Guidance",
+        "text": "Get support from experienced trainers who simplify complex concepts and guide you throughout your development journey.",
+        "tag": "Easy Learning"
+      },
+      {
+        "title": "Live Project Experience",
+        "text": "Work on practical projects that help you understand how professional websites and backend systems are developed.",
+        "tag": "Industry Practice"
+      },
+      {
+        "title": "Certificate & Career Support",
+        "text": "Receive a course completion certificate along with guidance for internships, freelancing, and web development opportunities.",
+        "tag": "Career Growth"
+      }
+    ],
+    "stats": [
+      {
+        "value": "2000+",
+        "label": "Students Trained"
+      },
+      {
+        "value": "95%",
+        "label": "Practical Learning Focus"
+      },
+      {
+        "value": "100%",
+        "label": "Project-Based Training"
+      },
+      {
+        "value": "4.9★",
+        "label": "Student Rating"
+      }
+    ]
+  },
+  "why": {
+    "badge": "Why Rank Up Digitaly",
+    "title": "Why We Offer One of the Best PHP Courses in Chandigarh",
+    "subtitle": "We focus on practical web development training, beginner-friendly learning, and real project experience to help students build strong backend development skills.",
+    "cards": [
+      {
+        "title": "Industry-Focused PHP Training",
+        "text": "Learn modern PHP development concepts through practical coding sessions, real-world examples, and project-based implementation."
+      },
+      {
+        "title": "Structured Learning Roadmap",
+        "text": "Our curriculum is designed step-by-step so beginners can understand backend development, databases, and server-side programming easily."
+      },
+      {
+        "title": "Personal Mentorship & Doubt Support",
+        "text": "Get guidance from trainers whenever you face coding problems, debugging issues, or development-related confusion."
+      },
+      {
+        "title": "Hands-On Development Practice",
+        "text": "Build dynamic websites, forms, authentication systems, and backend projects through continuous practical implementation."
+      },
+      {
+        "title": "Live Project Experience",
+        "text": "Work on real development projects that help you understand how professional web applications are created and managed."
+      },
+      {
+        "title": "Career & Freelancing Guidance",
+        "text": "Learn the skills needed for internships, freelance projects, and future opportunities in web development and backend programming."
+      }
+    ],
+    "impact": {
+      "title": "Our Impact",
+      "text": "Helping students build practical coding and web development skills",
+      "stats": [
+        {
+          "value": "2000+",
+          "label": "Students Trained"
+        },
+        {
+          "value": "95%",
+          "label": "Practical Learning Focus"
+        },
+        {
+          "value": "100%",
+          "label": "Project-Based Training"
+        },
+        {
+          "value": "4.9★",
+          "label": "Student Rating"
+        }
+      ],
+      "ratingTitle": "⭐ 4.9/5 Student Rating",
+      "ratingText": "Based on feedback from students learning web development and PHP programming"
+    }
+  },
+  "curriculum": {
+    "badge": "Detailed Curriculum",
+    "title": "Complete PHP Course Curriculum in Chandigarh",
+    "subtitle": "A practical step-by-step PHP training program designed to help students learn backend development, databases, and dynamic website creation with real coding practice.",
+    "tabs": [
+      {
+        "name": "PHP Fundamentals",
+        "modules": [
+          {
+            "number": "1",
+            "title": "Introduction to PHP",
+            "subtitle": "1 Week",
+            "topics": [
+              "What is PHP & Server-Side Programming",
+              "Setting Up Local Development Environment",
+              "PHP Syntax & Variables",
+              "Output, Comments & Data Types"
+            ],
+            "tag": "Fundamentals"
+          },
+          {
+            "number": "2",
+            "title": "PHP Logic & Functions",
+            "subtitle": "2 Weeks",
+            "topics": [
+              "Conditional Statements & Loops",
+              "Functions & Arrays",
+              "String & Number Operations",
+              "Practical Coding Exercises"
+            ],
+            "tag": "Core Concepts"
+          },
+          {
+            "number": "3",
+            "title": "Form Handling in PHP",
+            "subtitle": "1 Week",
+            "topics": [
+              "GET & POST Methods",
+              "HTML Forms with PHP",
+              "User Input Validation",
+              "File Upload Basics"
+            ],
+            "tag": "Practical"
+          }
+        ]
+      },
+      {
+        "name": "Database & Backend",
+        "modules": [
+          {
+            "number": "1",
+            "title": "MySQL Database Basics",
+            "subtitle": "2 Weeks",
+            "topics": [
+              "Introduction to Databases",
+              "Creating Tables & Databases",
+              "SQL Queries & Data Management",
+              "Insert, Update & Delete Operations"
+            ],
+            "tag": "Database"
+          },
+          {
+            "number": "2",
+            "title": "PHP with MySQL Integration",
+            "subtitle": "2 Weeks",
+            "topics": [
+              "Connecting PHP with MySQL",
+              "Dynamic Data Display",
+              "User Registration Systems",
+              "Login & Authentication"
+            ],
+            "tag": "Backend"
+          },
+          {
+            "number": "3",
+            "title": "Sessions & Security",
+            "subtitle": "1 Week",
+            "topics": [
+              "PHP Sessions & Cookies",
+              "Password Encryption Basics",
+              "Form Security Techniques",
+              "Error Handling"
+            ],
+            "tag": "Security"
+          }
+        ]
+      },
+      {
+        "name": "Projects & Advanced Concepts",
+        "modules": [
+          {
+            "number": "1",
+            "title": "Dynamic Website Projects",
+            "subtitle": "2 Weeks",
+            "topics": [
+              "Building Dynamic Web Pages",
+              "Admin Panel Basics",
+              "CRUD Application Development",
+              "Project Structure Management"
+            ],
+            "tag": "Projects"
+          },
+          {
+            "number": "2",
+            "title": "API & Advanced PHP Concepts",
+            "subtitle": "1 Week",
+            "topics": [
+              "Introduction to APIs",
+              "Working with JSON Data",
+              "PHP Best Practices",
+              "Code Optimization Basics"
+            ],
+            "tag": "Advanced"
+          },
+          {
+            "number": "3",
+            "title": "Final Live Project",
+            "subtitle": "1 Week",
+            "topics": [
+              "Create a Complete Dynamic Website",
+              "Database Integration",
+              "User Authentication Features",
+              "Project Deployment Basics"
+            ],
+            "tag": "Industry Practice"
+          }
+        ]
+      }
+    ],
+    "cta": {
+      "label": "Download Full PHP Course Curriculum →",
+      "text": "Get detailed information about modules, backend development topics, practical projects, and training structure."
+    }
+  },
+  "benefits": {
+    "badge": "Rank Up Digitaly Advantage",
+    "title": "PHP Course in Chandigarh With<br><span>Practical Backend Development Training</span>",
+    "subtitle": "Learn PHP programming, MySQL databases, backend logic, and dynamic website development through practical coding sessions, live projects, and real-world implementation.",
+    "cards": [
+      {
+        "icon": "code",
+        "title": "Learn PHP from Scratch",
+        "text": "Start as a beginner and understand backend development step-by-step with easy-to-follow coding sessions."
+      },
+      {
+        "icon": "database",
+        "title": "MySQL Database Training",
+        "text": "Learn how databases work, manage data, and connect PHP applications with MySQL professionally."
+      },
+      {
+        "icon": "laptop-code",
+        "title": "Dynamic Website Development",
+        "text": "Build responsive and dynamic web applications with forms, authentication systems, and backend functionality."
+      },
+      {
+        "icon": "globe",
+        "title": "Real Project Experience",
+        "text": "Work on practical development projects that simulate real-world website and application workflows."
+      },
+      {
+        "icon": "terminal",
+        "title": "100% Practical Coding",
+        "text": "Focus on coding practice, debugging, and implementation instead of theory-heavy classroom learning."
+      },
+      {
+        "icon": "user-graduate",
+        "title": "Beginner-Friendly Learning",
+        "text": "Learn backend programming concepts in a simple way with support from experienced trainers."
+      },
+      {
+        "icon": "users",
+        "title": "Small Batch Size",
+        "text": "Limited students in each batch ensure better interaction, personalized guidance, and focused learning."
+      },
+      {
+        "icon": "certificate",
+        "title": "Certificate & Career Support",
+        "text": "Receive certification and guidance for internships, freelancing, and future opportunities in web development."
+      },
+      {
+        "icon": "comments",
+        "title": "Mentorship & Doubt Solving",
+        "text": "Get continuous support for coding issues, backend logic, project guidance, and debugging challenges."
+      },
+      {
+        "icon": "tasks",
+        "title": "Assignments & Coding Practice",
+        "text": "Improve problem-solving skills through regular coding tasks, exercises, and backend development practice."
+      },
+      {
+        "icon": "rocket",
+        "title": "Build Real Development Confidence",
+        "text": "Gain confidence to create dynamic websites independently and work on real development projects professionally."
+      }
+    ],
+    "steps": {
+      "badge": "your journey",
+      "title": "Your PHP Learning Journey in 4 Simple Steps",
+      "text": "At <strong>Rank Up Digitaly</strong>, we guide you from beginner to backend developer step-by-step.",
+      "items": [
+        {
+          "title": "Join the Training",
+          "text": "Start learning PHP programming and backend development from the fundamentals."
+        },
+        {
+          "title": "Learn Core Concepts",
+          "text": "Understand PHP syntax, databases, forms, authentication, and server-side programming step-by-step."
+        },
+        {
+          "title": "Build Live Projects",
+          "text": "Practice coding daily and work on real dynamic website development projects."
+        },
+        {
+          "title": "Become Job Ready",
+          "text": "Use your backend development skills for internships, freelancing, and professional web development opportunities."
+        }
+      ],
+      "trust": "Trusted by future developers and coding learners • <strong>Rank Up Digitaly</strong>"
+    },
+    "footer": "<strong>Rank Up Digitaly</strong> — Trusted PHP Training Institute in Chandigarh • Practical Coding • Backend Development • Live Projects"
+  },
+  "group": {
+    "badge": "Rank Up Digitaly exclusive",
+    "title": "Group Discount<br><span>Learn PHP Together &amp; Save More</span>",
+    "discountTitle": "Join with Three or More Friends & Get a Special Discount",
+    "discountText": "Learning backend development becomes more exciting when you grow together. Bring your friends, classmates, or team members and enjoy a <strong> special group discount </strong> on our PHP course in Chandigarh.",
+    "discountCta": "GET DISCOUNT",
+    "skillsTitle": "Skills You Will Gain with Our PHP Course in Chandigarh",
+    "skillsBadge": "Backend Development Training Program",
+    "skills": [
+      {
+        "icon": "code",
+        "name": "PHP Programming",
+        "text": "Learn server-side scripting fundamentals"
+      },
+      {
+        "icon": "database",
+        "name": "MySQL Database Skills",
+        "text": "Create and manage databases professionally"
+      },
+      {
+        "icon": "window-maximize",
+        "name": "Form Handling",
+        "text": "Process user input and dynamic data"
+      },
+      {
+        "icon": "user-lock",
+        "name": "Authentication Systems",
+        "text": "Build login and registration features"
+      },
+      {
+        "icon": "layer-group",
+        "name": "CRUD Operations",
+        "text": "Create, update, delete, and manage data"
+      },
+      {
+        "icon": "globe",
+        "name": "Dynamic Website Development",
+        "text": "Build interactive and functional websites"
+      },
+      {
+        "icon": "cloud",
+        "name": "API Integration Basics",
+        "text": "Work with JSON and external APIs"
+      },
+      {
+        "icon": "shield-alt",
+        "name": "Backend Security Basics",
+        "text": "Protect forms and user data securely"
+      },
+      {
+        "icon": "bug",
+        "name": "Debugging Skills",
+        "text": "Identify and fix coding issues effectively"
+      },
+      {
+        "icon": "laptop-code",
+        "name": "Live Project Experience",
+        "text": "Build real backend development projects"
+      },
+      {
+        "icon": "lightbulb",
+        "name": "Programming Logic",
+        "text": "Improve problem-solving and coding thinking"
+      },
+      {
+        "icon": "rocket",
+        "name": "Career-Ready Development Skills",
+        "text": "Prepare for internships and freelance work"
+      }
+    ],
+    "requestCta": "REQUEST FOR A Demo Class",
+    "requestText": "Limited seats • Next PHP development batch starts soon — reserve your spot now at Rank Up Digitaly",
+    "footer": "<strong>Rank Up Digitaly</strong> — transform your future with modern backend development skills"
+  },
+  "faq": {
+    "badge": "got questions?",
+    "title": "Frequently Asked <span>Questions</span>",
+    "items": [
+      {
+        "q": "Do I need coding experience to join this PHP course in Chandigarh?",
+        "a": "No, this PHP training program is beginner-friendly. You can start learning backend development even if you have no prior coding experience."
+      },
+      {
+        "q": "What will I learn in this PHP course?",
+        "a": "You will learn PHP programming, MySQL databases, form handling, authentication systems, CRUD operations, backend logic, and dynamic website development with practical projects."
+      },
+      {
+        "q": "Is this PHP course suitable for beginners?",
+        "a": "Yes, the course is designed step-by-step for beginners who want to start their journey in web development and backend programming."
+      },
+      {
+        "q": "Will I work on live projects during the training?",
+        "a": "Yes, practical implementation is a major part of the course. You will build dynamic websites and real backend development projects during training."
+      },
+      {
+        "q": "Will I learn MySQL with PHP?",
+        "a": "Yes, you will learn how to connect PHP with MySQL databases, manage data, run queries, and build database-driven web applications."
+      },
+      {
+        "q": "Can I become a web developer after completing this course?",
+        "a": "This course helps you build strong backend development skills required for internships, freelance work, and web development career opportunities."
+      },
+      {
+        "q": "Do you provide a certificate after completion?",
+        "a": "Yes, you will receive a course completion certificate after successfully finishing the PHP training program."
+      },
+      {
+        "q": "What is the duration of the PHP course?",
+        "a": "The duration depends on the training structure and learning pace, but the curriculum is designed to cover both fundamentals and practical backend development concepts properly."
+      },
+      {
+        "q": "Do you offer online and offline PHP classes in Chandigarh?",
+        "a": "Yes, we provide both classroom and online PHP training so students can learn according to their comfort and schedule."
+      },
+      {
+        "q": "Is there a free demo class available?",
+        "a": "Yes, you can attend a free demo class to understand our teaching style, practical approach, and course structure before joining."
+      }
+    ],
+    "info": [
+      {
+        "title": "Related Development Courses",
+        "tags": [
+          "Web Development Course",
+          "MySQL Training",
+          "Backend Development",
+          "Full Stack Basics",
+          "Programming Classes"
+        ],
+        "links": []
+      },
+      {
+        "title": "Important Skills",
+        "tags": [
+          "PHP Programming",
+          "MySQL Database",
+          "Backend Logic",
+          "CRUD Operations",
+          "Dynamic Websites"
+        ],
+        "links": [],
+        "text": "Learn practical backend development skills used in modern web applications and real-world projects."
+      },
+      {
+        "title": "Learning Topics",
+        "tags": [],
+        "links": [
+          "PHP Fundamentals",
+          "MySQL Database",
+          "Form Handling",
+          "Authentication Systems",
+          "Dynamic Website Projects"
+        ]
+      }
+    ],
+    "help": "Still have questions? Talk to our course advisor"
+  },
+  "contact": {
+    "badge": "GET IN TOUCH",
+    "title": "PHP Course in Chandigarh",
+    "titleSub": "Start Your Backend Development Journey Today",
+    "paragraphs": [
+      "Looking for the <strong>best PHP course in Chandigarh</strong>? At <strong>Rank Up Digitaly</strong>, we help students and beginners learn backend development with practical coding, real projects, and industry-focused training. Learn how dynamic websites work, understand server-side programming, and build modern web applications step-by-step.",
+      "Join <strong>2000+ students</strong> who have improved their coding and web development skills through our practical learning approach. Learn PHP, MySQL, authentication systems, form handling, and dynamic website development with hands-on implementation."
+    ],
+    "tags": [
+      "PHP Course in Chandigarh",
+      "PHP Training Institute",
+      "Backend Development Course",
+      "Learn PHP and MySQL",
+      "Web Development Classes",
+      "Dynamic Website Development"
+    ],
+    "info": [
+      {
+        "icon": "phone-alt",
+        "title": "Call Us",
+        "lines": [
+          "+91 62846 86544"
+        ]
+      },
+      {
+        "icon": "envelope",
+        "title": "Email Us",
+        "lines": [
+          "rankupdigitaly@gmail.com",
+          "info@rankupdigitaly.com"
+        ]
+      },
+      {
+        "icon": "map-marker-alt",
+        "title": "Visit Us",
+        "lines": [
+          "SCO 78, near Sohana Gurudwara",
+          "Mohali-Chandigarh"
+        ]
+      },
+      {
+        "icon": "clock",
+        "title": "Working Hours",
+        "lines": [
+          "Mon - Sat: 9:00 AM - 8:00 PM",
+          "Sunday: 10:00 AM - 4:00 PM"
+        ]
+      }
+    ],
+    "trust": [
+      "Beginner-Friendly Coding Training",
+      "100% Practical Development Learning",
+      "Live Projects & Personal Mentorship",
+      "2000+ Students Trained"
+    ],
+    "form": {
+      "title": "Get Free Course Counseling",
+      "text": "Fill the form and we will contact you shortly",
+      "courses": [
+        "PHP Course",
+        "Web Development Course",
+        "Backend Development Training",
+        "MySQL Database Training"
+      ],
+      "consent": "I agree to receive calls/WhatsApp messages regarding my course inquiry",
+      "submit": "Request Free Callback",
+      "secure": "Your information is 100% secure.",
+      "successTitle": "Thank You!",
+      "successText": "We will contact you shortly."
+    },
+    "location": {
+      "title": "Visit Our Chandigarh Center",
+      "text": "Learn backend development in a practical and professional environment",
+      "lines": [
+        "SCO 78, near Sohana Gurudwara, Mohali-Chandigarh",
+        "20 mins from Railway Station",
+        "10 mins from Bus Stand"
+      ]
+    }
+  },
+  "tagline": "⚡ Rank Up Digitaly — Elevate Your Digital Presence ⚡"
+}

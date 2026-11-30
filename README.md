@@ -1,36 +1,35 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Rank Up Digitaly — website (Next.js)
 
-## Getting Started
+The new rankupdigitaly.com: Next.js 16 + Tailwind CSS 4, exported as a fully static site.
+Content is the same as the old HTML site (`../rank-up-final/rank-up`) and every indexed URL is kept.
 
-First, run the development server:
+## Commands
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+| Command | What it does |
+|---|---|
+| `npm run dev` | Local dev server at http://localhost:3000 |
+| `npm run build` | Writes the deployable site to `out/` (also regenerates `public/_redirects`) |
+| `npm start` | Serves `out/` at http://localhost:4173 to check the production build |
+| `npm run extract` | Re-imports page text from the old site into `content/*.json` |
+| `npm run assets` | Re-copies and compresses images from the old site into `public/` |
+| `node scripts/audit.mjs` | After a build: checks each old page's text exists on the new page, plus titles / canonical / h1 |
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Deploying to Netlify
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Run `npm run build`, then drag the **`out`** folder onto the site's *Deploys* page (or connect the repo with
+build command `npm run build` and publish directory `out`). `out/_redirects` 301-redirects the old URLs.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Where things live
 
-## Learn More
+- `content/` — all page copy (JSON). Edit text here; the design reads from it.
+- `lib/site.ts` — phone, email, social links and the navigation menus.
+- `lib/seo.ts` — titles/canonicals/Open Graph and structured data (Course, FAQ, Breadcrumb, Organization).
+- `components/pages/` — templates for course, Patiala and service pages.
+- `components/motion/` — GSAP scroll animations, Lenis smooth scroll, tsParticles background.
+- `design-system/MASTER.md` — colours, type and motion rules (from the UI UX Pro Max skill).
 
-To learn more about Next.js, take a look at the following resources:
+## URLs
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- Chandigarh courses: `/courses/<slug>` · languages: `/languages/<slug>` · services: `/services/<slug>`
+- Patiala courses: `/<slug>` (e.g. `/seo-course-in-patiala`, as their canonical tags declared) · hub: `/patiala-branch`
+- `/about`, `/contact-us`, `/sitemap.xml`, `/robots.txt`

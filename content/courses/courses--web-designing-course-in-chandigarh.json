@@ -1,0 +1,706 @@
+{
+  "slug": "web-designing-course-in-chandigarh",
+  "section": "courses",
+  "kind": "course",
+  "sourceFile": "courses/Web-Designing-Course-in-Chandigarh.html",
+  "meta": {
+    "title": "Web Designing Course in Chandigarh | Best Web Design Training Institute - Rank Up Digitaly",
+    "description": "Join the best Web Designing Course in Chandigarh at Rank Up Digitaly. Learn HTML, CSS, JavaScript, responsive web design, UI design, website layouts, and practical frontend development with live projects and expert training.",
+    "keywords": "Web Designing Course in Chandigarh, Best Web Designing Course in Chandigarh, Website Designing Course Chandigarh, Web Design Training Institute Chandigarh, HTML CSS Course Chandigarh, Responsive Web Design Course, Frontend Web Design Training, UI Web Design Course, Website Development Course Chandigarh, Web Designer Course Chandigarh",
+    "ogTitle": "Web Designing Course in Chandigarh | Rank Up Digitaly",
+    "ogDescription": "Learn modern website designing with practical training at Rank Up Digitaly. Master HTML, CSS, JavaScript, responsive layouts, UI design, and live web design projects with expert mentorship and hands-on learning."
+  },
+  "hero": {
+    "badge": "⭐ Web Designing Course in Chandigarh with Practical Website Projects",
+    "title": "Web Designing Course in Chandigarh",
+    "subtitle": "Become a professional web designer with the <strong>Web Designing Course in Chandigarh</strong> at Rank Up Digitaly. Learn HTML, CSS, JavaScript, responsive website design, UI design, layouts, animations, and modern frontend development through practical learning, live projects, and industry-focused training.",
+    "features": [
+      "Beginner to Advanced Web Design Training",
+      "100% Practical Website Designing",
+      "Free Demo Class Available",
+      "HTML, CSS & JavaScript Training",
+      "Live Projects & Portfolio Building",
+      "Certification & Career Guidance"
+    ],
+    "ctas": [
+      "Start Free Demo Class →",
+      "Download Web Designing Curriculum"
+    ],
+    "stats": [
+      {
+        "value": "2000+",
+        "label": "Students Trained"
+      },
+      {
+        "value": "95%",
+        "label": "Practical Design Focus"
+      },
+      {
+        "value": "100%",
+        "label": "Project-Based Learning"
+      },
+      {
+        "value": "4.9★",
+        "label": "Student Rating"
+      }
+    ],
+    "mediaText": "Watch Web Designing Course Demo (2 min)",
+    "cards": [
+      {
+        "title": "Website UI Design",
+        "text": "Create Modern Responsive Layouts"
+      },
+      {
+        "title": "HTML, CSS & JavaScript",
+        "text": "Build Interactive Websites"
+      },
+      {
+        "title": "Responsive Web Design",
+        "text": "Mobile-Friendly Website Development"
+      }
+    ]
+  },
+  "problem": {
+    "badge": "The Reality Check",
+    "title": "Struggling to Learn Website Designing?<br>Master Modern UI &amp; Frontend Skills with the Web Designing Course in Chandigarh.",
+    "subtitle": "Many students learn web designing from random tutorials but still fail to create professional websites. At Rank Up Digitaly, our <strong>Web Designing Course in Chandigarh</strong> focuses on practical website development, responsive design, HTML, CSS, JavaScript, UI creation, and project-based frontend training.",
+    "problemTitle": "The Problem",
+    "problems": [
+      {
+        "title": "Tutorial Dependency Without Practical Skills",
+        "text": "Many students watch endless web design tutorials but cannot build websites independently."
+      },
+      {
+        "title": "Confusion in HTML, CSS & JavaScript",
+        "text": "Beginners often struggle with layouts, responsive design, styling, website structure, and frontend interactions."
+      },
+      {
+        "title": "No Real Website Project Experience",
+        "text": "Many courses focus only on theory instead of practical website designing and frontend projects."
+      },
+      {
+        "title": "Outdated Web Design Methods",
+        "text": "Students often learn old website practices instead of modern responsive design workflows."
+      },
+      {
+        "title": "Lack of Portfolio & Career-Ready Skills",
+        "text": "Many learners complete courses without live projects, responsive website experience, or professional portfolio development."
+      }
+    ],
+    "solutionTitle": "Our Solution",
+    "solutions": [
+      {
+        "title": "Complete Web Designing Training",
+        "text": "Learn web designing from beginner to advanced level with structured frontend training."
+      },
+      {
+        "title": "Practical HTML, CSS & JavaScript Learning",
+        "text": "Master responsive layouts, styling techniques, animations, and interactive website development."
+      },
+      {
+        "title": "Live Website Project Development",
+        "text": "Build responsive websites, landing pages, portfolios, and real frontend design projects."
+      },
+      {
+        "title": "Modern Web Design Workflow",
+        "text": "Learn responsive design, GitHub workflow, UI principles, and modern frontend development practices."
+      },
+      {
+        "title": "Career-Focused Web Design Training",
+        "text": "Build a strong web design portfolio and prepare for internships, freelance projects, and frontend web design opportunities."
+      }
+    ],
+    "stats": [
+      {
+        "value": "2000+",
+        "label": "Students Trained"
+      },
+      {
+        "value": "95%",
+        "label": "Practical Design Focus"
+      },
+      {
+        "value": "100%",
+        "label": "Project-Based Learning"
+      },
+      {
+        "value": "4.9★",
+        "label": "Student Rating"
+      }
+    ],
+    "cta": {
+      "label": "Join the Web Designing Course in Chandigarh →",
+      "text": "Learn website designing with live projects, responsive frontend training, and practical website development sessions at Rank Up Digitaly."
+    }
+  },
+  "highlights": {
+    "badge": "What You'll Master",
+    "title": "What Makes This the Best Web Designing Course in Chandigarh",
+    "subtitle": "Everything you need to become a professional web designer with practical website designing training, responsive layouts, UI development, frontend technologies, and real-world website project experience.",
+    "cards": [
+      {
+        "title": "Modern Website Designing",
+        "text": "Learn modern website designing from beginner to advanced level including layouts, visual structure, responsive design, and user-friendly website creation.",
+        "tag": "Web Design Mastery"
+      },
+      {
+        "title": "HTML, CSS & JavaScript",
+        "text": "Master HTML structure, CSS styling, JavaScript basics, animations, and interactive frontend website development.",
+        "tag": "Frontend Skills"
+      },
+      {
+        "title": "Responsive Web Design",
+        "text": "Learn mobile-friendly website development, responsive layouts, media queries, and cross-device web optimization.",
+        "tag": "Responsive Design"
+      },
+      {
+        "title": "Real Website Project Development",
+        "text": "Build business websites, landing pages, portfolios, and real frontend projects with practical implementation.",
+        "tag": "Live Projects"
+      },
+      {
+        "title": "Modern Frontend Workflow",
+        "text": "Learn GitHub workflow, website deployment, debugging, responsive optimization, and modern frontend development practices.",
+        "tag": "Industry Ready"
+      },
+      {
+        "title": "Career-Oriented Web Design Training",
+        "text": "Develop practical website designing skills required for internships, freelance work, and frontend web designer opportunities.",
+        "tag": "Career Focused"
+      },
+      {
+        "title": "Daily Practical Design Sessions",
+        "text": "Practice web designing every day with hands-on website development sessions to improve frontend confidence and creativity.",
+        "tag": "Hands-On Learning"
+      },
+      {
+        "title": "Certification & Portfolio Development",
+        "text": "Build a professional web design portfolio with live website projects and receive a recognized course completion certificate.",
+        "tag": "Professional Growth"
+      }
+    ],
+    "stats": [
+      {
+        "value": "2000+",
+        "label": "Students Trained"
+      },
+      {
+        "value": "95%",
+        "label": "Practical Design Focus"
+      },
+      {
+        "value": "100%",
+        "label": "Project-Based Learning"
+      },
+      {
+        "value": "4.9★",
+        "label": "Student Rating"
+      }
+    ]
+  },
+  "why": {
+    "badge": "Why Rank Up Digitaly",
+    "title": "Why We Offer the Best Web Designing Course in Chandigarh",
+    "subtitle": "Our Web Designing Course in Chandigarh focuses on practical website development, modern frontend workflows, responsive design, and industry-ready web designer training.",
+    "cards": [
+      {
+        "title": "Industry-Experienced Web Design Trainers",
+        "text": "Learn website designing from experienced frontend professionals who simplify concepts like responsive layouts, UI design, animations, and frontend development workflows."
+      },
+      {
+        "title": "Structured Web Designing Curriculum",
+        "text": "Our web design training program is designed step-by-step to help students master frontend website development properly."
+      },
+      {
+        "title": "Complete Design Support & Mentorship",
+        "text": "Get doubt-solving sessions, website project guidance, and personalized mentorship throughout your web designing journey."
+      },
+      {
+        "title": "Daily Practical Website Practice",
+        "text": "Practice frontend designing regularly with live website development sessions that improve real-world web design confidence."
+      },
+      {
+        "title": "Small Batch Interactive Learning",
+        "text": "Smaller batch sizes ensure better interaction, design attention, and deeper frontend website understanding."
+      },
+      {
+        "title": "Trusted by Future Web Designers",
+        "text": "Thousands of students have improved their website designing skills through our Web Designing Course in Chandigarh."
+      }
+    ],
+    "impact": {
+      "title": "Our Impact",
+      "text": "Helping students become confident web designers with practical frontend training and live website project development",
+      "stats": [
+        {
+          "value": "2000+",
+          "label": "Students Trained"
+        },
+        {
+          "value": "95%",
+          "label": "Practical Design Focus"
+        },
+        {
+          "value": "100%",
+          "label": "Project-Based Learning"
+        },
+        {
+          "value": "4.9★",
+          "label": "Student Rating"
+        }
+      ],
+      "ratingTitle": "⭐ Rated Among the Best Web Designing Courses in Chandigarh",
+      "ratingText": "Based on feedback from students learning website designing, responsive development, UI creation, and modern frontend workflows."
+    }
+  },
+  "curriculum": {
+    "badge": "Detailed Curriculum",
+    "title": "Complete Web Designing Course Curriculum in Chandigarh",
+    "subtitle": "A complete step-by-step web designing training program designed for students who want to master responsive website development, HTML, CSS, JavaScript, frontend UI design, animations, and modern website creation with practical learning.",
+    "tabs": [
+      {
+        "name": "Web Design Fundamentals",
+        "modules": [
+          {
+            "number": "1",
+            "title": "HTML5, CSS3 & Responsive Design",
+            "topics": [
+              "Semantic HTML Structure",
+              "CSS Flexbox & Grid",
+              "Responsive Web Design",
+              "Modern UI Styling"
+            ],
+            "tag": "Web Design Basics"
+          },
+          {
+            "number": "2",
+            "title": "JavaScript Fundamentals",
+            "topics": [
+              "Variables & Functions",
+              "DOM Manipulation",
+              "Interactive Website Features",
+              "Animations & Events"
+            ],
+            "tag": "Frontend Interactions"
+          },
+          {
+            "number": "3",
+            "title": "Website Design Workflow",
+            "topics": [
+              "VS Code Setup",
+              "Git & GitHub Basics",
+              "Frontend Development Workflow",
+              "Website Folder Structure"
+            ],
+            "tag": "Workflow"
+          }
+        ]
+      },
+      {
+        "name": "Frontend Website Development",
+        "modules": [
+          {
+            "number": "1",
+            "title": "Modern Website Layout Development",
+            "topics": [
+              "Responsive Layout Building",
+              "Navigation & Hero Sections",
+              "Landing Page Design",
+              "Modern Website Structure"
+            ],
+            "tag": "Layout Design"
+          },
+          {
+            "number": "2",
+            "title": "UI Design & Frontend Styling",
+            "topics": [
+              "Typography & Color Theory",
+              "Hover Effects & Animations",
+              "Responsive UI Components",
+              "Modern Web Design Trends"
+            ],
+            "tag": "UI Design"
+          },
+          {
+            "number": "3",
+            "title": "Website Optimization & Deployment",
+            "topics": [
+              "Website Performance Basics",
+              "Responsive Optimization",
+              "Hosting & Deployment",
+              "Frontend Best Practices"
+            ],
+            "tag": "Website Deployment"
+          }
+        ]
+      },
+      {
+        "name": "Advanced Design & Projects",
+        "modules": [
+          {
+            "number": "1",
+            "title": "Advanced Frontend Design",
+            "topics": [
+              "Advanced CSS Animations",
+              "Interactive UI Effects",
+              "Modern Design Techniques",
+              "Professional Frontend Workflow"
+            ],
+            "tag": "Advanced Design"
+          },
+          {
+            "number": "2",
+            "title": "GitHub & Professional Workflow",
+            "topics": [
+              "GitHub Version Control",
+              "Project Workflow Management",
+              "Frontend Project Structure",
+              "Professional Website Workflow"
+            ],
+            "tag": "Workflow Management"
+          },
+          {
+            "number": "3",
+            "title": "Live Website Projects",
+            "topics": [
+              "Business Website Development",
+              "Portfolio Website Creation",
+              "Responsive Landing Pages",
+              "Industry-Level Frontend Projects"
+            ],
+            "tag": "Real Projects"
+          }
+        ]
+      }
+    ],
+    "cta": {
+      "label": "Download Full Web Designing Course Curriculum →",
+      "text": "Get complete details of our Web Designing Course in Chandigarh, including responsive website development, frontend UI design, and live project training."
+    }
+  },
+  "benefits": {
+    "badge": "Rank Up Digitaly Advantage",
+    "title": "Web Designing Course in Chandigarh<br><span>Practical Website Designing Benefits</span>",
+    "subtitle": "Learn website designing, responsive frontend development, UI creation, and modern web design workflows with the <strong>Web Designing Course in Chandigarh</strong> through practical projects, live website development, and industry-focused training.",
+    "cards": [
+      {
+        "icon": "globe",
+        "title": "Complete Website Designing Training",
+        "text": "Learn website designing from beginner to advanced level with structured frontend development learning."
+      },
+      {
+        "icon": "code",
+        "title": "HTML, CSS & JavaScript Skills",
+        "text": "Master frontend technologies, responsive layouts, animations, and interactive website design concepts."
+      },
+      {
+        "icon": "palette",
+        "title": "Modern UI & Responsive Design",
+        "text": "Learn responsive website layouts, mobile-friendly design, UI styling, and modern frontend workflows."
+      },
+      {
+        "icon": "laptop-code",
+        "title": "100% Practical Web Design Training",
+        "text": "Build websites daily with practical frontend sessions and live web design project practice."
+      },
+      {
+        "icon": "mobile-screen-button",
+        "title": "Responsive Website Development",
+        "text": "Create mobile-friendly websites optimized for desktops, tablets, and smartphones."
+      },
+      {
+        "icon": "user-graduate",
+        "title": "Beginner-Friendly Learning",
+        "text": "Learn frontend website designing step-by-step with easy explanations and guided practical sessions."
+      },
+      {
+        "icon": "users",
+        "title": "Small Batch Interactive Sessions",
+        "text": "Smaller batches ensure better design interaction, mentorship, and practical frontend attention."
+      },
+      {
+        "icon": "certificate",
+        "title": "Certification & Portfolio Building",
+        "text": "Build a professional web design portfolio and receive a recognized course completion certificate."
+      },
+      {
+        "icon": "comments",
+        "title": "Complete Design Support",
+        "text": "Get full frontend guidance, doubt-solving sessions, and mentorship throughout your web designing journey."
+      },
+      {
+        "icon": "tasks",
+        "title": "Live Website Assignments",
+        "text": "Practice website development with real-world assignments and practical frontend design tasks."
+      },
+      {
+        "icon": "briefcase",
+        "title": "Career-Oriented Web Design Training",
+        "text": "Prepare for frontend web designer jobs, internships, and freelance website development opportunities."
+      }
+    ],
+    "steps": {
+      "badge": "your journey",
+      "title": "Your Web Designing Learning Journey in 4 Steps",
+      "text": "At <strong>Rank Up Digitaly</strong>, we guide you step-by-step toward becoming a professional web designer.",
+      "items": [
+        {
+          "title": "Learn Frontend Fundamentals",
+          "text": "Start with HTML, CSS, JavaScript, and responsive website development basics."
+        },
+        {
+          "title": "Master Modern Web Design",
+          "text": "Learn layouts, UI styling, responsive workflows, animations, and frontend design techniques."
+        },
+        {
+          "title": "Build Live Website Projects",
+          "text": "Create responsive websites, landing pages, portfolios, and real frontend projects."
+        },
+        {
+          "title": "Launch Your Web Design Career",
+          "text": "Build your portfolio, improve frontend confidence, and prepare for web designing opportunities."
+        }
+      ],
+      "trust": "Trusted by future web designers • <strong>Rank Up Digitaly</strong>"
+    },
+    "footer": "<strong>Rank Up Digitaly</strong> — Web Designing Course in Chandigarh • Frontend Website Training • Live Projects • Practical Learning"
+  },
+  "group": {
+    "badge": "Rank Up Digitaly Exclusive",
+    "title": "Web Designing Course in Chandigarh<br><span>Learn Website Designing Together</span>",
+    "discountTitle": "Join with Friends & Unlock Special Group Discounts",
+    "discountText": "Join our <strong> Web Designing Course in Chandigarh </strong> with three or more students and unlock exclusive group discounts. Learn responsive website development, HTML, CSS, JavaScript, UI design, and frontend project creation together while saving more.",
+    "discountCta": "GET GROUP DISCOUNT",
+    "skillsTitle": "Skills You Will Gain with Our Web Designing Course in Chandigarh",
+    "skillsBadge": "Frontend Website Designing Training Program",
+    "skills": [
+      {
+        "icon": "html5",
+        "name": "HTML5 Website Structure",
+        "text": "Build modern website layouts"
+      },
+      {
+        "icon": "css3-alt",
+        "name": "CSS3 & Styling",
+        "text": "Design modern responsive websites"
+      },
+      {
+        "icon": "js",
+        "name": "JavaScript Fundamentals",
+        "text": "Add website interactivity & animations"
+      },
+      {
+        "icon": "mobile-screen",
+        "name": "Responsive Web Design",
+        "text": "Create mobile-friendly websites"
+      },
+      {
+        "icon": "palette",
+        "name": "UI & Layout Designing",
+        "text": "Build visually attractive interfaces"
+      },
+      {
+        "icon": "code",
+        "name": "Frontend Development",
+        "text": "Create interactive web pages"
+      },
+      {
+        "icon": "github",
+        "name": "Git & GitHub Workflow",
+        "text": "Learn professional version control"
+      },
+      {
+        "icon": "cloud-upload-alt",
+        "name": "Website Deployment",
+        "text": "Host live websites online"
+      },
+      {
+        "icon": "laptop-code",
+        "name": "Live Website Projects",
+        "text": "Build portfolio-ready websites"
+      },
+      {
+        "icon": "wand-magic-sparkles",
+        "name": "Website Animations",
+        "text": "Create smooth frontend effects"
+      },
+      {
+        "icon": "lightbulb",
+        "name": "Frontend Problem Solving",
+        "text": "Improve logic & debugging skills"
+      },
+      {
+        "icon": "briefcase",
+        "name": "Career-Ready Web Design Skills",
+        "text": "Prepare for frontend web design jobs"
+      }
+    ],
+    "requestCta": "REQUEST FOR A FREE DEMO CLASS",
+    "requestText": "Limited seats available • Next Web Designing batch starts soon — reserve your spot now at Rank Up Digitaly",
+    "footer": "<strong>Rank Up Digitaly</strong> — transform your future with the Web Designing Course in Chandigarh"
+  },
+  "faq": {
+    "badge": "got questions?",
+    "title": "Frequently Asked <span>Questions</span>",
+    "items": [
+      {
+        "q": "Do I need coding experience to join this Web Designing course?",
+        "a": "No, our Web Designing Course in Chandigarh is beginner-friendly. We start with HTML, CSS, frontend basics, and gradually move toward advanced responsive website designing."
+      },
+      {
+        "q": "What will I learn in this Web Designing course?",
+        "a": "You will learn HTML, CSS, JavaScript, responsive web design, frontend development, UI creation, animations, website layouts, and live project development."
+      },
+      {
+        "q": "Why is this considered one of the best Web Designing courses in Chandigarh?",
+        "a": "Our training focuses on practical website designing, responsive frontend development, live projects, and modern web design workflows with complete mentorship."
+      },
+      {
+        "q": "Will I build live website projects during the training?",
+        "a": "Yes, students build real-world websites including landing pages, responsive business websites, portfolios, and frontend UI projects."
+      },
+      {
+        "q": "Can I become a web designer after completing this course?",
+        "a": "Yes, this course helps students develop practical frontend website designing skills required for internships, freelance projects, and web designer opportunities."
+      },
+      {
+        "q": "Do you provide certification after course completion?",
+        "a": "Yes, students receive a recognized Web Designing course completion certificate along with portfolio development guidance."
+      },
+      {
+        "q": "Is this Web Designing training practical or theory-based?",
+        "a": "Our training is highly practical, focused on frontend website development, live projects, responsive layouts, and hands-on website designing sessions."
+      },
+      {
+        "q": "Do you provide online and offline Web Designing classes in Chandigarh?",
+        "a": "Yes, we provide both classroom and online Web Designing training for flexible frontend learning."
+      },
+      {
+        "q": "Is a free demo class available before joining?",
+        "a": "Yes, students can attend a free demo class to understand our teaching style and practical web design workflow."
+      },
+      {
+        "q": "Will you help with portfolio building and career guidance?",
+        "a": "Yes, we help students build professional frontend portfolios, improve website designing confidence, and prepare for web design opportunities."
+      }
+    ],
+    "info": [
+      {
+        "title": "Related Frontend Courses",
+        "tags": [
+          "HTML & CSS",
+          "Frontend Development",
+          "UI Design",
+          "JavaScript Training",
+          "Responsive Web Design"
+        ],
+        "links": []
+      },
+      {
+        "title": "Important Web Design Skills",
+        "tags": [
+          "Responsive Layouts",
+          "Frontend Development",
+          "Website UI",
+          "CSS Animations",
+          "JavaScript Basics"
+        ],
+        "links": [],
+        "text": "Learn practical website designing skills required for modern frontend development and professional web design careers."
+      },
+      {
+        "title": "Web Designing Learning Topics",
+        "tags": [],
+        "links": [
+          "HTML5",
+          "CSS3",
+          "JavaScript",
+          "Responsive Design",
+          "UI Designing"
+        ]
+      }
+    ],
+    "help": "Still have questions? Talk to our Web Designing course advisor"
+  },
+  "contact": {
+    "badge": "GET IN TOUCH",
+    "title": "Web Designing Course in Chandigarh",
+    "titleSub": "Start Your Web Designing Journey Today",
+    "paragraphs": [
+      "Looking for the <strong>Web Designing Course in Chandigarh</strong>? At <strong>Rank Up Digitaly</strong>, we provide practical website designing training focused on HTML, CSS, JavaScript, responsive website development, UI design, frontend workflow, and live project-based learning.",
+      "Join <strong>2000+ students</strong> learning frontend website development through our practical web design training program. Build responsive websites, landing pages, portfolio websites, and modern frontend projects with expert mentorship."
+    ],
+    "tags": [
+      "Web Designing Course in Chandigarh",
+      "Best Web Designing Course in Chandigarh",
+      "Website Designing Course",
+      "HTML CSS Course Chandigarh",
+      "Frontend Web Design Training",
+      "Responsive Web Design Course"
+    ],
+    "info": [
+      {
+        "icon": "phone-alt",
+        "title": "Call Us",
+        "lines": [
+          "+91 62846 86544"
+        ]
+      },
+      {
+        "icon": "envelope",
+        "title": "Email Us",
+        "lines": [
+          "rankupdigitaly@gmail.com",
+          "info@rankupdigitaly.com"
+        ]
+      },
+      {
+        "icon": "map-marker-alt",
+        "title": "Visit Us",
+        "lines": [
+          "SCO 78, near Sohana Gurudwara",
+          "Mohali-Chandigarh"
+        ]
+      },
+      {
+        "icon": "clock",
+        "title": "Working Hours",
+        "lines": [
+          "Mon - Sat: 9:00 AM - 8:00 PM",
+          "Sunday: 10:00 AM - 4:00 PM"
+        ]
+      }
+    ],
+    "trust": [
+      "Practical Website Designing Training",
+      "Live Frontend Website Projects",
+      "Responsive Web Design Skills",
+      "2000+ Students Trained"
+    ],
+    "form": {
+      "title": "Get Free Web Designing Counseling",
+      "text": "Fill the form and our team will contact you shortly",
+      "courses": [
+        "Web Designing Course",
+        "Frontend Development Course",
+        "Responsive Web Design",
+        "HTML CSS JavaScript Course"
+      ],
+      "consent": "I agree to receive calls/WhatsApp messages regarding my Web Designing course inquiry",
+      "submit": "Request Free Callback",
+      "secure": "Your information is 100% secure.",
+      "successTitle": "Thank You!",
+      "successText": "Our Web Designing course advisor will contact you shortly."
+    },
+    "location": {
+      "title": "Visit Our Chandigarh Center",
+      "text": "Learn website designing and frontend development in a practical coding environment",
+      "lines": [
+        "SCO 78, near Sohana Gurudwara, Mohali-Chandigarh",
+        "20 mins from Railway Station",
+        "10 mins from Bus Stand"
+      ]
+    }
+  },
+  "tagline": "⚡ Rank Up Digitaly — Elevate Your Digital Presence ⚡"
+}

@@ -1,0 +1,56 @@
+{
+  "images": [
+    {
+      "src": "/images/newthree.jpeg",
+      "alt": "Award ceremony"
+    },
+    {
+      "src": "/images/one.jpeg",
+      "alt": "AI & coding"
+    },
+    {
+      "src": "/images/two.jpeg",
+      "alt": "AI & coding"
+    },
+    {
+      "src": "/images/three.jpeg",
+      "alt": "Neon classroom"
+    },
+    {
+      "src": "/images/four.jpeg",
+      "alt": "Graduation event"
+    },
+    {
+      "src": "/images/five.jpeg",
+      "alt": "Developer meet"
+    },
+    {
+      "src": "/images/newone.jpeg",
+      "alt": "Award ceremony"
+    },
+    {
+      "src": "/images/newtwo.jpeg",
+      "alt": "Award ceremony"
+    },
+    {
+      "src": "/images/newfour.jpeg",
+      "alt": "Award ceremony"
+    },
+    {
+      "src": "/images/new-one.jpg",
+      "alt": ""
+    },
+    {
+      "src": "/images/new-two.jpg",
+      "alt": ""
+    },
+    {
+      "src": "/images/new-three.jpg",
+      "alt": ""
+    },
+    {
+      "src": "/images/new-four.jpg",
+      "alt": ""
+    }
+  ]
+}

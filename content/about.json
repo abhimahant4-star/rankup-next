@@ -1,0 +1,288 @@
+{
+  "meta": {
+    "title": "About — Rank Up Digitaly | Best Web Development & Digital Marketing Institute in Chandigarh",
+    "description": "Rank Up Digitaly — Chandigarh & Mohali's premier web development and digital marketing training institute. 1500+ students trained, 90% placement rate. AI-powered courses with 100% practical training."
+  },
+  "hero": {
+    "eyebrow": "SCO 78, Mohali, Punjab",
+    "line1": "WE BUILD",
+    "line2": "FUTURE",
+    "text": "Rank Up Digitaly — Chandigarh & Mohali's most trusted web development and digital marketing institute. Where careers launch and businesses grow.",
+    "marquee": [
+      "Full Stack Web Development",
+      "Digital Marketing with AI",
+      "MERN Stack Training",
+      "SEO Optimization",
+      "Google & Meta Ads",
+      "React & Node.js",
+      "UI/UX Design",
+      "100% Job Assistance",
+      "Python & Java"
+    ],
+    "stats": [
+      {
+        "value": "1500+",
+        "label": "Students Trained"
+      },
+      {
+        "value": "90%",
+        "label": "Placement Rate"
+      },
+      {
+        "value": "50+",
+        "label": "Businesses Served"
+      },
+      {
+        "value": "30+",
+        "label": "Hiring Partners"
+      }
+    ]
+  },
+  "mission": {
+    "label": "Our Foundation",
+    "title": "Mission &amp; <em>Vision</em>",
+    "cards": [
+      {
+        "title": "Our Mission",
+        "paragraphs": [
+          "To deliver <strong>industry-ready practical skills</strong> that prepare students for real careers in web development, digital marketing, design, and modern technologies. At Rank Up Digitaly, we believe skills are built through execution — not by memorizing theory. Every student learns by working on live projects, real tools, and practical assignments from the very beginning.",
+          "Our mission is to bridge the gap between classroom education and real industry requirements by focusing on hands-on learning, problem-solving, teamwork, and project-based training. Students gain experience with real workflows, client-style tasks, and modern technologies that help them become confident professionals, freelancers, and entrepreneurs.",
+          "We are committed to creating an environment where learning is practical, career-focused, and continuously updated according to current industry trends. No unnecessary theory. No outdated methods. Only the skills, tools, and experience that work in real-world projects and professional environments."
+        ]
+      },
+      {
+        "title": "Our Vision",
+        "paragraphs": [
+          "To become <strong>Punjab's most trusted digital growth institute</strong> — where every student finds a clear, practical path into the tech industry regardless of their degree, and every business gains access to world-class web development, branding, and digital marketing expertise.",
+          "Our vision is to build a generation of highly skilled professionals who are confident in creating real-world projects, solving industry problems, and adapting to rapidly changing technologies. We aim to create a learning environment focused on practical execution, innovation, creativity, and continuous growth.",
+          "We want Rank Up Digitaly to become a platform where students transform their passion into careers, freelancers build independent success, and businesses achieve strong digital growth through modern, performance-driven solutions and practical strategies."
+        ]
+      }
+    ]
+  },
+  "values": {
+    "label": "What Drives Us",
+    "title": "Core <em>Values</em>",
+    "items": [
+      {
+        "number": "01",
+        "title": "Practical First",
+        "text": "Every lesson, every project is built around what actually works in the industry right now. Real client briefs from your very first week."
+      },
+      {
+        "number": "02",
+        "title": "Results, Not Promises",
+        "text": "90% placement rate. ₹10L highest package. 50+ businesses scaled. We show you what we've already done — not what we plan to do."
+      },
+      {
+        "number": "04",
+        "title": "Personal Attention",
+        "text": "1-on-1 sessions with working professionals. Small batch sizes. 24/7 doubt support. You're not a seat number — you're our next success story."
+      },
+      {
+        "number": "05",
+        "title": "Community Roots",
+        "text": "We're from Mohali. We're building Punjab's digital future. Every student trained and every business scaled strengthens our home region."
+      },
+      {
+        "number": "06",
+        "title": "No Degree Required",
+        "text": "Skills — not certificates — move careers forward. 3.5 million tech jobs in India. We exist to help you claim yours, starting from zero."
+      }
+    ]
+  },
+  "founder": {
+    "heading": {
+      "label": "Leadership",
+      "title": "The Mind Behind<br>the <em>Mission</em>"
+    },
+    "initials": "JS",
+    "role": "// Founder & Lead Instructor",
+    "badge": "90% Placement Rate",
+    "label": "Founder",
+    "name": "Er. Jagjeet Singh",
+    "title": "// Founder & Lead Instructor · Rank Up Digitaly",
+    "bio": [
+      "An engineer turned educator and entrepreneur, Er. Jagjeet Singh built Rank Up Digitaly to solve a problem he lived firsthand — the yawning gap between college education and real industry skills. His philosophy: if you can't use it on a live project from day one, you haven't learned it.",
+      "He gives personal attention to every student, from code reviews to career guidance. His students have gone on to land roles across India, with a highest package of ₹10L and a 90% placement rate across all batches."
+    ],
+    "quote": "\"Unna da teaching style bahut clear te practical si. Har cheez nu simple tarike naal samjhaya, jis karke mainu concepts easily samajh aa gaye.\"",
+    "quoteSource": "— Gurkamal Kaur, Digital Marketing Student",
+    "tags": [
+      "Full Stack Dev",
+      "Digital Strategy",
+      "Mentor",
+      "Entrepreneur",
+      "AI & ML",
+      "MERN Stack"
+    ]
+  },
+  "team": {
+    "label": "Our People",
+    "title": "The <em>Team</em><br>Behind It All",
+    "members": [
+      {
+        "initials": "JS",
+        "name": "Jagjeet Singh",
+        "role": "Founder & Lead Instructor",
+        "bio": "Full-stack architect and the vision behind every course. Personally mentors students through projects and placements."
+      },
+      {
+        "initials": "DM",
+        "name": "Digital Marketing Team",
+        "role": "SEO & Paid Campaigns",
+        "bio": "Data-driven strategists running SEO, Google Ads, and Meta Ads for 50+ clients while training the next batch of marketers."
+      },
+      {
+        "initials": "WD",
+        "name": "Web Dev Team",
+        "role": "MERN Stack Specialists",
+        "bio": "Ships production-grade full-stack apps and trains students with live client projects and real GitHub portfolios."
+      },
+      {
+        "initials": "UI",
+        "name": "Design Team",
+        "role": "UI/UX & Graphic Design",
+        "bio": "Transforms wireframes into interfaces users love. Figma, Adobe Suite, and frontend development from concept to code."
+      },
+      {
+        "initials": "TC",
+        "name": "Training Coordinators",
+        "role": "Placement & Operations",
+        "bio": "Manages batch operations, placement drives, and the 30+ hiring partner relationships that get students hired."
+      },
+      {
+        "initials": "SE",
+        "name": "SEO Strategists",
+        "role": "Organic Growth",
+        "bio": "Technical and content SEO specialists growing client sites to page one with measurable, sustained results."
+      },
+      {
+        "initials": "SM",
+        "name": "Social Media Team",
+        "role": "Content & Reels Strategy",
+        "bio": "Growing brand accounts with creative content and data-backed performance. From Mohali to national reach."
+      },
+      {
+        "initials": "CS",
+        "name": "Content Team",
+        "role": "SEO Copywriting",
+        "bio": "Every word earns its place. Creates brand narratives and SEO copy that ranks, educates, and converts."
+      }
+    ]
+  },
+  "courses": {
+    "label": "Student Training",
+    "title": "Forge Your <em>Career</em> Here",
+    "text": "Industry-led, project-based programs at our Chandigarh & Mohali centre. Real skills. Live projects. 100% practical — zero theory filler.",
+    "items": [
+      {
+        "duration": "Flexible",
+        "number": "Course 01",
+        "title": "Full Stack Web Development",
+        "text": "HTML5, CSS3, JavaScript, React, Node.js, MongoDB, Express. Build 10+ live projects. Deploy to production. Graduate with a GitHub portfolio that gets you hired — or freelancing on Fiverr from day one.",
+        "tags": [
+          "React",
+          "Node.js",
+          "MongoDB",
+          "MERN",
+          "10+ Projects"
+        ]
+      },
+      {
+        "duration": "Flexible",
+        "number": "Course 02",
+        "title": "Digital Marketing with AI",
+        "text": "SEO, Google Ads, Meta Ads, social media, email marketing, analytics, and content strategy. Run live campaigns with real budgets. AI tools integrated throughout every single module.",
+        "tags": [
+          "SEO",
+          "Google Ads",
+          "Meta Ads",
+          "AI Tools",
+          "Live Campaigns"
+        ]
+      },
+      {
+        "duration": "Flexible",
+        "number": "Course 03",
+        "title": "UI/UX & Graphic Design",
+        "text": "Figma, user research, prototyping, design systems, Canva Pro, Adobe Suite. Graduate with a case-study portfolio ready for jobs and freelance clients.",
+        "tags": [
+          "Figma",
+          "Adobe",
+          "Canva Pro",
+          "Prototyping"
+        ]
+      }
+    ],
+    "why": [
+      {
+        "title": "Live Client Projects",
+        "text": "Work on actual client briefs — real deadlines, real deliverables, real portfolio entries from your very first week."
+      },
+      {
+        "title": "LED Smart Classes",
+        "text": "High-tech classrooms with interactive LED screens. Developer-focused setup with VS Code, GitHub, and modern tooling."
+      },
+      {
+        "title": "Certificates",
+        "text": "Government-recognised certification + industry certificates. Globally accepted and resume-ready for IT jobs."
+      },
+      {
+        "title": "5 Interview Drives",
+        "text": "5 guaranteed drives with 30+ hiring partners. Resume reviews, mock interviews, GitHub portfolio building, and direct referrals."
+      }
+    ]
+  },
+  "reviews": {
+    "label": "Student Reviews",
+    "title": "Real Students,<br><em>Real Results</em>",
+    "items": [
+      {
+        "stars": "★★★★★",
+        "text": "\"Main 7 days di classes lai si Rank Up Digitaly Institute vich, jithe Er. Jagjeet Singh sir ne mainu padhaaya. Unna da teaching style bahut clear te practical si.\"",
+        "author": "Gurkamal Kaur",
+        "tag": "Digital Marketing Student"
+      },
+      {
+        "stars": "★★★★★",
+        "text": "\"Amazing Digital Marketing training! The course covered Google Ads, Meta Ads, and SEO strategies in full depth. Jagjeet Sir gives personal attention and ensures everyone understands before moving forward.\"",
+        "author": "Naman Thakur",
+        "tag": "Digital Marketing Student"
+      },
+      {
+        "stars": "★★★★★",
+        "text": "\"Excellent learning experience at Rank Up Digitaly. I highly recommend this institute for anyone looking to kickstart or advance their career in digital marketing or web development.\"",
+        "author": "Lovepreet Kaur",
+        "tag": "Digital Marketing Student"
+      },
+      {
+        "stars": "★★★★☆",
+        "text": "\"I joined Rank Up Digitaly to learn web development and the teaching is easy to understand. They explain concepts step by step and focus heavily on practical work.\"",
+        "author": "Vishal Shivay",
+        "tag": "Web Development Student"
+      }
+    ]
+  },
+  "cta": {
+    "label": "// LET'S BUILD SOMETHING",
+    "title": "READY TO<br><span>FORGE</span><br>YOUR FUTURE?",
+    "text": "Whether you're a student ready to launch a tech career, or a business looking to dominate online — Rank Up Digitaly is your launchpad. Free demo classes available. Limited seats per batch.",
+    "buttons": [
+      {
+        "label": "📞 Call +91 62846-86544",
+        "href": "tel:+916284686544"
+      },
+      {
+        "label": "Explore Courses",
+        "href": "#courses"
+      }
+    ],
+    "info": [
+      "1,500+ Students Trained",
+      "90% Placement Rate",
+      "Free 7-Day Trial",
+      "Mohali & Chandigarh"
+    ]
+  }
+}

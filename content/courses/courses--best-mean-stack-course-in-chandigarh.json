@@ -1,0 +1,715 @@
+{
+  "slug": "best-mean-stack-course-in-chandigarh",
+  "section": "courses",
+  "kind": "course",
+  "sourceFile": "courses/Best-Mean-Stack-Course-in-Chandigarh.html",
+  "meta": {
+    "title": "Best MEAN Stack Course in Chandigarh | Full Stack Development Training - Rank Up Digitaly",
+    "description": "Join the Best MEAN Stack Course in Chandigarh at Rank Up Digitaly. Learn MongoDB, Express.js, Angular, and Node.js with live projects, practical coding training, and job-oriented full stack development skills.",
+    "keywords": "Best MEAN Stack Course in Chandigarh, MEAN Stack Training in Chandigarh, Angular JS Course in Chandigarh, Full Stack Development Course Chandigarh, Node JS Training Chandigarh, MongoDB Training Chandigarh, Express JS Course Chandigarh, Job Oriented MEAN Stack Course, Full Stack Developer Course, Web Development Institute in Chandigarh",
+    "ogTitle": "Best MEAN Stack Course in Chandigarh | Rank Up Digitaly",
+    "ogDescription": "Master full stack web development with the Best MEAN Stack Course in Chandigarh. Learn Angular, Node.js, Express.js, and MongoDB through practical projects, expert mentorship, and real-world coding training."
+  },
+  "hero": {
+    "badge": "⭐ Best MEAN Stack Course in Chandigarh with Live Projects & Job-Oriented Full Stack Training",
+    "title": "Best MEAN Stack Course in Chandigarh",
+    "subtitle": "Master modern full stack web development with the <strong>Best MEAN Stack Course in Chandigarh</strong> at Rank Up Digitaly. Learn MongoDB, Express.js, Angular, and Node.js through practical coding, real-world projects, API development, database integration, and industry-focused training designed for future full stack developers.",
+    "features": [
+      "Beginner to Advanced MEAN Stack Training",
+      "100% Practical Project-Based Learning",
+      "Free Demo Class Available",
+      "Angular, Node JS & MongoDB Training",
+      "Live Projects & Portfolio Development",
+      "Internship & Career Guidance Support"
+    ],
+    "ctas": [
+      "Start Free Demo Class →",
+      "Download MEAN Stack Curriculum"
+    ],
+    "stats": [
+      {
+        "value": "2000+",
+        "label": "Students Trained"
+      },
+      {
+        "value": "95%",
+        "label": "Practical Coding Focus"
+      },
+      {
+        "value": "100%",
+        "label": "Full Stack Project Training"
+      },
+      {
+        "value": "4.9★",
+        "label": "Student Rating"
+      }
+    ],
+    "mediaText": "Watch MEAN Stack Course Demo (2 min)",
+    "cards": [
+      {
+        "title": "Angular Development",
+        "text": "Build Dynamic Frontend Applications"
+      },
+      {
+        "title": "Node JS & Express",
+        "text": "Backend API & Server Development"
+      },
+      {
+        "title": "MongoDB Database",
+        "text": "Real-Time Database Management"
+      }
+    ]
+  },
+  "problem": {
+    "badge": "The Reality Check",
+    "title": "Learn with our Best MEAN Stack Course in Chandigarh.",
+    "subtitle": "Many students watch random coding tutorials but still fail to build real-world applications. At Rank Up Digitaly, our Best MEAN Stack Course in Chandigarh focuses on practical development, live projects, Angular frontend development, backend APIs, and job-oriented full stack training.",
+    "problemTitle": "The Problem",
+    "problems": [
+      {
+        "title": "Tutorial Dependency Without Real Skills",
+        "text": "Many students watch coding tutorials continuously but cannot create projects independently."
+      },
+      {
+        "title": "Confusion in Angular & Backend Development",
+        "text": "Students struggle to connect Angular frontend applications with Node.js, Express.js, APIs, and MongoDB databases."
+      },
+      {
+        "title": "No Real Full Stack Project Experience",
+        "text": "Most learners complete theory-based courses without building practical MEAN Stack applications."
+      },
+      {
+        "title": "Outdated Web Development Curriculum",
+        "text": "Many institutes teach old technologies instead of modern full stack development workflows."
+      },
+      {
+        "title": "Lack of Career-Ready Coding Skills",
+        "text": "Students often lack portfolio projects, deployment experience, and practical coding confidence."
+      }
+    ],
+    "solutionTitle": "Our Solution",
+    "solutions": [
+      {
+        "title": "Complete MEAN Stack Development Training",
+        "text": "Learn MongoDB, Express.js, Angular, and Node.js from beginner to advanced level."
+      },
+      {
+        "title": "Practical Angular Frontend Development",
+        "text": "Build responsive Angular applications with components, routing, services, and dynamic UI systems."
+      },
+      {
+        "title": "Live Full Stack Project Training",
+        "text": "Work on real-world MEAN Stack projects with frontend, backend, database, and API integration workflows."
+      },
+      {
+        "title": "Industry-Focused Development Curriculum",
+        "text": "Learn GitHub workflow, REST APIs, deployment, authentication, and modern web development practices."
+      },
+      {
+        "title": "Job-Oriented Full Stack Learning",
+        "text": "Build a strong portfolio, improve coding confidence, and prepare for internships and developer jobs."
+      }
+    ],
+    "stats": [
+      {
+        "value": "2000+",
+        "label": "Students Trained"
+      },
+      {
+        "value": "95%",
+        "label": "Practical Coding Focus"
+      },
+      {
+        "value": "100%",
+        "label": "Project-Based Learning"
+      },
+      {
+        "value": "4.9★",
+        "label": "Student Rating"
+      }
+    ],
+    "cta": {
+      "label": "Join the Best MEAN Stack Course in Chandigarh →",
+      "text": "Learn Angular, Node.js, Express.js, and MongoDB with practical projects and expert mentorship."
+    }
+  },
+  "highlights": {
+    "badge": "What You'll Master",
+    "title": "What Makes This the Best MEAN Stack Course in Chandigarh",
+    "subtitle": "Everything you need to become a professional full stack developer with practical MEAN Stack development, Angular frontend applications, backend APIs, MongoDB integration, and real-world project experience.",
+    "cards": [
+      {
+        "title": "Angular Frontend Development",
+        "text": "Learn Angular from beginner to advanced level including components, routing, services, forms, and dynamic web application development.",
+        "tag": "Angular Mastery"
+      },
+      {
+        "title": "Node JS & Express Backend",
+        "text": "Build scalable backend applications, REST APIs, authentication systems, and server-side logic using Node.js and Express.js.",
+        "tag": "Backend Development"
+      },
+      {
+        "title": "MongoDB Database Training",
+        "text": "Understand CRUD operations, schema design, database architecture, and real-time data management using MongoDB.",
+        "tag": "Database Skills"
+      },
+      {
+        "title": "Full Stack Web Application Development",
+        "text": "Build complete MEAN Stack projects with frontend, backend, API integration, authentication, and database connectivity.",
+        "tag": "Live Projects"
+      },
+      {
+        "title": "Modern Web Development Workflow",
+        "text": "Learn GitHub workflow, REST APIs, deployment, debugging, responsive design, and industry-level coding practices.",
+        "tag": "Industry Ready"
+      },
+      {
+        "title": "Job-Oriented MEAN Stack Training",
+        "text": "Prepare for internships, freelance projects, and full stack developer jobs with practical coding experience.",
+        "tag": "Career Focused"
+      },
+      {
+        "title": "Daily Coding Practice Sessions",
+        "text": "Practice coding every day with guided development sessions that improve logic building and project development confidence.",
+        "tag": "Hands-On Learning"
+      },
+      {
+        "title": "Certification & Portfolio Development",
+        "text": "Build a professional developer portfolio with real MEAN Stack projects and receive a recognized course completion certificate.",
+        "tag": "Professional Growth"
+      }
+    ],
+    "stats": [
+      {
+        "value": "2000+",
+        "label": "Students Trained"
+      },
+      {
+        "value": "95%",
+        "label": "Practical Coding Focus"
+      },
+      {
+        "value": "100%",
+        "label": "Project-Based Learning"
+      },
+      {
+        "value": "4.9★",
+        "label": "Student Rating"
+      }
+    ]
+  },
+  "why": {
+    "badge": "Why Rank Up Digitaly",
+    "title": "Why We Offer the Best MEAN Stack Course in Chandigarh",
+    "subtitle": "Our Best MEAN Stack Course in Chandigarh focuses on practical coding, Angular frontend development, backend API creation, live projects, and real-world full stack development training.",
+    "cards": [
+      {
+        "title": "Industry-Experienced Full Stack Trainers",
+        "text": "Learn from experienced developers who simplify Angular, Node.js, Express.js, and MongoDB concepts with practical examples."
+      },
+      {
+        "title": "Structured MEAN Stack Curriculum",
+        "text": "Our curriculum is designed step-by-step to help students master frontend, backend, APIs, databases, and deployment properly."
+      },
+      {
+        "title": "Full Coding Support & Mentorship",
+        "text": "Get doubt-solving support, coding guidance, project mentorship, and personalized developer assistance throughout the course."
+      },
+      {
+        "title": "Daily Practical Coding Sessions",
+        "text": "Practice coding regularly with live development sessions to improve logic building and full stack project development skills."
+      },
+      {
+        "title": "Small Batch Focused Learning",
+        "text": "Limited batch sizes ensure better interaction, practical learning attention, and improved coding understanding."
+      },
+      {
+        "title": "Trusted by Future Developers",
+        "text": "Thousands of students have upgraded their coding skills through our Best MEAN Stack Course in Chandigarh and practical web development training."
+      }
+    ],
+    "impact": {
+      "title": "Our Impact",
+      "text": "Helping students become confident full stack developers with practical MEAN Stack training",
+      "stats": [
+        {
+          "value": "2000+",
+          "label": "Students Trained"
+        },
+        {
+          "value": "95%",
+          "label": "Practical Coding Focus"
+        },
+        {
+          "value": "100%",
+          "label": "Project-Based Training"
+        },
+        {
+          "value": "4.9★",
+          "label": "Student Rating"
+        }
+      ],
+      "ratingTitle": "⭐ Rated Among the Best MEAN Stack Courses in Chandigarh",
+      "ratingText": "Based on feedback from students learning Angular, Node.js, MongoDB, Express.js, and full stack development."
+    }
+  },
+  "curriculum": {
+    "badge": "Detailed Curriculum",
+    "title": "Complete MEAN Stack Course Curriculum in Chandigarh",
+    "subtitle": "A complete step-by-step curriculum designed for students who want to master Angular, Node.js, Express.js, MongoDB, REST APIs, and modern full stack web development with practical coding and live project training.",
+    "tabs": [
+      {
+        "name": "Frontend Development",
+        "modules": [
+          {
+            "number": "1",
+            "title": "HTML5, CSS3 & Responsive Design",
+            "subtitle": "2 Weeks",
+            "topics": [
+              "Semantic HTML Structure",
+              "CSS Flexbox & Grid Layouts",
+              "Responsive Web Design",
+              "Modern UI Development"
+            ],
+            "tag": "Frontend Basics"
+          },
+          {
+            "number": "2",
+            "title": "JavaScript & TypeScript Fundamentals",
+            "subtitle": "3 Weeks",
+            "topics": [
+              "Core JavaScript Concepts",
+              "DOM Manipulation",
+              "ES6 Features & Functions",
+              "TypeScript Fundamentals"
+            ],
+            "tag": "JavaScript Core"
+          },
+          {
+            "number": "3",
+            "title": "Angular Development Training",
+            "subtitle": "4 Weeks",
+            "topics": [
+              "Angular Components & Modules",
+              "Routing & Services",
+              "Reactive Forms",
+              "Dynamic Frontend Applications"
+            ],
+            "tag": "Angular Framework"
+          }
+        ]
+      },
+      {
+        "name": "Backend Development",
+        "modules": [
+          {
+            "number": "1",
+            "title": "Node JS Backend Development",
+            "subtitle": "2 Weeks",
+            "topics": [
+              "Node.js Architecture",
+              "NPM Package Management",
+              "Server Creation",
+              "Asynchronous Programming"
+            ],
+            "tag": "Backend Core"
+          },
+          {
+            "number": "2",
+            "title": "Express JS & REST API Development",
+            "subtitle": "3 Weeks",
+            "topics": [
+              "Express Routing & Middleware",
+              "REST API Creation",
+              "Authentication & Authorization",
+              "JWT & Security Implementation"
+            ],
+            "tag": "API Development"
+          },
+          {
+            "number": "3",
+            "title": "Full Stack Application Integration",
+            "subtitle": "2 Weeks",
+            "topics": [
+              "Frontend & Backend Connectivity",
+              "API Testing & Debugging",
+              "Authentication Systems",
+              "Real-Time Project Workflow"
+            ],
+            "tag": "Full Stack Integration"
+          }
+        ]
+      },
+      {
+        "name": "Database & Deployment",
+        "modules": [
+          {
+            "number": "1",
+            "title": "MongoDB Database Training",
+            "subtitle": "2 Weeks",
+            "topics": [
+              "MongoDB Fundamentals",
+              "CRUD Operations",
+              "Mongoose Integration",
+              "Database Schema Design"
+            ],
+            "tag": "Database Management"
+          },
+          {
+            "number": "2",
+            "title": "GitHub & Deployment Workflow",
+            "subtitle": "1 Week",
+            "topics": [
+              "Git & GitHub Workflow",
+              "Version Control Systems",
+              "Application Deployment",
+              "Hosting Full Stack Projects"
+            ],
+            "tag": "Deployment"
+          },
+          {
+            "number": "3",
+            "title": "Capstone MEAN Stack Projects",
+            "subtitle": "3 Weeks",
+            "topics": [
+              "Enterprise-Level Web Applications",
+              "Admin Dashboard Projects",
+              "Portfolio Development",
+              "Industry-Oriented Coding Practice"
+            ],
+            "tag": "Real Projects"
+          }
+        ]
+      }
+    ],
+    "cta": {
+      "label": "Download Full MEAN Stack Curriculum →",
+      "text": "Get complete details of our Best MEAN Stack Course in Chandigarh, including live projects, Angular training, backend development, and full stack project workflows."
+    }
+  },
+  "benefits": {
+    "badge": "Rank Up Digitaly Advantage",
+    "title": "Best MEAN Stack Course in Chandigarh<br><span>Practical Full Stack Development Benefits</span>",
+    "subtitle": "Learn Angular, Node.js, Express.js, and MongoDB with the <strong>Best MEAN Stack Course in Chandigarh</strong>. Build real-world full stack applications through practical coding, live projects, and industry-focused development training.",
+    "cards": [
+      {
+        "icon": "angular",
+        "title": "Advanced Angular Development Training",
+        "text": "Learn Angular components, routing, services, reactive forms, and dynamic frontend application development."
+      },
+      {
+        "icon": "node-js",
+        "title": "Node JS & Express Backend Development",
+        "text": "Build scalable backend systems, REST APIs, authentication features, and server-side applications."
+      },
+      {
+        "icon": "database",
+        "title": "MongoDB Database Management",
+        "text": "Learn database architecture, CRUD operations, schema creation, and real-time data handling using MongoDB."
+      },
+      {
+        "icon": "code",
+        "title": "Full Stack Project Development",
+        "text": "Create complete MEAN Stack applications with frontend, backend, API integration, and database connectivity."
+      },
+      {
+        "icon": "laptop-code",
+        "title": "100% Practical Coding Training",
+        "text": "Practice coding daily with live development sessions and real-world project implementation."
+      },
+      {
+        "icon": "user-graduate",
+        "title": "Beginner to Advanced Learning Path",
+        "text": "Start from frontend basics and gradually master advanced full stack web application development."
+      },
+      {
+        "icon": "users",
+        "title": "Small Batch Practical Learning",
+        "text": "Smaller batches ensure better coding interaction, mentorship, and project guidance during training."
+      },
+      {
+        "icon": "certificate",
+        "title": "Certification & Portfolio Development",
+        "text": "Build a professional developer portfolio and receive a recognized certificate after completing the course."
+      },
+      {
+        "icon": "comments",
+        "title": "Complete Coding Support & Mentorship",
+        "text": "Get full coding support, project mentorship, debugging help, and doubt-solving assistance."
+      },
+      {
+        "icon": "tasks",
+        "title": "Real Industry-Level Assignments",
+        "text": "Practice real-world development tasks and build practical coding confidence through hands-on assignments."
+      },
+      {
+        "icon": "briefcase",
+        "title": "Job-Oriented Full Stack Training",
+        "text": "Prepare for internships, freelance projects, and full stack developer careers with practical skills."
+      }
+    ],
+    "steps": {
+      "badge": "your journey",
+      "title": "Your MEAN Stack Learning Journey in 4 Steps",
+      "text": "At <strong>Rank Up Digitaly</strong>, we guide you step-by-step toward becoming a professional full stack developer.",
+      "items": [
+        {
+          "title": "Learn Frontend Development",
+          "text": "Start with HTML, CSS, JavaScript, TypeScript, and Angular frontend development fundamentals."
+        },
+        {
+          "title": "Master Backend Development",
+          "text": "Learn Node.js, Express.js, APIs, authentication systems, and backend architecture."
+        },
+        {
+          "title": "Build Live MEAN Stack Projects",
+          "text": "Create real-world full stack applications with frontend, backend, APIs, and MongoDB integration."
+        },
+        {
+          "title": "Launch Your Developer Career",
+          "text": "Build your portfolio, improve coding confidence, and prepare for internships and developer jobs."
+        }
+      ],
+      "trust": "Trusted by future full stack developers • <strong>Rank Up Digitaly</strong>"
+    },
+    "footer": "<strong>Rank Up Digitaly</strong> — Best MEAN Stack Course in Chandigarh • Angular Development • Full Stack Training • Live Projects"
+  },
+  "group": {
+    "badge": "Rank Up Digitaly Exclusive",
+    "title": "Best MEAN Stack Course in Chandigarh to<br><span>Learn Full Stack Development Together</span>",
+    "discountTitle": "Join with Friends & Unlock Special Group Discounts",
+    "discountText": "Join our <strong> Best MEAN Stack Course in Chandigarh </strong> with three or more students and get an exclusive group discount. Learn Angular, Node.js, Express.js, and MongoDB together while saving more.",
+    "discountCta": "GET GROUP DISCOUNT",
+    "skillsTitle": "Skills You Will Gain with Our Best MEAN Stack Course in Chandigarh",
+    "skillsBadge": "Full Stack Development Training Program",
+    "skills": [
+      {
+        "icon": "angular",
+        "name": "Angular Development",
+        "text": "Build dynamic frontend web applications"
+      },
+      {
+        "icon": "code",
+        "name": "TypeScript Programming",
+        "text": "Write scalable Angular application logic"
+      },
+      {
+        "icon": "node-js",
+        "name": "Node JS Backend Development",
+        "text": "Create powerful backend applications"
+      },
+      {
+        "icon": "server",
+        "name": "Express JS APIs",
+        "text": "Build REST APIs & server-side systems"
+      },
+      {
+        "icon": "database",
+        "name": "MongoDB Database Management",
+        "text": "Handle real-time application data"
+      },
+      {
+        "icon": "network-wired",
+        "name": "API Integration",
+        "text": "Connect frontend & backend systems"
+      },
+      {
+        "icon": "user-shield",
+        "name": "Authentication Systems",
+        "text": "Implement login & security features"
+      },
+      {
+        "icon": "github",
+        "name": "Git & GitHub Workflow",
+        "text": "Learn professional version control"
+      },
+      {
+        "icon": "cloud-upload-alt",
+        "name": "Full Stack Deployment",
+        "text": "Deploy live MEAN Stack applications"
+      },
+      {
+        "icon": "laptop-code",
+        "name": "Live Project Development",
+        "text": "Build portfolio-ready web applications"
+      },
+      {
+        "icon": "lightbulb",
+        "name": "Real-World Problem Solving",
+        "text": "Improve development logic & debugging skills"
+      },
+      {
+        "icon": "briefcase",
+        "name": "Career-Ready Coding Skills",
+        "text": "Prepare for jobs & freelance opportunities"
+      }
+    ],
+    "requestCta": "REQUEST FOR A FREE DEMO CLASS",
+    "requestText": "Limited seats available • Next MEAN Stack batch starts soon — reserve your spot now at Rank Up Digitaly",
+    "footer": "<strong>Rank Up Digitaly</strong> — transform your future with the Best MEAN Stack Course in Chandigarh"
+  },
+  "faq": {
+    "badge": "got questions?",
+    "title": "Frequently Asked <span>Questions</span>",
+    "items": [
+      {
+        "q": "Do I need coding experience to join this MEAN Stack course?",
+        "a": "No, our Best MEAN Stack Course in Chandigarh is designed for beginners as well as intermediate learners. We start from frontend basics and gradually move toward advanced full stack development."
+      },
+      {
+        "q": "What technologies will I learn in this MEAN Stack training?",
+        "a": "You will learn HTML, CSS, JavaScript, TypeScript, Angular, Node.js, Express.js, MongoDB, REST APIs, GitHub workflow, deployment, and complete full stack application development."
+      },
+      {
+        "q": "Why is this considered the Best MEAN Stack Course in Chandigarh?",
+        "a": "Our training focuses on practical coding, live projects, Angular frontend development, backend API creation, and industry-focused full stack learning with mentorship support."
+      },
+      {
+        "q": "Will I build live projects during the MEAN Stack course?",
+        "a": "Yes, students work on real-world MEAN Stack projects including dashboards, authentication systems, APIs, responsive web applications, and full stack portfolio projects."
+      },
+      {
+        "q": "Can I become a full stack developer after completing this course?",
+        "a": "Yes, this course is designed to help students develop practical frontend, backend, database, and deployment skills required for full stack developer careers."
+      },
+      {
+        "q": "Do you provide certification after course completion?",
+        "a": "Yes, students receive a course completion certificate along with portfolio development support and practical project experience."
+      },
+      {
+        "q": "What is the duration of the MEAN Stack course?",
+        "a": "The duration depends on the batch structure and learning mode, covering frontend, backend, APIs, databases, deployment, and live project development."
+      },
+      {
+        "q": "Do you provide online and offline MEAN Stack classes in Chandigarh?",
+        "a": "Yes, we provide both classroom and online MEAN Stack training for students looking for flexible learning options."
+      },
+      {
+        "q": "Is a free demo class available before joining?",
+        "a": "Yes, you can attend a free demo session to understand our teaching style, practical workflow, and MEAN Stack development curriculum."
+      },
+      {
+        "q": "Will you help with portfolio building and career guidance?",
+        "a": "Yes, we help students build professional portfolios, improve coding confidence, and prepare for internships, freelance work, and developer job opportunities."
+      }
+    ],
+    "info": [
+      {
+        "title": "Related Development Courses",
+        "tags": [
+          "Angular Development",
+          "Full Stack Development",
+          "Node JS Training",
+          "MongoDB Course",
+          "TypeScript Training"
+        ],
+        "links": []
+      },
+      {
+        "title": "Important Full Stack Skills",
+        "tags": [
+          "Angular Framework",
+          "Backend Development",
+          "REST APIs",
+          "Database Management",
+          "Responsive Web Applications"
+        ],
+        "links": [],
+        "text": "Learn modern full stack development skills required for real-world web applications and professional software development careers."
+      },
+      {
+        "title": "MEAN Stack Learning Topics",
+        "tags": [],
+        "links": [
+          "Angular",
+          "JavaScript",
+          "TypeScript",
+          "Node JS",
+          "MongoDB"
+        ]
+      }
+    ],
+    "help": "Still have questions? Talk to our MEAN Stack course advisor"
+  },
+  "contact": {
+    "badge": "GET IN TOUCH",
+    "title": "Best MEAN Stack Course in Chandigarh",
+    "titleSub": "Start Your Full Stack Developer Journey Today",
+    "paragraphs": [
+      "Looking for the <strong>Best MEAN Stack Course in Chandigarh</strong>? At <strong>Rank Up Digitaly</strong>, we provide practical full stack development training focused on Angular, Node.js, Express.js, and MongoDB. Our industry-focused learning approach helps students build real-world coding skills, live projects, and professional developer confidence.",
+      "Join <strong>2000+ students</strong> learning full stack web development through our practical MEAN Stack Training in Chandigarh. Build responsive web applications, REST APIs, backend systems, and portfolio-ready projects with expert mentorship and coding guidance."
+    ],
+    "tags": [
+      "Best MEAN Stack Course in Chandigarh",
+      "MEAN Stack Training in Chandigarh",
+      "Angular Course in Chandigarh",
+      "Full Stack Development Course",
+      "Node JS Training Chandigarh",
+      "MongoDB Training Chandigarh"
+    ],
+    "info": [
+      {
+        "icon": "phone-alt",
+        "title": "Call Us",
+        "lines": [
+          "+91 62846 86544"
+        ]
+      },
+      {
+        "icon": "envelope",
+        "title": "Email Us",
+        "lines": [
+          "rankupdigitaly@gmail.com",
+          "info@rankupdigitaly.com"
+        ]
+      },
+      {
+        "icon": "map-marker-alt",
+        "title": "Visit Us",
+        "lines": [
+          "SCO 78, near Sohana Gurudwara",
+          "Mohali-Chandigarh"
+        ]
+      },
+      {
+        "icon": "clock",
+        "title": "Working Hours",
+        "lines": [
+          "Mon - Sat: 9:00 AM - 8:00 PM",
+          "Sunday: 10:00 AM - 4:00 PM"
+        ]
+      }
+    ],
+    "trust": [
+      "Practical Full Stack Training",
+      "Angular & Backend Development",
+      "Live Projects & Portfolio Building",
+      "2000+ Students Trained"
+    ],
+    "form": {
+      "title": "Get Free MEAN Stack Counseling",
+      "text": "Fill the form and our team will contact you shortly",
+      "courses": [
+        "MEAN Stack Development",
+        "Angular Development Course",
+        "Node JS Backend Training",
+        "Full Stack Development Course"
+      ],
+      "consent": "I agree to receive calls/WhatsApp messages regarding my MEAN Stack course inquiry",
+      "submit": "Request Free Callback",
+      "secure": "Your information is 100% secure.",
+      "successTitle": "Thank You!",
+      "successText": "Our MEAN Stack counselor will contact you shortly."
+    },
+    "location": {
+      "title": "Visit Our Chandigarh Center",
+      "text": "Learn full stack development in a practical coding environment",
+      "lines": [
+        "SCO 78, near Sohana Gurudwara, Mohali-Chandigarh",
+        "20 mins from Railway Station",
+        "10 mins from Bus Stand"
+      ]
+    }
+  },
+  "tagline": "⚡ Rank Up Digitaly — Elevate Your Digital Presence ⚡"
+}

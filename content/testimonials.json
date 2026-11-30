@@ -1,0 +1,91 @@
+{
+  "badge": "Student Success Stories",
+  "title": "Real Results From Real Students Who<br>Transformed Their Careers at Rank Up Digitaly",
+  "text": "From complete beginners to job-ready professionals — discover how our Digital Marketing, Web Development, Graphic Design, and Programming courses in Chandigarh are changing lives every month.",
+  "featured": [
+    {
+      "initials": "PK",
+      "name": "Priya Kaur",
+      "role": "Digital Marketing Executive — Chandigarh",
+      "text": "I joined Rank Up Digitaly's Digital Marketing course with zero knowledge of SEO or social media ads. Within 3 months I was running live Google Ads and Facebook campaigns for real businesses. The trainers taught me everything — from keyword research to conversion tracking. I landed a Digital Marketing Executive role at a Chandigarh startup even before completing the course!"
+    },
+    {
+      "initials": "RS",
+      "name": "Rajesh Sharma",
+      "role": "Freelance Web Developer & Business Owner — Mohali",
+      "text": "As a small business owner with no coding background, I was scared of Web Development. Rank Up Digitaly's Web Development course broke everything down — HTML, CSS, JavaScript, and even WordPress. Within 4 months I built and launched my own business website from scratch. Now I take freelance projects on the side and earn an extra ₹25,000 per month. Absolutely worth every rupee!"
+    },
+    {
+      "initials": "SM",
+      "name": "Sunita Mehta",
+      "role": "Junior Graphic Designer — Chandigarh",
+      "text": "I had a creative side but no idea how to use it professionally. Rank Up Digitaly's Graphic Design course — Photoshop, Illustrator, Canva, and brand identity design — was exactly what I needed. The instructors gave us real client briefs to work on. Today I work as a junior graphic designer at a digital agency in Sector 17, Chandigarh. My portfolio from this course got me hired!"
+    }
+  ],
+  "items": [
+    {
+      "initials": "AK",
+      "name": "Anjali Kumari",
+      "role": "Python Developer — Mohali",
+      "text": "I started Python programming from absolute scratch at Rank Up Digitaly. The course covered everything — variables, loops, OOPs, file handling, and real project work. The hands-on coding practice every class built my confidence fast. I cracked my first Python developer interview within 2 months of finishing. Best programming institute in Chandigarh, no doubt!",
+      "course": "Python Programming"
+    },
+    {
+      "initials": "MV",
+      "name": "Manpreet Virk",
+      "role": "SEO Specialist — Chandigarh",
+      "text": "The Digital Marketing course at Rank Up Digitaly is incredibly comprehensive. I learned SEO, Google Analytics, Meta Ads, email marketing, and content strategy — all with live campaigns and real data. My trainers had actual industry experience, not just theory. I'm now working as an SEO Specialist handling clients across India. The ROI on this course is unreal!",
+      "course": "Digital Marketing"
+    },
+    {
+      "initials": "GS",
+      "name": "Gurpreet Singh",
+      "role": "Java Backend Developer — Chandigarh",
+      "text": "I chose Java at Rank Up Digitaly because I wanted a strong programming foundation for backend development. The course covered core Java, OOPs, data structures, JDBC, and mini projects. The trainers were patient and answered every doubt thoroughly. I'm now a Junior Java Developer at a software company in Mohali. The structured curriculum here is unmatched!",
+      "course": "Java Programming"
+    },
+    {
+      "initials": "NK",
+      "name": "Nisha Khanna",
+      "role": "UI/UX & Web Dev Freelancer",
+      "text": "The Web Development course at Rank Up Digitaly is project-based and extremely practical. I learned HTML5, CSS3, JavaScript, React basics, and responsive design. What really set this institute apart was the live project work — I built 4 complete websites during the course. My freelance career started while I was still studying here. Already earning ₹30,000 per month freelancing!",
+      "course": "Web Development"
+    },
+    {
+      "initials": "HS",
+      "name": "Harjot Singh",
+      "role": "C++ Developer — IT Company, Mohali",
+      "text": "I failed two tech interviews because my C++ fundamentals were weak. Rank Up Digitaly's C++ course completely transformed my understanding — from basics to advanced concepts like pointers, templates, and STL. The interview preparation sessions were a game-changer. I cleared my next tech interview with full confidence. This course is a must for any aspiring software developer!",
+      "course": "C++ Programming"
+    },
+    {
+      "initials": "PD",
+      "name": "Poonam Devi",
+      "role": "Brand Designer — Creative Agency",
+      "text": "Rank Up Digitaly's Graphic Design course is the best in the Tricity region. I mastered Adobe Photoshop, Illustrator, CorelDRAW, logo design, social media graphics, and print design — all in one course. The trainers pushed me to build a strong portfolio with real-world projects. I went from zero design skills to a full-time designer at a creative agency in just 3 months!",
+      "course": "Graphic Design"
+    }
+  ],
+  "stats": [
+    {
+      "value": "5000",
+      "label": "Students Trained"
+    },
+    {
+      "value": "98%",
+      "label": "Placement Rate"
+    },
+    {
+      "value": "4.9★",
+      "label": "Average Rating"
+    },
+    {
+      "value": "800+",
+      "label": "5-Star Reviews"
+    },
+    {
+      "value": "10+",
+      "label": "In-Demand Courses"
+    }
+  ]
+}

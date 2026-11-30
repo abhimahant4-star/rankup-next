@@ -1,0 +1,715 @@
+{
+  "slug": "sql-course-in-chandigarh",
+  "section": "languages",
+  "kind": "language",
+  "sourceFile": "languages/SQL-Course-in-Chandigarh.html",
+  "meta": {
+    "title": "SQL Course in Chandigarh | Professional SQL Training Institute - Rank Up Digitaly",
+    "description": "Join the best SQL course in Chandigarh at Rank Up Digitaly and learn database management, SQL queries, MySQL, data handling, joins, and real-world database operations with practical training and live projects.",
+    "keywords": "SQL course in Chandigarh, SQL training institute Chandigarh, MySQL course Chandigarh, database management course Chandigarh, learn SQL for beginners, SQL classes in Chandigarh, database training institute, query language course Chandigarh",
+    "ogTitle": "SQL Course in Chandigarh | Rank Up Digitaly",
+    "ogDescription": "Learn SQL and database management from basics to advanced with practical query writing, database operations, MySQL training, and real-world projects in Chandigarh."
+  },
+  "hero": {
+    "badge": "⭐ Industry-Oriented SQL Course in Chandigarh",
+    "title": "SQL Course in Chandigarh",
+    "subtitle": "Master database management and query writing with practical SQL training at Rank Up Digitaly. Learn SQL, MySQL, database operations, joins, tables, data handling, and real-world database concepts step-by-step. Whether you are a beginner, student, future developer, or aspiring data analyst, this course helps you build strong database skills used in modern applications and businesses.",
+    "features": [
+      "Beginner to Advanced SQL Training",
+      "100% Practical Query Writing Sessions",
+      "Real Database Management Projects",
+      "Learn SQL with MySQL Database",
+      "Personal Mentorship & Doubt Support",
+      "Certificate & Career Guidance"
+    ],
+    "ctas": [
+      "Start Free Demo Class →",
+      "Download Course Details"
+    ],
+    "stats": [
+      {
+        "value": "2000+",
+        "label": "Students Trained"
+      },
+      {
+        "value": "95%",
+        "label": "Practical Learning Focus"
+      },
+      {
+        "value": "100%",
+        "label": "Hands-On Database Training"
+      },
+      {
+        "value": "4.9★",
+        "label": "Student Rating"
+      }
+    ],
+    "mediaText": "Watch SQL Course Demo (2 min)",
+    "cards": [
+      {
+        "title": "Database Management",
+        "text": "Learn Data Organization"
+      },
+      {
+        "title": "SQL Query Writing",
+        "text": "Handle Real Data Efficiently"
+      },
+      {
+        "title": "Practical Project Experience",
+        "text": "Work on Real Database Tasks"
+      }
+    ]
+  },
+  "problem": {
+    "badge": "The Database Learning Journey",
+    "title": "<!-- Struggling to Understand Databases & SQL Queries?<br>--> We'll Help You Master SQL Step-by-Step.",
+    "subtitle": "Many students find databases, SQL queries, joins, and data management confusing at the beginning. At Rank Up Digitaly, our SQL course in Chandigarh focuses on practical database training, real-world query writing, and beginner-friendly learning to help you build strong database management skills with confidence.",
+    "problemTitle": "The Problem",
+    "problems": [
+      {
+        "title": "Confusion in Database Concepts",
+        "text": "Many beginners struggle to understand how databases store, organize, and manage information efficiently."
+      },
+      {
+        "title": "Difficulty Writing SQL Queries",
+        "text": "SQL syntax, joins, filtering, and query logic often feel difficult without proper practical guidance."
+      },
+      {
+        "title": "Too Much Theory, Less Practical Work",
+        "text": "Many courses explain database concepts theoretically but fail to provide enough hands-on query practice."
+      },
+      {
+        "title": "Lack of Real Database Experience",
+        "text": "Students often learn basic commands but do not understand how databases are used in real business applications."
+      },
+      {
+        "title": "No Structured Learning Path",
+        "text": "Beginners jump between tutorials and concepts without building a strong foundation in database management."
+      }
+    ],
+    "solutionTitle": "Our Solution",
+    "solutions": [
+      {
+        "title": "Beginner-Friendly SQL Training",
+        "text": "Learn database management and SQL query writing from the basics with step-by-step practical guidance."
+      },
+      {
+        "title": "Hands-On Query Practice",
+        "text": "Practice writing SQL queries, filtering data, joins, and database operations through real examples."
+      },
+      {
+        "title": "Learn SQL with MySQL Databases",
+        "text": "Understand relational databases, tables, records, and how real-world database systems work professionally."
+      },
+      {
+        "title": "Real-World Database Projects",
+        "text": "Work on practical database tasks and projects to gain experience with modern data management workflows."
+      },
+      {
+        "title": "Mentorship & Career Guidance",
+        "text": "Get support from trainers for SQL concepts, query optimization, interview preparation, and database career guidance."
+      }
+    ],
+    "stats": [
+      {
+        "value": "2000+",
+        "label": "Students Trained"
+      },
+      {
+        "value": "95%",
+        "label": "Practical Learning Focus"
+      },
+      {
+        "value": "100%",
+        "label": "Hands-On Database Training"
+      },
+      {
+        "value": "4.9★",
+        "label": "Student Rating"
+      }
+    ],
+    "cta": {
+      "label": "Start Your SQL Learning Journey →",
+      "text": "Learn SQL, database management, and practical query writing with hands-on training and real-world database practice. Free demo class available."
+    }
+  },
+  "highlights": {
+    "badge": "What You'll Learn",
+    "title": "What Makes This SQL Course in Chandigarh a Smart Choice for Future Database Professionals",
+    "subtitle": "Learn practical database management skills, understand SQL queries, and work with real-world data systems through hands-on training and practical database exercises.",
+    "cards": [
+      {
+        "title": "Core SQL Fundamentals",
+        "text": "Learn SQL from the basics and understand how relational databases are used to store, manage, and organize business data efficiently.",
+        "tag": "Database Skills"
+      },
+      {
+        "title": "Query Writing & Data Handling",
+        "text": "Practice writing SQL queries for filtering, sorting, searching, and managing data in real database environments.",
+        "tag": "Query Practice"
+      },
+      {
+        "title": "Joins & Table Relationships",
+        "text": "Understand relationships between tables and learn how joins are used to combine and retrieve meaningful data.",
+        "tag": "Advanced Concepts"
+      },
+      {
+        "title": "Database Operations",
+        "text": "Learn how to create databases, insert records, update data, delete entries, and manage structured information professionally.",
+        "tag": "Practical Learning"
+      },
+      {
+        "title": "100% Practical SQL Training",
+        "text": "Focus on hands-on query execution, real database tasks, and practical implementation instead of theory-heavy learning.",
+        "tag": "Hands-On Training"
+      },
+      {
+        "title": "Mentorship & Guidance",
+        "text": "Get support from experienced trainers who simplify SQL concepts, database logic, and query optimization techniques.",
+        "tag": "Beginner Friendly"
+      },
+      {
+        "title": "Real Database Projects",
+        "text": "Work on practical database exercises and projects that reflect real-world business and application data scenarios.",
+        "tag": "Industry Practice"
+      },
+      {
+        "title": "Certificate & Career Support",
+        "text": "Receive certification and career guidance for database-related roles, backend development, and data-focused opportunities.",
+        "tag": "Career Growth"
+      }
+    ],
+    "stats": [
+      {
+        "value": "2000+",
+        "label": "Students Trained"
+      },
+      {
+        "value": "95%",
+        "label": "Practical Learning Focus"
+      },
+      {
+        "value": "100%",
+        "label": "Hands-On Database Training"
+      },
+      {
+        "value": "4.9★",
+        "label": "Student Rating"
+      }
+    ]
+  },
+  "why": {
+    "badge": "Why Rank Up Digitaly",
+    "title": "Why We Offer One of the Best SQL Courses in Chandigarh",
+    "subtitle": "We focus on practical database training, beginner-friendly learning, and real-world query practice to help students build strong SQL and database management skills.",
+    "cards": [
+      {
+        "title": "Industry-Focused SQL Training",
+        "text": "Learn modern database management concepts through practical SQL exercises, real business scenarios, and hands-on database implementation."
+      },
+      {
+        "title": "Structured Learning Roadmap",
+        "text": "Our curriculum is designed step-by-step so beginners can easily understand databases, query writing, joins, and data management concepts."
+      },
+      {
+        "title": "Personal Mentorship & Doubt Support",
+        "text": "Get guidance from trainers whenever you face confusion in SQL syntax, database logic, or practical query implementation."
+      },
+      {
+        "title": "Hands-On Database Practice",
+        "text": "Practice creating tables, writing queries, handling records, and performing real database operations continuously."
+      },
+      {
+        "title": "Real Database Project Experience",
+        "text": "Work on practical database projects that help you understand how SQL is used in modern applications and businesses."
+      },
+      {
+        "title": "Career & Interview Guidance",
+        "text": "Learn the SQL skills needed for backend development, data-related roles, internships, and technical interviews."
+      }
+    ],
+    "impact": {
+      "title": "Our Impact",
+      "text": "Helping students build practical database and SQL management skills",
+      "stats": [
+        {
+          "value": "2000+",
+          "label": "Students Trained"
+        },
+        {
+          "value": "95%",
+          "label": "Practical Learning Focus"
+        },
+        {
+          "value": "100%",
+          "label": "Hands-On Database Training"
+        },
+        {
+          "value": "4.9★",
+          "label": "Student Rating"
+        }
+      ],
+      "ratingTitle": "⭐ 4.9/5 Student Rating",
+      "ratingText": "Based on feedback from students learning SQL and database management"
+    }
+  },
+  "curriculum": {
+    "badge": "Detailed Curriculum",
+    "title": "Complete SQL Course Curriculum in Chandigarh",
+    "subtitle": "A practical step-by-step SQL training program designed to help students learn database management, query writing, data handling, and real-world database operations with hands-on practice.",
+    "tabs": [
+      {
+        "name": "SQL Fundamentals",
+        "modules": [
+          {
+            "number": "1",
+            "title": "Introduction to SQL",
+            "subtitle": "1 Week",
+            "topics": [
+              "What is SQL & Database Management",
+              "Introduction to Relational Databases",
+              "Database Tables & Records",
+              "Basic SQL Syntax & Commands"
+            ],
+            "tag": "Fundamentals"
+          },
+          {
+            "number": "2",
+            "title": "SQL Query Basics",
+            "subtitle": "2 Weeks",
+            "topics": [
+              "SELECT Statements & Filtering",
+              "Sorting & Searching Data",
+              "WHERE, ORDER BY & LIMIT",
+              "Practical Query Writing Exercises"
+            ],
+            "tag": "Core Concepts"
+          },
+          {
+            "number": "3",
+            "title": "Data Manipulation in SQL",
+            "subtitle": "1 Week",
+            "topics": [
+              "INSERT, UPDATE & DELETE Commands",
+              "Managing Database Records",
+              "Working with Multiple Tables",
+              "Hands-On Database Practice"
+            ],
+            "tag": "Practical"
+          }
+        ]
+      },
+      {
+        "name": "Database Management",
+        "modules": [
+          {
+            "number": "1",
+            "title": "Database Design & Tables",
+            "subtitle": "2 Weeks",
+            "topics": [
+              "Creating Databases & Tables",
+              "Primary Keys & Relationships",
+              "Normalization Basics",
+              "Managing Structured Data"
+            ],
+            "tag": "Database"
+          },
+          {
+            "number": "2",
+            "title": "Advanced SQL Queries",
+            "subtitle": "2 Weeks",
+            "topics": [
+              "INNER JOIN & OUTER JOIN",
+              "GROUP BY & Aggregate Functions",
+              "Subqueries & Nested Queries",
+              "Complex Data Retrieval"
+            ],
+            "tag": "Advanced Queries"
+          },
+          {
+            "number": "3",
+            "title": "Database Security & Optimization",
+            "subtitle": "1 Week",
+            "topics": [
+              "Database Backup Basics",
+              "Query Optimization Techniques",
+              "Data Security Fundamentals",
+              "Error Handling in SQL"
+            ],
+            "tag": "Optimization"
+          }
+        ]
+      },
+      {
+        "name": "Advanced Queries & Projects",
+        "modules": [
+          {
+            "number": "1",
+            "title": "Real Database Projects",
+            "subtitle": "2 Weeks",
+            "topics": [
+              "Build Real Database Systems",
+              "Manage Business Data Records",
+              "Create Reporting Queries",
+              "Database Workflow Practice"
+            ],
+            "tag": "Projects"
+          },
+          {
+            "number": "2",
+            "title": "SQL with Real Applications",
+            "subtitle": "1 Week",
+            "topics": [
+              "SQL in Web Applications",
+              "Backend Database Integration",
+              "Working with Dynamic Data",
+              "Practical Industry Use Cases"
+            ],
+            "tag": "Industry Skills"
+          },
+          {
+            "number": "3",
+            "title": "Final SQL Project",
+            "subtitle": "1 Week",
+            "topics": [
+              "Create a Complete Database Project",
+              "Manage Multiple Tables",
+              "Write Complex Queries",
+              "Project Presentation & Practice"
+            ],
+            "tag": "Industry Practice"
+          }
+        ]
+      }
+    ],
+    "cta": {
+      "label": "Download Full SQL Course Curriculum →",
+      "text": "Get detailed information about SQL modules, database management topics, practical exercises, and real-world database projects."
+    }
+  },
+  "benefits": {
+    "badge": "Rank Up Digitaly Advantage",
+    "title": "SQL Course in Chandigarh With<br><span>Practical Database Management Training</span>",
+    "subtitle": "Learn SQL queries, database management, data handling, and relational database concepts through practical exercises, real-world projects, and hands-on query implementation.",
+    "cards": [
+      {
+        "icon": "database",
+        "title": "Learn SQL from Scratch",
+        "text": "Start as a beginner and understand database concepts, SQL syntax, and query writing step-by-step."
+      },
+      {
+        "icon": "table",
+        "title": "Database Management Training",
+        "text": "Learn how databases organize, store, and manage information used in modern applications and businesses."
+      },
+      {
+        "icon": "code",
+        "title": "Practical SQL Query Writing",
+        "text": "Practice filtering, sorting, joins, and advanced SQL queries through real database exercises and examples."
+      },
+      {
+        "icon": "chart-line",
+        "title": "Real Database Project Experience",
+        "text": "Work on practical database projects that simulate real-world business data and reporting workflows."
+      },
+      {
+        "icon": "terminal",
+        "title": "100% Practical SQL Training",
+        "text": "Focus on hands-on database operations, query execution, and real implementation instead of theory-heavy learning."
+      },
+      {
+        "icon": "user-graduate",
+        "title": "Beginner-Friendly Learning",
+        "text": "Learn SQL and database concepts in a simple way with support from experienced trainers."
+      },
+      {
+        "icon": "users",
+        "title": "Small Batch Size",
+        "text": "Limited students in each batch ensure better interaction, personalized guidance, and focused practical learning."
+      },
+      {
+        "icon": "certificate",
+        "title": "Certificate & Career Support",
+        "text": "Receive certification and guidance for database-related roles, backend development, and technical interviews."
+      },
+      {
+        "icon": "comments",
+        "title": "Mentorship & Doubt Solving",
+        "text": "Get continuous support for SQL queries, database logic, optimization, and practical exercises."
+      },
+      {
+        "icon": "tasks",
+        "title": "Assignments & Query Practice",
+        "text": "Improve database problem-solving skills through regular SQL exercises and hands-on data management tasks."
+      },
+      {
+        "icon": "rocket",
+        "title": "Build Real Database Confidence",
+        "text": "Gain confidence to work with databases independently and manage structured data professionally."
+      }
+    ],
+    "steps": {
+      "badge": "your journey",
+      "title": "Your SQL Learning Journey in 4 Simple Steps",
+      "text": "At <strong>Rank Up Digitaly</strong>, we guide you from beginner to database professional step-by-step.",
+      "items": [
+        {
+          "title": "Join the Training",
+          "text": "Start learning SQL and database management from the fundamentals."
+        },
+        {
+          "title": "Learn Core Concepts",
+          "text": "Understand SQL syntax, tables, joins, queries, and relational database concepts step-by-step."
+        },
+        {
+          "title": "Practice Real Database Tasks",
+          "text": "Write queries daily and work on practical database exercises and project-based learning."
+        },
+        {
+          "title": "Become Career Ready",
+          "text": "Use your SQL skills for backend development, database roles, interviews, and technical projects."
+        }
+      ],
+      "trust": "Trusted by future developers and database learners • <strong>Rank Up Digitaly</strong>"
+    },
+    "footer": "<strong>Rank Up Digitaly</strong> — Trusted SQL Training Institute in Chandigarh • Practical Database Learning • Query Writing • Real Projects"
+  },
+  "group": {
+    "badge": "Rank Up Digitaly exclusive",
+    "title": "Group Discount<br><span>Learn SQL Together &amp; Save More</span>",
+    "discountTitle": "Join with Three or More Friends & Get a Special Discount",
+    "discountText": "Learning database management becomes easier and more engaging when you grow together. Bring your friends, classmates, or teammates and enjoy a <strong> special group discount </strong> on our SQL course in Chandigarh.",
+    "discountCta": "GET DISCOUNT",
+    "skillsTitle": "Skills You Will Gain with Our SQL Course in Chandigarh",
+    "skillsBadge": "Database Management Training Program",
+    "skills": [
+      {
+        "icon": "database",
+        "name": "SQL Fundamentals",
+        "text": "Learn database and query basics"
+      },
+      {
+        "icon": "code",
+        "name": "SQL Query Writing",
+        "text": "Create and execute practical queries"
+      },
+      {
+        "icon": "table",
+        "name": "Database Table Management",
+        "text": "Create and organize structured data"
+      },
+      {
+        "icon": "link",
+        "name": "Joins & Relationships",
+        "text": "Connect and retrieve related data"
+      },
+      {
+        "icon": "layer-group",
+        "name": "CRUD Operations",
+        "text": "Insert, update, delete, and manage records"
+      },
+      {
+        "icon": "server",
+        "name": "MySQL Database Skills",
+        "text": "Work with real relational databases"
+      },
+      {
+        "icon": "filter",
+        "name": "Data Filtering & Sorting",
+        "text": "Handle large datasets efficiently"
+      },
+      {
+        "icon": "chart-bar",
+        "name": "Reporting Queries",
+        "text": "Generate meaningful business reports"
+      },
+      {
+        "icon": "gauge-high",
+        "name": "Query Optimization Basics",
+        "text": "Improve database performance efficiently"
+      },
+      {
+        "icon": "laptop-code",
+        "name": "Real Database Projects",
+        "text": "Practice real-world data management tasks"
+      },
+      {
+        "icon": "lightbulb",
+        "name": "Database Problem Solving",
+        "text": "Improve logical thinking with SQL practice"
+      },
+      {
+        "icon": "rocket",
+        "name": "Career-Ready SQL Skills",
+        "text": "Prepare for technical interviews and roles"
+      }
+    ],
+    "requestCta": "REQUEST FOR A Demo Class",
+    "requestText": "Limited seats • Next SQL training batch starts soon — reserve your spot now at Rank Up Digitaly",
+    "footer": "<strong>Rank Up Digitaly</strong> — transform your future with practical database management skills"
+  },
+  "faq": {
+    "badge": "got questions?",
+    "title": "Frequently Asked <span>Questions</span>",
+    "items": [
+      {
+        "q": "Do I need coding experience to join this SQL course in Chandigarh?",
+        "a": "No, this SQL training program is beginner-friendly. You can start learning database management and SQL query writing even without prior coding experience."
+      },
+      {
+        "q": "What will I learn in this SQL course?",
+        "a": "You will learn SQL queries, database management, MySQL, joins, filtering, CRUD operations, relational databases, and practical data handling with real projects."
+      },
+      {
+        "q": "Is this SQL course suitable for beginners?",
+        "a": "Yes, the course is designed step-by-step for beginners who want to learn databases, SQL syntax, and practical query writing from scratch."
+      },
+      {
+        "q": "Will I work on practical database projects during training?",
+        "a": "Yes, practical implementation is an important part of the training. You will work on real database exercises, reporting tasks, and project-based SQL practice."
+      },
+      {
+        "q": "Will I learn MySQL in this course?",
+        "a": "Yes, you will learn MySQL database management, query execution, table relationships, and practical database operations used in real applications."
+      },
+      {
+        "q": "Can SQL skills help in backend development and data-related careers?",
+        "a": "Yes, SQL is an important skill for backend development, database administration, data analysis, and many technical job roles."
+      },
+      {
+        "q": "Do you provide a certificate after completion?",
+        "a": "Yes, you will receive a course completion certificate after successfully completing the SQL training program."
+      },
+      {
+        "q": "What is the duration of the SQL course?",
+        "a": "The duration depends on the training structure and learning pace, but the curriculum is designed to properly cover both fundamentals and advanced database concepts."
+      },
+      {
+        "q": "Do you offer online and offline SQL classes in Chandigarh?",
+        "a": "Yes, we provide both classroom and online SQL training so students can learn according to their comfort and schedule."
+      },
+      {
+        "q": "Is there a free demo class available?",
+        "a": "Yes, you can attend a free demo class to understand our teaching style, practical approach, and database training structure before joining."
+      }
+    ],
+    "info": [
+      {
+        "title": "Related Development Courses",
+        "tags": [
+          "Database Management Course",
+          "MySQL Training",
+          "Backend Development",
+          "Data Analytics Basics",
+          "Programming Classes"
+        ],
+        "links": []
+      },
+      {
+        "title": "Important Skills",
+        "tags": [
+          "SQL Query Writing",
+          "MySQL Database",
+          "Database Management",
+          "CRUD Operations",
+          "Data Handling"
+        ],
+        "links": [],
+        "text": "Learn practical SQL and database management skills used in modern applications, backend systems, and real-world business environments."
+      },
+      {
+        "title": "Learning Topics",
+        "tags": [],
+        "links": [
+          "SQL Fundamentals",
+          "Database Management",
+          "Query Writing",
+          "Joins & Relationships",
+          "Real Database Projects"
+        ]
+      }
+    ],
+    "help": "Still have questions? Talk to our course advisor"
+  },
+  "contact": {
+    "badge": "GET IN TOUCH",
+    "title": "SQL Course in Chandigarh",
+    "titleSub": "Start Your Database Learning Journey Today",
+    "paragraphs": [
+      "Looking for the <strong>best SQL course in Chandigarh</strong>? At <strong>Rank Up Digitaly</strong>, we help students and beginners learn database management, SQL query writing, and practical data handling through industry-focused training and real-world database exercises. Learn how relational databases work, manage records efficiently, and build strong SQL skills step-by-step.",
+      "Join <strong>2000+ students</strong> who have improved their technical and database management skills through our practical learning approach. Learn SQL, MySQL, joins, CRUD operations, filtering, and real-world database workflows with hands-on implementation."
+    ],
+    "tags": [
+      "SQL Course in Chandigarh",
+      "SQL Training Institute",
+      "Database Management Course",
+      "Learn SQL and MySQL",
+      "Database Classes",
+      "Practical Query Training"
+    ],
+    "info": [
+      {
+        "icon": "phone-alt",
+        "title": "Call Us",
+        "lines": [
+          "+91 62846 86544"
+        ]
+      },
+      {
+        "icon": "envelope",
+        "title": "Email Us",
+        "lines": [
+          "rankupdigitaly@gmail.com",
+          "info@rankupdigitaly.com"
+        ]
+      },
+      {
+        "icon": "map-marker-alt",
+        "title": "Visit Us",
+        "lines": [
+          "SCO 78, near Sohana Gurudwara",
+          "Mohali-Chandigarh"
+        ]
+      },
+      {
+        "icon": "clock",
+        "title": "Working Hours",
+        "lines": [
+          "Mon - Sat: 9:00 AM - 8:00 PM",
+          "Sunday: 10:00 AM - 4:00 PM"
+        ]
+      }
+    ],
+    "trust": [
+      "Beginner-Friendly Database Training",
+      "100% Practical SQL Learning",
+      "Real Projects & Personal Mentorship",
+      "2000+ Students Trained"
+    ],
+    "form": {
+      "title": "Get Free Course Counseling",
+      "text": "Fill the form and we will contact you shortly",
+      "courses": [
+        "SQL Course",
+        "Database Management Training",
+        "MySQL Training",
+        "Backend Development Course"
+      ],
+      "consent": "I agree to receive calls/WhatsApp messages regarding my course inquiry",
+      "submit": "Request Free Callback",
+      "secure": "Your information is 100% secure.",
+      "successTitle": "Thank You!",
+      "successText": "We will contact you shortly."
+    },
+    "location": {
+      "title": "Visit Our Chandigarh Center",
+      "text": "Learn SQL and database management in a practical and professional environment",
+      "lines": [
+        "SCO 78, near Sohana Gurudwara, Mohali-Chandigarh",
+        "20 mins from Railway Station",
+        "10 mins from Bus Stand"
+      ]
+    }
+  },
+  "tagline": "⚡ Rank Up Digitaly — Elevate Your Digital Presence ⚡"
+}
