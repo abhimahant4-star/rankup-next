@@ -1,19 +1,20 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Clock, Mail, MapPin, MessageCircle, Phone } from "lucide-react";
-import { PATIALA_HUB, SITE, waLink } from "@/lib/site";
+import { BRANCHES, SITE, waLink } from "@/lib/site";
 import { breadcrumbLd, pageMetadata } from "@/lib/seo";
 import { Badge, Container, IconBox, Section } from "@/components/ui/primitives";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
+import { CardPhoto } from "@/components/ui/CardPhoto";
 import { EnquiryForm } from "@/components/ui/EnquiryForm";
 import { JsonLd } from "@/components/JsonLd";
 
 // The old navbar linked to /contact-us.html, which never existed. This page fills that gap.
 export const metadata: Metadata = pageMetadata(
   {
-    title: "Contact Us | Rank Up Digitaly — Mohali, Chandigarh & Patiala",
+    title: "Contact Us | Rank Up Digitaly — Mohali, Chandigarh, Patiala & Kharar",
     description:
-      "Contact Rank Up Digitaly for web development, digital marketing and IT training in Mohali, Chandigarh and Patiala. Call +91 62846-86544, WhatsApp us or book a free demo class.",
+      "Contact Rank Up Digitaly for web development, digital marketing and IT training in Mohali, Chandigarh, Patiala and Kharar. Call +91 62846-86544, WhatsApp us or book a free demo class.",
   },
   "/contact-us",
 );
@@ -48,6 +49,9 @@ export default function ContactPage() {
       <Section className="!pt-10">
         <div className="grid gap-10 lg:grid-cols-[1fr_1fr]">
           <div className="grid content-start gap-4" data-stagger>
+            <div className="card group overflow-hidden">
+              <CardPhoto id="own-office" className="border-0" />
+            </div>
             {INFO.map((c) => {
               const body = (
                 <>
@@ -83,15 +87,17 @@ export default function ContactPage() {
                 <span className="text-sm text-muted">Fastest way to reach our course advisors</span>
               </span>
             </a>
-            <Link href={PATIALA_HUB} className="card card-hover flex items-center gap-4 border-accent/40 p-5">
-              <IconBox>
-                <MapPin className="size-5" aria-hidden="true" />
-              </IconBox>
-              <span>
-                <span className="block font-semibold text-accent">Patiala Branch</span>
-                <span className="text-sm text-muted">Admissions open — see courses, timings and directions</span>
-              </span>
-            </Link>
+            {BRANCHES.map((b) => (
+              <Link key={b.key} href={b.hub} className="card card-hover flex items-center gap-4 border-accent/40 p-5">
+                <IconBox>
+                  <MapPin className="size-5" aria-hidden="true" />
+                </IconBox>
+                <span>
+                  <span className="block font-semibold text-accent">{b.city} Branch</span>
+                  <span className="text-sm text-muted">{b.comingSoon ? "Opening soon. See the courses and get notified" : "Admissions open. See courses, timings and directions"}</span>
+                </span>
+              </Link>
+            ))}
           </div>
           <div data-reveal>
             <EnquiryForm
@@ -104,7 +110,7 @@ export default function ContactPage() {
                 { name: "email", label: "Email Address", type: "email" },
                 { name: "message", label: "Your Query", type: "textarea" },
               ]}
-              selects={[{ name: "branch", label: "Preferred Branch", options: ["Mohali / Chandigarh", "Patiala", "Live Online"] }]}
+              selects={[{ name: "branch", label: "Preferred Branch", options: ["Mohali / Chandigarh", ...BRANCHES.map((b) => b.city), "Live Online"] }]}
               submit="Request Free Callback"
               secure="Your information is 100% secure."
             />

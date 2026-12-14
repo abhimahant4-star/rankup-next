@@ -53,7 +53,7 @@ export function organizationLd() {
       addressRegion: SITE.address.region,
       addressCountry: SITE.address.country,
     },
-    areaServed: ["Mohali", "Chandigarh", "Patiala", "Punjab"],
+    areaServed: ["Mohali", "Chandigarh", "Patiala", "Kharar", "Punjab"],
     sameAs: Object.values(SITE.social),
   };
 }
@@ -96,7 +96,7 @@ export function courseLd(opts: { name: string; description?: string; path: strin
   };
 }
 
-/** Re-points the original Patiala JSON-LD at the live host (it used www., which redirects). */
+/** Re-points the branch pages' JSON-LD at the live host (it used www., which redirects). */
 export function fixLdUrls<T>(ld: T): T {
   return JSON.parse(JSON.stringify(ld).replaceAll("https://www.rankupdigitaly.com", SITE.url));
 }

@@ -1,132 +1,163 @@
 import Link from "next/link";
 import Image from "next/image";
-import { Mail, MapPin, Phone } from "lucide-react";
-import { COURSES, LANGUAGES, PATIALA, PATIALA_HUB, SERVICES, SITE } from "@/lib/site";
+import { ArrowRight, Clock, Mail, MapPin, MessageCircle, Phone } from "lucide-react";
+import { BRANCHES, COURSES, LANGUAGES, SERVICES, SITE, waLink, type NavLink } from "@/lib/site";
+import { BrandLogos } from "@/components/ui/BrandLogos";
+import { SoonTag } from "@/components/sections/ComingSoon";
 import { SocialIcons } from "./SocialIcons";
 
-const c = (label: string, slug: string) => ({ label, href: `/courses/${slug}` });
-
-// Link groups from the original footer, pointed at the real pages.
-const TRENDING = [
-  c("Full Stack Web Development", "best-full-stack-web-development-course-in-chandigarh"),
-  c("Digital Marketing", "best-digital-marketing-course-in-chandigarh"),
-  c("MERN Stack", "best-mern-stack-course-in-chandigarh"),
-  c("MEAN Stack", "best-mean-stack-course-in-chandigarh"),
-  c("React.js", "best-react-course-in-chandigarh"),
-  c("Computer Course", "basic-computer-course-in-chandigarh"),
-  c("Computer-Diploma", "best-computer-diploma-course-in-chandigarh"),
-  c("AI Course", "best-ai-course-in-chandigarh"),
-  c("Graphic-Designing", "graphic-designing-course-in-chandigarh"),
-  c("UI UX Design", "ui-ux-design-course-in-chandigarh"),
-  c("SEO Course", "seo-course-in-chandigarh"),
-  c("Web Designing", "web-designing-course-in-chandigarh"),
-];
-const SKILL = [
-  c("Graphic Designing", "graphic-designing-course-in-chandigarh"),
-  c("Web Designing", "web-designing-course-in-chandigarh"),
-  c("Digital Marketing", "best-digital-marketing-course-in-chandigarh"),
-  c("SEO", "seo-course-in-chandigarh"),
-];
-const PROGRAMMING = [
-  { label: "Python", href: "/languages/python-course-in-chandigarh" },
-  { label: "Java", href: "/languages/java-course-in-chandigarh" },
-  { label: "PHP", href: "/languages/php-course-in-chandigarh" },
-  { label: "C & C++", href: "/languages/c++-training-in-chandigarh" },
-  { label: "SQL", href: "/languages/sql-course-in-chandigarh" },
+const COMPANY: NavLink[] = [
+  { label: "About", href: "/about" },
+  ...BRANCHES.map((b) => ({ label: `${b.city} Branch`, href: b.hub })),
+  { label: "Contact", href: "/contact-us" },
 ];
 
-function Col({ title, links }: { title: string; links: { label: string; href: string }[] }) {
-  return (
-    <div>
-      <h2 className="mb-4 text-sm font-semibold uppercase tracking-[0.16em] text-brand">{title}</h2>
-      <ul className="grid gap-2.5 text-sm">
-        {links.map((l) => (
-          <li key={l.href + l.label}>
-            <Link href={l.href} className="text-muted transition-colors hover:text-brand">
-              {l.label}
-            </Link>
-          </li>
-        ))}
-      </ul>
-    </div>
-  );
+const CONTACT: { icon: typeof Phone; text: string; text2?: string; href?: string }[] = [
+  { icon: Phone, text: SITE.phone, href: SITE.phoneHref },
+  { icon: Mail, text: SITE.email, href: `mailto:${SITE.email}` },
+  { icon: MapPin, text: "SCO 78, near Sohana Gurudwara, Mohali" },
+  { icon: Clock, text: "Mon - Sat: 9:00 AM - 8:00 PM", text2: "Sunday: 10:00 AM - 4:00 PM" },
+];
+
+const linkClass = "inline-flex items-center gap-2.5 py-2.5 lg:py-1.5 text-sm text-muted transition-colors hover:text-brand";
+
+function Heading({ children }: { children: string }) {
+  return <h2 className="mb-4 text-sm font-semibold text-text">{children}</h2>;
 }
 
-function Tags({ title, links }: { title: string; links: { label: string; href: string }[] }) {
+// Slightly shorter names so every footer link stays on one line.
+const SHORT: Record<string, string> = { "Full Stack Web Development": "Full Stack Development", "Computer Diploma Course": "Computer Diploma" };
+const short = (label: string) => SHORT[label] ?? label;
+
+function LinkList({ links, className = "", logos }: { links: NavLink[]; className?: string; logos?: boolean }) {
   return (
-    <div>
-      <h3 className="mb-3 text-sm font-semibold text-text">{title}</h3>
-      <ul className="flex flex-wrap gap-2">
-        {links.map((l) => (
-          <li key={l.href + l.label}>
-            <Link href={l.href} className="inline-block rounded-full border border-line px-3 py-1.5 text-xs text-muted transition-colors hover:border-brand hover:text-brand">
-              {l.label}
-            </Link>
-          </li>
-        ))}
-      </ul>
-    </div>
+    <ul className={className}>
+      {links.map((l) => (
+        <li key={l.href}>
+          <Link href={l.href} className={linkClass}>
+            {logos ? (
+              <span className="inline-flex w-5 justify-center">
+                {/* The SQL course teaches MySQL, so it uses that logo. */}
+                <BrandLogos text={l.label.replace(/^SQL/, "MySQL")} max={1} />
+              </span>
+            ) : null}
+            {short(l.label)}
+          </Link>
+        </li>
+      ))}
+    </ul>
   );
 }
 
 export function Footer() {
   return (
-    <footer className="relative mt-10 border-t border-line bg-black/60 backdrop-blur">
+    <footer className="relative mt-16 border-t border-line bg-[#040704]">
       <div className="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-brand to-transparent opacity-60" aria-hidden="true" />
-      <div className="mx-auto max-w-[1200px] px-4 py-14 sm:px-6">
-        <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-[1.3fr_1fr_1fr_1fr]">
+      <div className="mx-auto max-w-[1200px] px-4 pb-28 pt-12 sm:px-6 lg:pb-10 lg:pt-16">
+        {/* Call to action */}
+        <div className="flex flex-col gap-6 rounded-3xl border border-line-strong bg-gradient-to-r from-brand/15 via-brand/5 to-transparent p-6 sm:p-8 lg:flex-row lg:items-center lg:justify-between">
           <div>
-            <Link href="/" aria-label={`${SITE.name} — home`}>
+            <p className="font-display text-xl font-bold sm:text-2xl">Not sure which course is right for you?</p>
+            <p className="mt-1.5 text-sm text-muted">Talk to our advisor or attend a free demo class before you decide.</p>
+          </div>
+          <div className="flex flex-wrap gap-3">
+            <a
+              href={waLink("Hi Rank Up Digitaly, please help me choose the right course.")}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex min-h-12 items-center gap-2 rounded-full bg-brand px-6 text-sm font-semibold text-brand-ink transition-shadow hover:shadow-[0_0_28px_-4px_rgba(57,255,20,0.8)]"
+            >
+              <MessageCircle className="size-4" aria-hidden="true" /> Chat on WhatsApp
+            </a>
+            <Link href="/contact-us" className="inline-flex min-h-12 items-center gap-2 rounded-full border border-line-strong px-6 text-sm font-semibold transition-colors hover:border-brand hover:text-brand">
+              Book a Free Demo
+            </Link>
+          </div>
+        </div>
+
+        {/* Brand + links */}
+        <div className="mt-12 grid grid-cols-2 gap-x-6 gap-y-10 lg:mt-16 lg:grid-cols-[1.35fr_1.7fr_0.8fr_0.8fr] lg:gap-x-12">
+          <div className="col-span-2 lg:col-span-1">
+            <Link href="/" aria-label={`${SITE.name} — home`} className="inline-block">
               <Image src="/images/rank-logo.webp" alt={SITE.name} width={180} height={80} className="h-16 w-auto" />
             </Link>
-            <p className="mt-4 max-w-xs text-sm text-muted">🚀 Empowering businesses &amp; careers with next-gen web &amp; marketing solutions</p>
-            <div className="mt-5">
+            <p className="mt-4 max-w-xs text-sm leading-relaxed text-muted">Empowering businesses &amp; careers with next-gen web &amp; marketing solutions</p>
+            <ul className="mt-5 grid gap-1 text-sm text-muted lg:mt-6 lg:gap-3">
+              {CONTACT.map(({ icon: I, text, text2, href }) => (
+                <li key={text}>
+                  {href ? (
+                    <a href={href} className="flex items-start gap-3 py-2.5 transition-colors hover:text-brand lg:py-0">
+                      <I className="mt-0.5 size-4 shrink-0 text-brand" aria-hidden="true" /> {text}
+                    </a>
+                  ) : (
+                    <span className="flex items-start gap-3 py-2.5 lg:py-0">
+                      <I className="mt-0.5 size-4 shrink-0 text-brand" aria-hidden="true" />
+                      <span>
+                        {text}
+                        {text2 ? <span className="mt-1 block">{text2}</span> : null}
+                      </span>
+                    </span>
+                  )}
+                </li>
+              ))}
+            </ul>
+            <div className="mt-6">
               <SocialIcons />
             </div>
           </div>
-          <Col title="Services" links={SERVICES} />
-          <Col
-            title="Company"
-            links={[
-              { label: "About", href: "/about" },
-              { label: "Patiala Branch", href: PATIALA_HUB },
-              { label: "Contact", href: "/contact-us" },
-            ]}
-          />
-          <div>
-            <h2 className="mb-4 text-sm font-semibold uppercase tracking-[0.16em] text-brand">Contact</h2>
-            <ul className="grid gap-3 text-sm text-muted">
-              <li>
-                <a href={`mailto:${SITE.email}`} className="flex items-center gap-2 hover:text-brand">
-                  <Mail className="size-4 text-brand" aria-hidden="true" /> {SITE.email}
-                </a>
-              </li>
-              <li>
-                <a href={SITE.phoneHref} className="flex items-center gap-2 hover:text-brand">
-                  <Phone className="size-4 text-brand" aria-hidden="true" /> +91 6284686544
-                </a>
-              </li>
-              <li className="flex items-center gap-2">
-                <MapPin className="size-4 text-brand" aria-hidden="true" /> Mohali / Chandigarh
-              </li>
-            </ul>
-          </div>
+
+          <nav aria-label="Courses" className="col-span-2 lg:col-span-1">
+            <Heading>{"Courses in Mohali & Chandigarh"}</Heading>
+            <LinkList links={COURSES} className="grid grid-cols-2 gap-x-6" />
+          </nav>
+
+          <nav aria-label="Programming languages">
+            <Heading>Languages</Heading>
+            <LinkList links={LANGUAGES} logos />
+          </nav>
+
+          <nav aria-label="Company">
+            <Heading>Company</Heading>
+            <LinkList links={COMPANY} />
+            <h2 className="mb-4 mt-8 text-sm font-semibold text-text">Services</h2>
+            <LinkList links={SERVICES} />
+          </nav>
         </div>
 
-        <div className="mt-12 grid gap-8 border-t border-line pt-10 lg:grid-cols-3">
-          <Tags title="Trending Courses" links={TRENDING} />
-          <Tags title="Skill Based Courses" links={SKILL} />
-          <div className="grid gap-8">
-            <Tags title="Programming Courses" links={PROGRAMMING} />
-            <Tags title="Patiala Branch" links={PATIALA.slice(0, 6)} />
-          </div>
+        {/* Branches */}
+        <div className="mt-12 grid gap-5 lg:grid-cols-2">
+          {BRANCHES.map((b) => (
+            <nav key={b.key} aria-label={`${b.city} branch courses`} className="rounded-3xl border border-line bg-surface p-6 sm:p-7">
+              <div className="flex items-center justify-between gap-4 border-b border-line pb-4">
+                <h2 className="flex flex-wrap items-center gap-2.5 text-lg font-bold">
+                  <MapPin className="size-5 text-accent" aria-hidden="true" />
+                  {b.city} Branch
+                  {b.comingSoon ? <SoonTag className="font-sans tracking-normal" /> : null}
+                </h2>
+                <Link href={b.hub} className="-my-2 inline-flex min-h-11 shrink-0 items-center gap-1.5 text-sm font-semibold text-accent hover:text-brand">
+                  View branch <ArrowRight className="size-4" aria-hidden="true" />
+                </Link>
+              </div>
+              <ul className="mt-4 grid grid-cols-2 gap-x-6">
+                {b.courses.map((c) => (
+                  <li key={c.href}>
+                    <Link href={c.href} className={linkClass}>
+                      <span>
+                        {short(c.label)}
+                        <span className="sr-only"> in {b.city}</span>
+                      </span>
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </nav>
+          ))}
         </div>
 
-        <div className="mt-12 flex flex-col items-center justify-between gap-3 border-t border-line pt-6 text-xs text-muted sm:flex-row">
+        {/* Right padding keeps the text clear of the floating call/WhatsApp buttons. */}
+        <div className="mt-10 flex flex-col gap-2 border-t border-line pt-6 text-xs text-muted sm:flex-row sm:justify-between sm:pr-20">
           <p>© {new Date().getFullYear()} Rank Up Digitaly — Built for Ambitious Growth</p>
-          <p>
-            {COURSES.length + LANGUAGES.length} courses · Mohali · Chandigarh · Patiala
-          </p>
+          <p>Mohali · Chandigarh · Patiala · Kharar</p>
         </div>
       </div>
     </footer>

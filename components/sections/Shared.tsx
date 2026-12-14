@@ -1,7 +1,14 @@
 import Image from "next/image";
 import { ArrowUpRight, Quote, Star } from "lucide-react";
 import { readJson } from "@/lib/content";
+import { BrandLogo } from "@/components/ui/BrandLogos";
 import { Badge, Rich, Section, SectionHeader, StatGrid } from "@/components/ui/primitives";
+
+// Logos in the scrolling tools strip under "Our Work".
+const TOOL_LOGOS = [
+  "google-ads", "meta", "google-analytics", "instagram", "facebook", "wordpress", "shopify", "html5", "css3", "javascript", "react",
+  "nextjs", "nodejs", "mongodb", "php", "python", "figma", "photoshop", "illustrator", "canva", "openai", "claude", "gemini",
+];
 
 type Testimonials = {
   badge: string;
@@ -16,7 +23,6 @@ type OurWork = {
   text: string;
   stats: { value: string; label: string }[];
   projects: { link?: string; badge: string; title: string; service: string; text: string; image: string }[];
-  tools: string[];
 };
 type Gallery = { images: { src: string; alt: string }[] };
 
@@ -129,10 +135,9 @@ export function OurWork() {
         })}
       </div>
       <div className="marquee mt-10 overflow-hidden" aria-hidden="true">
-        <div className="marquee-track gap-10">
-          {[...w.tools, ...w.tools, ...w.tools, ...w.tools].map((tool, i) => (
-            // eslint-disable-next-line @next/next/no-img-element
-            <img key={i} src={`/icons/${tool}.svg`} alt="" width={40} height={40} className="size-10 opacity-70" loading="lazy" />
+        <div className="marquee-track items-center gap-12 pr-12">
+          {[...TOOL_LOGOS, ...TOOL_LOGOS].map((id, i) => (
+            <BrandLogo key={i} id={id} size="size-10" />
           ))}
         </div>
       </div>

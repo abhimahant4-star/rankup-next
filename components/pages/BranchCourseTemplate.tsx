@@ -1,16 +1,20 @@
 import { Check, CircleCheck, CircleX, Gift, MapPin, Sparkles } from "lucide-react";
-import type { PatialaBlock, PatialaPage } from "@/lib/types";
+import type { BranchBlock, BranchPage } from "@/lib/types";
 import { Badge, Button, Chip, Container, IconBox, Rich, Section, SectionHeader } from "@/components/ui/primitives";
 import { Icon } from "@/components/ui/Icon";
+import { BrandLogos, BrandTiles, TextLogos } from "@/components/ui/BrandLogos";
+import { CardPhoto } from "@/components/ui/CardPhoto";
+import { pickPhotos, photoFor, type PhotoId } from "@/lib/photos";
+import { ComingSoonNotice } from "@/components/sections/ComingSoon";
 import { Faq } from "@/components/ui/Faq";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { EnquiryForm } from "@/components/ui/EnquiryForm";
 
-// Default hero code snippet from the original Patiala page script (used when a page sets none).
+// Default hero code snippet from the original branch page script (used when a page sets none).
 const DEFAULT_CODE = `<section class="hero">\n  <h1>Your Business</h1>\n  <p>Fast. Secure. SEO-ready.</p>\n  <a href="#contact">Start</a>\n</section>\n\n/* PageSpeed: 90+ */`;
 
-// The Patiala pages used their own icon sprite names; map them to the shared icon set.
-const PAT_ICONS: Record<string, string> = {
+// The branch pages use their own icon sprite names; map them to the shared icon set.
+const ICON_NAMES: Record<string, string> = {
   search: "search", tool: "tools", zap: "zap", pin: "pin", server: "server", code: "code", layout: "layout",
   phone: "phone", mail: "mail", chart: "chart-line", users: "users", award: "certificate", briefcase: "briefcase",
 };
@@ -28,7 +32,7 @@ function Ctas({ ctas, center }: { ctas: { label: string; href: string }[]; cente
   );
 }
 
-function Block({ b, courseName }: { b: PatialaBlock; courseName: string }) {
+function Block({ b, courseName, city, photos }: { b: BranchBlock; courseName: string; city: string; photos: (PhotoId | undefined)[] }) {
   switch (b.type) {
     case "highlights":
       return (
@@ -59,16 +63,21 @@ function Block({ b, courseName }: { b: PatialaBlock; courseName: string }) {
               </div>
               {b.cta ? <Ctas ctas={[b.cta]} /> : null}
             </div>
-            <ul className="grid gap-3" data-stagger>
+            <div className="grid gap-3">
+              <div className="card group overflow-hidden" data-reveal>
+                <CardPhoto id={photos[0]} className="border-0" />
+              </div>
+            <ul className="grid gap-3 sm:grid-cols-2" data-stagger>
               {b.checks.map((c) => (
                 <li key={c} className="card flex items-center gap-4 p-5">
                   <IconBox>
                     <CircleCheck className="size-5" aria-hidden="true" />
                   </IconBox>
-                  <span className="font-semibold">{c}</span>
+                  <span className="text-sm font-semibold">{c}</span>
                 </li>
               ))}
             </ul>
+            </div>
           </div>
         </Section>
       );
@@ -78,19 +87,25 @@ function Block({ b, courseName }: { b: PatialaBlock; courseName: string }) {
         <Section>
           <SectionHeader title={b.title} subtitle={b.sub} />
           <div className={`grid gap-5 ${cols}`} data-stagger>
-            {b.cards.map((c) => (
-              <article key={c.title} className="card card-hover flex flex-col p-6">
+            {b.cards.map((c, i) => (
+              <article key={c.title} className="card card-hover group flex flex-col overflow-hidden">
+                <CardPhoto id={photos[i]} />
+                <div className="flex flex-1 flex-col p-6">
                 {c.label ? (
                   <span className="font-display text-5xl font-bold text-brand/80">{c.label}</span>
                 ) : (
-                  <IconBox>
-                    <Icon name={c.icon ? PAT_ICONS[c.icon] ?? c.icon : "sparkles"} />
-                  </IconBox>
+                  <BrandTiles title={c.title}>
+                    <IconBox>
+                      <Icon name={c.icon ? ICON_NAMES[c.icon] ?? c.icon : "sparkles"} />
+                    </IconBox>
+                  </BrandTiles>
                 )}
                 <h3 className="mt-4 text-lg font-bold">{c.title}</h3>
                 <p className="mt-2 flex-1 text-sm text-muted">{c.text}</p>
+                <TextLogos title={c.label ? "" : c.title} text={c.label ? `${c.title}. ${c.text}` : c.text} className="mt-3" />
                 {c.note ? <p className="mt-4 text-sm font-semibold text-accent">{c.note}</p> : null}
                 {c.tag ? <span className="mt-4 w-fit rounded-full bg-brand/10 px-3 py-1 text-xs font-semibold text-brand">{c.tag}</span> : null}
+                </div>
               </article>
             ))}
           </div>
@@ -108,6 +123,7 @@ function Block({ b, courseName }: { b: PatialaBlock; courseName: string }) {
                 <span className="font-display text-sm font-bold text-brand">{m.number}</span>
                 <h3 className="mt-2 font-bold">{m.title}</h3>
                 <p className="mt-1 text-sm text-muted">{m.text}</p>
+                <TextLogos text={`${m.title}. ${m.text}`} className="mt-3" />
               </li>
             ))}
           </ol>
@@ -180,6 +196,7 @@ function Block({ b, courseName }: { b: PatialaBlock; courseName: string }) {
                 <div className="card p-5">
                   <h3 className="font-bold">{it.title}</h3>
                   <p className="mt-1 text-sm text-muted">{it.text}</p>
+                  <TextLogos text={`${it.title}. ${it.text}`} className="mt-3" />
                 </div>
               </li>
             ))}
@@ -254,7 +271,7 @@ function Block({ b, courseName }: { b: PatialaBlock; courseName: string }) {
               {b.rows.map((r) => (
                 <div key={r.title} className="flex gap-4">
                   <IconBox>
-                    <Icon name={r.icon ? PAT_ICONS[r.icon] ?? r.icon : "pin"} />
+                    <Icon name={r.icon ? ICON_NAMES[r.icon] ?? r.icon : "pin"} />
                   </IconBox>
                   <div>
                     <h3 className="font-semibold">{r.title}</h3>
@@ -268,7 +285,7 @@ function Block({ b, courseName }: { b: PatialaBlock; courseName: string }) {
               <div className="card min-h-[320px] overflow-hidden p-0" data-reveal>
                 <iframe
                   src={b.map}
-                  title={`Map — Rank Up Digitaly Patiala branch`}
+                  title={`Map — Rank Up Digitaly ${city} branch`}
                   loading="lazy"
                   referrerPolicy="no-referrer-when-downgrade"
                   className="size-full min-h-[320px] border-0 grayscale-[0.4] invert-[0.9] hue-rotate-180"
@@ -303,7 +320,7 @@ function Block({ b, courseName }: { b: PatialaBlock; courseName: string }) {
           <div className="grid items-start gap-10 lg:grid-cols-2">
             <div data-reveal>
               <Badge>
-                <MapPin className="size-3.5" aria-hidden="true" /> Patiala Branch
+                <MapPin className="size-3.5" aria-hidden="true" /> {city} Branch
               </Badge>
               <h2 className="mt-4 text-3xl font-bold sm:text-4xl">{b.title}</h2>
               <p className="mt-4 text-muted">{b.text}</p>
@@ -321,7 +338,7 @@ function Block({ b, courseName }: { b: PatialaBlock; courseName: string }) {
             </div>
             <div data-reveal>
               <EnquiryForm
-                context={`${courseName} (Patiala)`}
+                context={`${courseName} (${city} branch)`}
                 fields={b.fields.map((f, i) => ({
                   name: ["name", "phone", "email"][i] ?? `f${i}`,
                   label: f,
@@ -330,7 +347,7 @@ function Block({ b, courseName }: { b: PatialaBlock; courseName: string }) {
                 }))}
                 selects={b.selects.map((s, i) => ({ name: `s${i}`, label: s.label, options: s.options }))}
                 submit={b.submit}
-                successText="Our Patiala course advisor will call you with batch timings, fees and the current opening offer."
+                successText={`Our ${city} course advisor will call you with batch timings, fees and the current opening offer.`}
               />
             </div>
           </div>
@@ -341,10 +358,23 @@ function Block({ b, courseName }: { b: PatialaBlock; courseName: string }) {
   }
 }
 
-export function PatialaTemplate({ page, crumbs }: { page: PatialaPage; crumbs: { name: string; path: string }[] }) {
+export function BranchCourseTemplate({ page, city, comingSoon, crumbs }: { page: BranchPage; city: string; comingSoon?: boolean; crumbs: { name: string; path: string }[] }) {
   const hero = page.blocks.find((b) => b.type === "hero");
   const rest = page.blocks.filter((b) => b.type !== "hero");
   const courseName = hero?.type === "hero" ? hero.title : "Course";
+  // One photo plan for the whole page, so pictures repeat only when nothing else fits. Letter cards (M/E/A/N), salary cards and
+  // brand certification cards keep their own visuals.
+  const aboutPhoto = photoFor(courseName);
+  const used: (PhotoId | undefined)[] = [aboutPhoto];
+  const plan: (PhotoId | undefined)[][] = [];
+  for (const b of rest) {
+    let photos: (PhotoId | undefined)[] = [];
+    if (b.type === "about") photos = [aboutPhoto];
+    else if (b.type === "cards" && !/certification/i.test(b.title) && !b.cards[0]?.label && !b.cards[0]?.note)
+      photos = pickPhotos(b.cards.map((c) => c.title), courseName, used);
+    used.push(...photos);
+    plan.push(photos);
+  }
   return (
     <>
       {hero?.type === "hero" ? (
@@ -358,6 +388,7 @@ export function PatialaTemplate({ page, crumbs }: { page: PatialaPage; crumbs: {
                   <span className="text-gradient">{hero.title}</span>
                 </h1>
                 <Rich as="p" html={hero.lead} className="mt-6 max-w-2xl text-lg text-muted" />
+                {comingSoon ? <ComingSoonNotice city={city} /> : null}
                 <Ctas ctas={hero.ctas} />
                 <ul className="mt-8 flex flex-wrap gap-x-6 gap-y-3" data-stagger>
                   {hero.points.map((p) => (
@@ -373,7 +404,7 @@ export function PatialaTemplate({ page, crumbs }: { page: PatialaPage; crumbs: {
                   <span className="size-2.5 rounded-full bg-[#ff5f57]" />
                   <span className="size-2.5 rounded-full bg-[#febc2e]" />
                   <span className="size-2.5 rounded-full bg-[#28c840]" />
-                  <span className="ml-3 text-xs text-muted">patiala-branch.ts</span>
+                  <span className="ml-3 text-xs text-muted">{city.toLowerCase()}-branch.ts</span>
                 </div>
                 <pre className="mt-4 overflow-x-auto whitespace-pre-wrap font-mono text-[13px] leading-relaxed text-brand/90">
                   {hero.code ?? DEFAULT_CODE}
@@ -387,7 +418,10 @@ export function PatialaTemplate({ page, crumbs }: { page: PatialaPage; crumbs: {
               <ul className="marquee-track gap-10 pr-10">
                 {[...hero.marquee, ...hero.marquee].map((m, i) => (
                   <li key={i} className="flex items-center gap-10 whitespace-nowrap font-display text-lg font-semibold text-text/80" aria-hidden={i >= hero.marquee.length}>
-                    {m}
+                    <span className="flex items-center gap-3">
+                      <BrandLogos text={m} size="size-6" />
+                      {m}
+                    </span>
                     <span className="size-1.5 rounded-full bg-brand" aria-hidden="true" />
                   </li>
                 ))}
@@ -397,7 +431,7 @@ export function PatialaTemplate({ page, crumbs }: { page: PatialaPage; crumbs: {
         </section>
       ) : null}
       {rest.map((b, i) => (
-        <Block key={i} b={b} courseName={courseName} />
+        <Block key={i} b={b} courseName={courseName} city={city} photos={plan[i]} />
       ))}
     </>
   );

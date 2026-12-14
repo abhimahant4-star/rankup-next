@@ -2,7 +2,9 @@
 // Everything is read at build time; the output is static HTML.
 import fs from "node:fs";
 import path from "node:path";
-import type { CoursePage, PatialaPage, ServicePage } from "./types";
+import type { BranchPage, CoursePage, ServicePage } from "./types";
+import { applyComingSoon } from "./comingSoon";
+import { BRANCHES, getBranch, type BranchKey } from "./site";
 
 const ROOT = path.join(process.cwd(), "content");
 
@@ -22,12 +24,21 @@ export function getCourse(section: "courses" | "languages", slug: string): Cours
   return getCourses(section).find((c) => c.slug === slug);
 }
 
-export function getPatialaPages(): PatialaPage[] {
-  return files("patiala").map((f) => readJson<PatialaPage>(`patiala/${f}`));
+export function getBranchPages(key: BranchKey): BranchPage[] {
+  const { city, comingSoon } = getBranch(key);
+  return files(key).map((f) => {
+    const page = readJson<BranchPage>(`${key}/${f}`);
+    return comingSoon ? applyComingSoon(page, city) : page;
+  });
 }
 
-export function getPatialaPage(slug: string): PatialaPage | undefined {
-  return getPatialaPages().find((p) => p.slug === slug);
+/** Finds a branch course page (and its branch) by its root-level slug. */
+export function findBranchPage(slug: string) {
+  for (const branch of BRANCHES) {
+    const page = getBranchPages(branch.key).find((p) => p.slug === slug);
+    if (page) return { branch, page };
+  }
+  return undefined;
 }
 
 export function getServices(): ServicePage[] {

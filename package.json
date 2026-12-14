@@ -8,7 +8,9 @@
     "start": "npx serve out -l 4173",
     "lint": "eslint",
     "extract": "node scripts/extract-courses.mjs && node scripts/extract-patiala.mjs && node scripts/extract-pages.mjs && node scripts/fix-content.mjs",
-    "assets": "node scripts/assets.mjs"
+    "assets": "node scripts/assets.mjs",
+    "logos": "node scripts/logos.mjs",
+    "card-art": "node scripts/card-art.mjs"
   },
   "dependencies": {
     "@tsparticles/engine": "^4.6.0",
@@ -22,6 +24,11 @@
     "react-dom": "19.3.0"
   },
   "devDependencies": {
+    "@iconify-json/devicon": "^1.2.91",
+    "@iconify-json/logos": "^1.2.21",
+    "@iconify-json/simple-icons": "^1.2.107",
+    "@iconify-json/skill-icons": "^1.2.4",
+    "@iconify-json/vscode-icons": "^1.2.106",
     "@tailwindcss/turbopack": "4.3.3",
     "@types/node": "^20",
     "@types/react": "^19",

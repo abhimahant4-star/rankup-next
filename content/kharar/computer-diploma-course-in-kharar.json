@@ -1,0 +1,701 @@
+{
+  "slug": "computer-diploma-course-in-kharar",
+  "meta": {
+    "title": "Best Computer Diploma in Kharar | Computer Diploma Course in Kharar - Rank Up Digitaly",
+    "description": "6-month Computer Diploma Course in Kharar covering MS Office, Tally and accounting basics, internet tools and typing, with practical training and diploma certificate.",
+    "keywords": "Computer Diploma Course in Kharar, best computer diploma in Kharar, computer diploma in Kharar, DCA course in Kharar, computer institute in Kharar, MS Office course Kharar, Tally course in Kharar, typing course Kharar",
+    "ogTitle": "Best Computer Diploma in Kharar | Rank Up Digitaly",
+    "ogDescription": "6-month Computer Diploma Course in Kharar covering MS Office, Tally and accounting basics, internet tools and typing, with practical training and diploma certificate.",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1"
+  },
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "EducationalOrganization",
+          "@id": "https://www.rankupdigitaly.com/computer-diploma-course-in-kharar#org",
+          "name": "Rank Up Digitaly - Kharar",
+          "url": "https://www.rankupdigitaly.com/computer-diploma-course-in-kharar",
+          "logo": "https://rankupdigitaly.com/images/rank-logo.png",
+          "telephone": "+91-6284686544",
+          "email": "rankupdigitaly@gmail.com",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Kharar",
+            "addressRegion": "Punjab",
+            "postalCode": "140301",
+            "addressCountry": "IN"
+          },
+          "parentOrganization": {
+            "@type": "Organization",
+            "name": "Rank Up Digitaly",
+            "url": "https://www.rankupdigitaly.com/"
+          }
+        },
+        {
+          "@type": "Course",
+          "name": "Computer Diploma Course in Kharar",
+          "description": "6-month Computer Diploma Course in Kharar covering MS Office, Tally and accounting basics, internet tools and typing, with practical training and diploma certificate.",
+          "url": "https://www.rankupdigitaly.com/computer-diploma-course-in-kharar",
+          "provider": {
+            "@id": "https://www.rankupdigitaly.com/computer-diploma-course-in-kharar#org"
+          },
+          "educationalCredentialAwarded": "Diploma Certificate",
+          "teaches": [
+            "MS Word",
+            "MS Excel",
+            "MS PowerPoint",
+            "Accounting Basics",
+            "Tally Prime",
+            "Internet & Email",
+            "Online Tools",
+            "Typing & Productivity"
+          ],
+          "hasCourseInstance": [
+            {
+              "@type": "CourseInstance",
+              "name": "Computer Diploma",
+              "courseMode": "Onsite",
+              "location": "Kharar, Punjab",
+              "courseWorkload": "P6M"
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Which is the best Computer Diploma Course in Kharar?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Rank Up Digitaly offers a 100% practical Computer Diploma Course in Kharar covering MS Office, Tally and accounting basics, internet and online tools, and typing, with a diploma certificate and job assistance."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is the duration of the Computer Diploma Course in Kharar?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The diploma is a 6-month program. Morning, evening and weekend batches are available to suit your schedule."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is the fee for the Computer Diploma Course in Kharar?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Easy instalments and group or family discounts are available. Message us on WhatsApp for the latest fee and opening offer."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I join the diploma in Kharar after 12th?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. It is a good choice after 12th if you want office skills and a diploma certificate. No previous computer experience is needed."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Does the Kharar diploma include Tally?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Tally and accounting basics are part of the diploma, along with MS Office, internet tools and typing."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What will I learn in this diploma?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "You will learn MS Word, Excel and PowerPoint, Tally and basic accounting, internet and online tools, email handling, and typing speed and productivity."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "I am a complete beginner. Can I join?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. The diploma starts from the basics and moves step by step to an advanced level, so no prior experience is needed."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Will I get a diploma certificate?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. You receive a diploma certificate after completing the course and passing the final test, which strengthens your resume."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What jobs can I get after the diploma?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "You can apply for computer operator, data entry, office assistant, accounts assistant, admin executive and typist roles."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I attend a free demo class?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. You can attend two days of free demo classes at our Kharar branch before you enrol."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "hero",
+      "badge": "Admissions Open at Our New Kharar Branch",
+      "title": "Best Computer Diploma in Kharar",
+      "lead": "Prepare for office work with our <strong>Computer Diploma Course in Kharar</strong>. In one structured program you learn MS Word, Excel, PowerPoint, Tally &amp; accounting basics, internet tools and fast typing, and earn a diploma certificate from Rank Up Digitaly.",
+      "ctas": [
+        {
+          "label": "Book Free Demo Class",
+          "href": "https://wa.me/916284686544?text=Hi%20Rank%20Up%20Digitaly%2C%20I%20want%20a%20free%20demo%20of%20the%20Computer%20Diploma%20Course%20in%20Kharar."
+        },
+        {
+          "label": "View Syllabus",
+          "href": "#syllabus"
+        }
+      ],
+      "points": [
+        "2 Days Free Trial",
+        "One Computer per Student",
+        "Diploma Certification",
+        "Job-Oriented Skills"
+      ],
+      "code": "C:\\Users\\Student> diploma --info\n\nProgram  : Computer Diploma\nCity     : Kharar\nOffice   : Word, Excel, PowerPoint\nAccounts : Tally & Accounting Basics\nDigital  : Internet & Online Tools\nTyping   : Speed & Productivity\nResult   : Diploma certified_",
+      "marquee": [
+        "MS Word",
+        "MS Excel",
+        "PowerPoint",
+        "Tally",
+        "Accounting Basics",
+        "Internet & Email",
+        "Online Tools",
+        "Typing"
+      ]
+    },
+    {
+      "type": "highlights",
+      "items": [
+        {
+          "value": "6",
+          "label": "Month Diploma"
+        },
+        {
+          "value": "4",
+          "label": "Core Skill Areas"
+        },
+        {
+          "value": "10",
+          "label": "Modules"
+        },
+        {
+          "value": "100%",
+          "label": "Practical Training"
+        },
+        {
+          "value": "1:1",
+          "label": "Computer per Student"
+        },
+        {
+          "value": "✓",
+          "label": "Diploma Certificate"
+        }
+      ]
+    },
+    {
+      "type": "about",
+      "title": "Why Our Computer Diploma Course in Kharar Is the Best Choice",
+      "paragraphs": [
+        "Employers look for people who can prepare a document, manage a sheet and handle basic accounts without help. The diploma at <strong>Rank Up Digitaly Kharar</strong> is built around exactly that kind of daily office work.",
+        "Our Computer Diploma Course in Kharar takes you from switching on the system to advanced Excel and Tally, one skill at a time. You practise on your own computer in every class and finish with a diploma certificate for your resume."
+      ],
+      "cta": {
+        "label": "Talk to a Course Advisor",
+        "href": "#contact"
+      },
+      "checks": [
+        "Structured Program From Basics to Advanced",
+        "LED Smart Classrooms at the Kharar Branch",
+        "Patient Trainers Who Explain in Simple Language",
+        "Morning, Evening & Weekend Batches"
+      ]
+    },
+    {
+      "type": "cards",
+      "title": "Benefits of the Computer Diploma Course in Kharar",
+      "sub": "What makes our six-month diploma in Kharar a strong start for office jobs.",
+      "cols": 4,
+      "cards": [
+        {
+          "title": "Complete Diploma Program",
+          "text": "Learn from basics to advanced level with a structured and comprehensive computer diploma course.",
+          "tag": "Full Course"
+        },
+        {
+          "title": "MS Office Mastery",
+          "text": "Master MS Word, Excel, and PowerPoint for office work, reporting, and data handling.",
+          "tag": "Office Skills"
+        },
+        {
+          "title": "Tally & Accounting Basics",
+          "text": "Learn basic accounting and Tally to handle financial data and business tasks.",
+          "tag": "Accounting"
+        },
+        {
+          "title": "Internet & Online Tools",
+          "text": "Learn online tools, email handling, and internet usage required for modern jobs.",
+          "tag": "Digital Skills"
+        },
+        {
+          "title": "Typing & Productivity",
+          "text": "Improve typing speed and efficiency for office tasks and professional work.",
+          "tag": "Efficiency"
+        },
+        {
+          "title": "100% Practical Training",
+          "text": "Work on real tasks and assignments to gain hands-on experience.",
+          "tag": "Hands-On"
+        },
+        {
+          "title": "Job-Oriented Skills",
+          "text": "Learn skills required for office jobs, data entry, and administrative roles.",
+          "tag": "Career Ready"
+        },
+        {
+          "title": "Diploma Certification",
+          "text": "Receive a recognized diploma certificate that strengthens your resume.",
+          "tag": "Certified"
+        }
+      ]
+    },
+    {
+      "type": "modules",
+      "id": "syllabus",
+      "title": "Computer Diploma Course in Kharar: Complete Syllabus",
+      "sub": "Four core skill areas, taught step by step from the basics to an advanced level.",
+      "modules": [
+        {
+          "number": "01",
+          "title": "MS Word",
+          "text": "Letters, applications, resumes, tables, formatting, page setup and printing."
+        },
+        {
+          "number": "02",
+          "title": "MS Excel Basics",
+          "text": "Data entry, formatting, basic formulas, sorting and filtering."
+        },
+        {
+          "number": "03",
+          "title": "MS Excel for Reporting",
+          "text": "Functions, charts, data handling and simple office reports."
+        },
+        {
+          "number": "04",
+          "title": "MS PowerPoint",
+          "text": "Professional presentations, slide design, animations and transitions."
+        },
+        {
+          "number": "05",
+          "title": "Accounting Basics",
+          "text": "Accounting terms, debit and credit, journal, ledger and trial balance."
+        },
+        {
+          "number": "06",
+          "title": "Tally Prime",
+          "text": "Company creation, ledgers, vouchers, billing and day-to-day business entries."
+        },
+        {
+          "number": "07",
+          "title": "Tally Reports",
+          "text": "Balance sheet, profit and loss, stock and other financial reports."
+        },
+        {
+          "number": "08",
+          "title": "Internet & Email",
+          "text": "Web browsing, searching, downloading, Gmail and professional email handling."
+        },
+        {
+          "number": "09",
+          "title": "Online Tools",
+          "text": "Cloud storage, file sharing, online documents and video meetings used at work."
+        },
+        {
+          "number": "10",
+          "title": "Typing & Productivity",
+          "text": "Typing speed and accuracy practice, keyboard shortcuts and faster office work."
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Get Syllabus on WhatsApp",
+          "href": "https://wa.me/916284686544?text=Hi%20Rank%20Up%20Digitaly%2C%20please%20send%20me%20the%20Computer%20Diploma%20Course%20in%20Kharar%20syllabus."
+        }
+      ]
+    },
+    {
+      "type": "chips",
+      "title": "Software & Tools You Will Learn",
+      "sub": "Hands-on practice on the software used in offices and businesses every day.",
+      "chips": [
+        "MS Word",
+        "MS Excel",
+        "MS PowerPoint",
+        "Tally Prime",
+        "Gmail",
+        "Google Chrome",
+        "Google Drive",
+        "Google Meet",
+        "Typing Master"
+      ]
+    },
+    {
+      "type": "cards",
+      "title": "Career Opportunities After the Computer Diploma Course in Kharar",
+      "sub": "A computer diploma opens the door to office, data entry and administrative jobs in almost every industry.",
+      "cols": 3,
+      "cards": [
+        {
+          "title": "Computer Operator",
+          "text": "Handle documents, data and daily computer work in offices.",
+          "note": "Fresher: ₹1.5 – 2.5 LPA*"
+        },
+        {
+          "title": "Data Entry Operator",
+          "text": "Enter and manage data accurately in Excel and company software.",
+          "note": "Fresher: ₹1.5 – 2.4 LPA*"
+        },
+        {
+          "title": "Office Assistant",
+          "text": "Manage files, emails, letters and records for a business.",
+          "note": "Fresher: ₹1.6 – 2.6 LPA*"
+        },
+        {
+          "title": "Accounts Assistant",
+          "text": "Billing and basic accounting work using Tally.",
+          "note": "Fresher: ₹1.8 – 3 LPA*"
+        },
+        {
+          "title": "Admin Executive",
+          "text": "Support daily administration, records and reporting in Word and Excel.",
+          "note": "Fresher: ₹1.8 – 3 LPA*"
+        },
+        {
+          "title": "Typist / Clerk",
+          "text": "Type letters, documents and records quickly and accurately.",
+          "note": "Fresher: ₹1.5 – 2.4 LPA*"
+        }
+      ],
+      "note": "*Indicative fresher salary ranges in India. Actual offers depend on skills, company and location."
+    },
+    {
+      "type": "checks",
+      "title": "Who Can Join This Diploma?",
+      "items": [
+        "10th and 12th pass students",
+        "College students of any stream",
+        "Job seekers preparing for office jobs",
+        "Working professionals who want to upgrade skills",
+        "Shopkeepers and business owners",
+        "Homemakers who want to learn or work from home",
+        "Anyone who wants a recognised computer qualification",
+        "Complete beginners, no experience needed"
+      ]
+    },
+    {
+      "type": "offer",
+      "title": "Grand Opening Offer on Computer Diploma Course in Kharar",
+      "text": "To celebrate our new branch, the first batches get special launch benefits. Join with three or more friends or family members and save even more with our group discount. Seats are limited.",
+      "chips": [
+        "Free 2-day demo classes",
+        "Group & family discount",
+        "Free career counselling",
+        "Easy fee instalments",
+        "Free typing practice software"
+      ],
+      "ctas": [
+        {
+          "label": "Claim Opening Offer",
+          "href": "https://wa.me/916284686544?text=Hi%20Rank%20Up%20Digitaly%2C%20please%20share%20the%20opening%20offer%20for%20the%20Computer%20Diploma%20Course%20in%20Kharar."
+        }
+      ]
+    },
+    {
+      "type": "timeline",
+      "title": "Your Journey to a Computer Diploma",
+      "items": [
+        {
+          "number": "01",
+          "title": "Free Counselling & 2-Day Demo",
+          "text": "Visit our Kharar branch, meet the trainers and attend two free classes before you decide."
+        },
+        {
+          "number": "02",
+          "title": "Master MS Office",
+          "text": "MS Word, Excel and PowerPoint with real office-style tasks and assignments."
+        },
+        {
+          "number": "03",
+          "title": "Learn Tally & Accounting",
+          "text": "Accounting basics and Tally to handle financial data and business entries."
+        },
+        {
+          "number": "04",
+          "title": "Internet, Online Tools & Typing",
+          "text": "Email, online tools and typing speed practice for faster, professional work."
+        },
+        {
+          "number": "05",
+          "title": "Final Exam & Diploma Certificate",
+          "text": "Clear your final test, receive your diploma and start applying for office jobs."
+        }
+      ]
+    },
+    {
+      "type": "compare",
+      "title": "Rank Up Digitaly vs Other Institutes",
+      "head": [
+        "Feature",
+        "Rank Up Digitaly",
+        "Typical Institute"
+      ],
+      "rows": [
+        [
+          "Computers in class",
+          "One per student",
+          "Shared systems"
+        ],
+        [
+          "Classrooms",
+          "LED smart classrooms",
+          "Normal classrooms"
+        ],
+        [
+          "Training style",
+          "100% practical",
+          "Mostly theory"
+        ],
+        [
+          "Tally & accounting",
+          "Included in diploma",
+          "Extra cost"
+        ],
+        [
+          "Typing practice",
+          "Regular speed sessions",
+          "Rarely"
+        ],
+        [
+          "Free demo classes",
+          "2 days",
+          "1 class or none"
+        ],
+        [
+          "Diploma certificate",
+          "Included",
+          "Extra cost"
+        ],
+        [
+          "Job assistance",
+          "Included",
+          "Not included"
+        ]
+      ]
+    },
+    {
+      "type": "counters",
+      "title": "Our Students in Numbers",
+      "items": [
+        {
+          "value": "4500+",
+          "label": "Students Trained"
+        },
+        {
+          "value": "150+",
+          "label": "Hiring Partners"
+        },
+        {
+          "value": "98%",
+          "label": "Placement Assistance"
+        },
+        {
+          "value": "10",
+          "label": "Diploma Modules"
+        }
+      ]
+    },
+    {
+      "type": "chips",
+      "title": "Easy to Reach From Kharar and Nearby Areas",
+      "sub": "Our Computer Diploma Course in Kharar is convenient for learners from Kharar, Mohali and the surrounding towns.",
+      "chips": [
+        "Sunny Enclave",
+        "Gillco Valley",
+        "Mundi Kharar",
+        "Sante Majra",
+        "Landran",
+        "Gharuan",
+        "Balongi",
+        "Daun",
+        "Kurali",
+        "Morinda",
+        "Mohali"
+      ]
+    },
+    {
+      "type": "branch",
+      "id": "visit",
+      "title": "Visit Our Kharar Branch",
+      "rows": [
+        {
+          "icon": "pin",
+          "title": "Address",
+          "text": "Rank Up Digitaly, Kharar, Punjab 140301"
+        },
+        {
+          "icon": "phone",
+          "title": "Call / WhatsApp",
+          "text": "<a href=\"tel:+916284686544\">+91 62846-86544</a>"
+        },
+        {
+          "icon": "mail",
+          "title": "Email",
+          "text": "<a href=\"mailto:rankupdigitaly@gmail.com\">rankupdigitaly@gmail.com</a>"
+        },
+        {
+          "icon": "zap",
+          "title": "Batch Timings",
+          "text": "Morning, afternoon, evening &amp; weekend batches<br>Monday to Saturday: 9:00 AM to 7:00 PM"
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Get Directions",
+          "href": "https://www.google.com/maps/search/?api=1&query=Rank+Up+Digitaly+Kharar"
+        },
+        {
+          "label": "Call Now",
+          "href": "tel:+916284686544"
+        }
+      ],
+      "map": "https://www.google.com/maps?q=Kharar,Punjab&output=embed"
+    },
+    {
+      "type": "faq",
+      "title": "Frequently Asked Questions",
+      "items": [
+        {
+          "q": "Which is the best Computer Diploma Course in Kharar?",
+          "a": "Rank Up Digitaly offers a 100% practical Computer Diploma Course in Kharar covering MS Office, Tally and accounting basics, internet and online tools, and typing, with a diploma certificate and job assistance."
+        },
+        {
+          "q": "What is the duration of the Computer Diploma Course in Kharar?",
+          "a": "The diploma is a 6-month program. Morning, evening and weekend batches are available to suit your schedule."
+        },
+        {
+          "q": "What is the fee for the Computer Diploma Course in Kharar?",
+          "a": "Easy instalments and group or family discounts are available. Message us on WhatsApp for the latest fee and opening offer."
+        },
+        {
+          "q": "Can I join the diploma in Kharar after 12th?",
+          "a": "Yes. It is a good choice after 12th if you want office skills and a diploma certificate. No previous computer experience is needed."
+        },
+        {
+          "q": "Does the Kharar diploma include Tally?",
+          "a": "Yes. Tally and accounting basics are part of the diploma, along with MS Office, internet tools and typing."
+        },
+        {
+          "q": "What will I learn in this diploma?",
+          "a": "You will learn MS Word, Excel and PowerPoint, Tally and basic accounting, internet and online tools, email handling, and typing speed and productivity."
+        },
+        {
+          "q": "I am a complete beginner. Can I join?",
+          "a": "Yes. The diploma starts from the basics and moves step by step to an advanced level, so no prior experience is needed."
+        },
+        {
+          "q": "Will I get a diploma certificate?",
+          "a": "Yes. You receive a diploma certificate after completing the course and passing the final test, which strengthens your resume."
+        },
+        {
+          "q": "What jobs can I get after the diploma?",
+          "a": "You can apply for computer operator, data entry, office assistant, accounts assistant, admin executive and typist roles."
+        },
+        {
+          "q": "Can I attend a free demo class?",
+          "a": "Yes. You can attend two days of free demo classes at our Kharar branch before you enrol."
+        }
+      ]
+    },
+    {
+      "type": "ctaBand",
+      "title": "Join the Best Computer Diploma Course in Kharar",
+      "text": "The next diploma batch is open for admissions. Book a free demo and visit our Kharar branch.",
+      "ctas": [
+        {
+          "label": "Book Free Demo Class",
+          "href": "https://wa.me/916284686544?text=Hi%20Rank%20Up%20Digitaly%2C%20I%20want%20a%20free%20demo%20of%20the%20Computer%20Diploma%20Course%20in%20Kharar."
+        },
+        {
+          "label": "Call +91 62846-86544",
+          "href": "tel:+916284686544"
+        }
+      ]
+    },
+    {
+      "type": "contact",
+      "id": "contact",
+      "title": "Ready to Earn Your Computer Diploma?",
+      "text": "Fill in the form and our Kharar course advisor will call you with batch timings, fees and the current opening offer.",
+      "counters": [
+        {
+          "value": "4500+",
+          "label": "Students Trained"
+        },
+        {
+          "value": "1:1",
+          "label": "Computer per Student"
+        },
+        {
+          "value": "100%",
+          "label": "Practical Training"
+        }
+      ],
+      "fields": [
+        "Full Name",
+        "Phone / WhatsApp",
+        "Email Address"
+      ],
+      "selects": [
+        {
+          "label": "Program",
+          "options": [
+            "Computer Diploma - 6 Months",
+            "MS Office Only",
+            "Tally & Accounting Basics Only",
+            "Typing Course Only"
+          ]
+        },
+        {
+          "label": "Preferred Batch",
+          "options": [
+            "Morning",
+            "Afternoon",
+            "Evening",
+            "Weekend"
+          ]
+        }
+      ],
+      "submit": "Book My Free Demo"
+    }
+  ]
+}

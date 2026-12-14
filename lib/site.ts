@@ -55,7 +55,7 @@ export const SERVICES: NavLink[] = [
   { label: "Digital Marketing", href: "/services/best-digital-marketing-company-in-chandigarh" },
 ];
 
-/** Patiala course pages live at the root-level URLs their canonical tags declare. */
+/** Branch course pages live at root-level URLs: /<course>-in-<city>. */
 export const PATIALA: NavLink[] = [
   { label: "Digital Marketing", href: "/digital-marketing-course-in-patiala" },
   { label: "Computer Course", href: "/computer-course-in-patiala" },
@@ -69,14 +69,35 @@ export const PATIALA: NavLink[] = [
   { label: "Graphic Designing", href: "/graphic-designing-course-in-patiala" },
 ];
 
-export const PATIALA_HUB = "/patiala-branch";
+/** Same courses, same order, at the Kharar branch. */
+export const KHARAR: NavLink[] = PATIALA.map((l) => ({ ...l, href: l.href.replace(/-patiala$/, "-kharar") }));
 
-export const NAV_GROUPS: { label: string; links: NavLink[]; all?: NavLink }[] = [
+export type BranchKey = "patiala" | "kharar";
+export type Branch = { key: BranchKey; city: string; hub: string; courses: NavLink[]; postalCode: string; comingSoon?: boolean };
+
+/**
+ * City branches with their own hub and course pages. Content lives in content/<key>/.
+ * `comingSoon: true` shows "Opening Soon" across the site; delete it on the day the branch opens.
+ */
+export const BRANCHES: Branch[] = [
+  { key: "patiala", city: "Patiala", hub: "/patiala-branch", courses: PATIALA, postalCode: "147001" },
+  { key: "kharar", city: "Kharar", hub: "/kharar-branch", courses: KHARAR, postalCode: "140301", comingSoon: true },
+];
+
+export const getBranch = (key: BranchKey): Branch => BRANCHES.find((b) => b.key === key)!;
+
+export const NAV_GROUPS: { label: string; links: NavLink[]; all?: NavLink; branch?: boolean; soon?: boolean }[] = [
   { label: "Courses", links: COURSES },
   { label: "Services", links: SERVICES },
   { label: "Languages", links: LANGUAGES },
-  { label: "Patiala Branch", links: PATIALA, all: { label: "Patiala Branch overview", href: PATIALA_HUB } },
+  ...BRANCHES.map((b) => ({
+    label: `${b.city} Branch`,
+    links: b.courses,
+    all: { label: `${b.city} Branch overview`, href: b.hub },
+    branch: true,
+    soon: b.comingSoon,
+  })),
 ];
 
 export const labelFor = (href: string) =>
-  [...COURSES, ...LANGUAGES, ...SERVICES, ...PATIALA].find((l) => l.href === href)?.label;
+  [...COURSES, ...LANGUAGES, ...SERVICES, ...PATIALA, ...KHARAR].find((l) => l.href === href)?.label;

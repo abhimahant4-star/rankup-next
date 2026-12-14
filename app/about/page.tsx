@@ -6,6 +6,9 @@ import { SITE } from "@/lib/site";
 import { breadcrumbLd, pageMetadata } from "@/lib/seo";
 import type { Meta } from "@/lib/types";
 import { Badge, Button, Chip, Container, Rich, Section } from "@/components/ui/primitives";
+import { BrandLogos } from "@/components/ui/BrandLogos";
+import { CardPhoto } from "@/components/ui/CardPhoto";
+import { photoFor, type PhotoId } from "@/lib/photos";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { JsonLd } from "@/components/JsonLd";
 import { OurWork, Tagline } from "@/components/sections/Shared";
@@ -49,6 +52,9 @@ const COURSE_LINKS = [
   "/courses/best-digital-marketing-course-in-chandigarh",
   "/courses/ui-ux-design-course-in-chandigarh",
 ];
+const MISSION_PHOTOS: PhotoId[] = ["own-office", "own-students"];
+const VALUE_PHOTOS: PhotoId[] = ["own-practice", "seo", "own-guidance", "own-class", "own-batch"];
+const WHY_PHOTOS: PhotoId[] = ["lead-generation", "training", "own-certificate", "own-counselling"];
 const WHY_ICONS = [Trophy, MonitorPlay, Award, Briefcase];
 
 function Head({ label, title, center }: { label: string; title: string; center?: boolean }) {
@@ -82,7 +88,10 @@ export default function AboutPage() {
           <ul className="marquee-track gap-10 pr-10">
             {[...hero.marquee, ...hero.marquee].map((m, i) => (
               <li key={i} className="flex items-center gap-10 whitespace-nowrap font-display text-xl font-semibold" aria-hidden={i >= hero.marquee.length}>
-                {m}
+                <span className="flex items-center gap-3">
+                  <BrandLogos text={m} size="size-6" />
+                  {m}
+                </span>
                 <span className="size-2 rounded-full bg-brand" aria-hidden="true" />
               </li>
             ))}
@@ -108,13 +117,16 @@ export default function AboutPage() {
       <Section>
         <Head label={mission.label} title={mission.title} />
         <div className="grid gap-6 lg:grid-cols-2" data-stagger>
-          {mission.cards.map((c) => (
-            <article key={c.title} className="card p-8">
+          {mission.cards.map((c, i) => (
+            <article key={c.title} className="card group overflow-hidden">
+              <CardPhoto id={MISSION_PHOTOS[i]} className="aspect-[21/9]" />
+              <div className="p-8">
               <h3 className="text-2xl font-bold text-brand">{c.title}</h3>
               <div className="mt-4 grid gap-4 text-muted">
                 {c.paragraphs.map((p) => (
                   <Rich key={p} as="p" html={p} />
                 ))}
+              </div>
               </div>
             </article>
           ))}
@@ -124,11 +136,14 @@ export default function AboutPage() {
       <Section>
         <Head label={values.label} title={values.title} />
         <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3" data-stagger>
-          {values.items.map((v) => (
-            <article key={v.title} className="card card-hover p-6">
+          {values.items.map((v, i) => (
+            <article key={v.title} className="card card-hover group overflow-hidden">
+              <CardPhoto id={VALUE_PHOTOS[i]} />
+              <div className="p-6">
               <span className="font-display text-4xl font-bold text-brand/40">{v.number}</span>
               <h3 className="mt-3 text-xl font-bold">{v.title}</h3>
               <p className="mt-2 text-sm text-muted">{v.text}</p>
+              </div>
             </article>
           ))}
         </div>
@@ -189,7 +204,9 @@ export default function AboutPage() {
         {courses.text ? <p className="-mt-6 mb-10 max-w-2xl text-muted">{courses.text}</p> : null}
         <div className="grid gap-5 lg:grid-cols-3" data-stagger>
           {courses.items.map((c, i) => (
-            <Link key={c.title} href={COURSE_LINKS[i] ?? "/"} className="card card-hover group flex flex-col p-6">
+            <Link key={c.title} href={COURSE_LINKS[i] ?? "/"} className="card card-hover group flex flex-col overflow-hidden">
+              <CardPhoto id={photoFor(c.title)} />
+              <div className="flex flex-1 flex-col p-6">
               <div className="flex items-center justify-between text-xs">
                 <span className="font-mono text-muted">{c.number}</span>
                 <span className="rounded-full border border-line px-2.5 py-1 text-brand">{c.duration}</span>
@@ -201,11 +218,13 @@ export default function AboutPage() {
               <p className="mt-3 flex-1 text-sm text-muted">{c.text}</p>
               <ul className="mt-5 flex flex-wrap gap-1.5">
                 {c.tags.map((t) => (
-                  <li key={t} className="rounded-full bg-brand/10 px-2.5 py-1 text-xs text-brand">
+                  <li key={t} className="flex items-center gap-1.5 rounded-full bg-brand/10 px-2.5 py-1 text-xs text-brand">
+                    <BrandLogos text={t} size="size-3.5" />
                     {t}
                   </li>
                 ))}
               </ul>
+              </div>
             </Link>
           ))}
         </div>
@@ -213,10 +232,13 @@ export default function AboutPage() {
           {courses.why.map((w, i) => {
             const I = WHY_ICONS[i] ?? Award;
             return (
-              <article key={w.title} className="card p-5">
+              <article key={w.title} className="card group overflow-hidden">
+                <CardPhoto id={WHY_PHOTOS[i]} />
+                <div className="p-5">
                 <I className="size-6 text-brand" aria-hidden="true" />
                 <h3 className="mt-3 font-bold">{w.title}</h3>
                 <p className="mt-1 text-sm text-muted">{w.text}</p>
+                </div>
               </article>
             );
           })}

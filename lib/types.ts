@@ -105,7 +105,7 @@ export type FaqMaster = {
 
 export type Cta = { label: string; href: string };
 
-export type PatialaBlock =
+export type BranchBlock =
   | { type: "hero"; badge: string; title: string; lead: string; ctas: Cta[]; points: string[]; code?: string; marquee: string[] }
   | { type: "highlights"; items: Stat[] }
   | { type: "about"; title: string; paragraphs: string[]; cta?: Cta; checks: string[] }
@@ -138,12 +138,12 @@ export type PatialaBlock =
   | { type: "checks"; title: string; sub?: string; items: string[] }
   | { type: "chips"; title: string; sub?: string; chips: string[] };
 
-export type PatialaPage = {
+export type BranchPage = {
   slug: string;
-  oldFile: string;
+  oldFile?: string;
   meta: Meta;
   jsonLd: Record<string, unknown>[];
-  blocks: PatialaBlock[];
+  blocks: BranchBlock[];
 };
 
 export type ServicePage = {

@@ -1,0 +1,754 @@
+{
+  "slug": "computer-course-in-kharar",
+  "meta": {
+    "title": "Computer Course in Kharar | Best Basic & Advanced Computer Classes - Rank Up Digitaly",
+    "description": "Practical Computer Course in Kharar for beginners and job seekers: computer basics, MS Word, Excel, PowerPoint, typing, internet and AI tools, with certificate.",
+    "keywords": "Computer Course in Kharar, computer classes in Kharar, basic computer course in Kharar, computer institute in Kharar, DCA course in Kharar, MS Office course in Kharar, typing course Kharar, computer centre near me",
+    "ogTitle": "Computer Course in Kharar | Rank Up Digitaly",
+    "ogDescription": "Practical Computer Course in Kharar for beginners and job seekers: computer basics, MS Word, Excel, PowerPoint, typing, internet and AI tools, with certificate.",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1"
+  },
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "EducationalOrganization",
+          "@id": "https://www.rankupdigitaly.com/computer-course-in-kharar#org",
+          "name": "Rank Up Digitaly - Kharar",
+          "url": "https://www.rankupdigitaly.com/computer-course-in-kharar",
+          "logo": "https://rankupdigitaly.com/images/rank-logo.png",
+          "telephone": "+91-6284686544",
+          "email": "rankupdigitaly@gmail.com",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Kharar",
+            "addressRegion": "Punjab",
+            "postalCode": "140301",
+            "addressCountry": "IN"
+          },
+          "parentOrganization": {
+            "@type": "Organization",
+            "name": "Rank Up Digitaly",
+            "url": "https://www.rankupdigitaly.com/"
+          }
+        },
+        {
+          "@type": "Course",
+          "name": "Computer Course in Kharar",
+          "description": "Practical Computer Course in Kharar for beginners and job seekers: computer basics, MS Word, Excel, PowerPoint, typing, internet and AI tools, with certificate.",
+          "url": "https://www.rankupdigitaly.com/computer-course-in-kharar",
+          "provider": {
+            "@id": "https://www.rankupdigitaly.com/computer-course-in-kharar#org"
+          },
+          "educationalCredentialAwarded": "Rank Up Digitaly Certificate",
+          "teaches": [
+            "Computer Fundamentals",
+            "Windows 11",
+            "Typing",
+            "MS Word",
+            "MS Excel",
+            "MS PowerPoint",
+            "Internet & Email",
+            "AI Tools"
+          ],
+          "hasCourseInstance": [
+            {
+              "@type": "CourseInstance",
+              "name": "Basic Computer Course",
+              "courseMode": "Onsite",
+              "location": "Kharar, Punjab",
+              "courseWorkload": "P2M"
+            },
+            {
+              "@type": "CourseInstance",
+              "name": "Advanced Computer Course",
+              "courseMode": "Onsite",
+              "location": "Kharar, Punjab",
+              "courseWorkload": "P3M"
+            },
+            {
+              "@type": "CourseInstance",
+              "name": "Computer Diploma (DCA)",
+              "courseMode": "Onsite",
+              "location": "Kharar, Punjab",
+              "courseWorkload": "P6M"
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Which is the best Computer Course in Kharar?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Rank Up Digitaly offers a 100% practical Computer Course in Kharar with one computer per student, MS Word, Excel, PowerPoint, typing, internet, AI tools, certification and job assistance."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is the duration of the Computer Course in Kharar?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The Basic Computer Course takes 1 to 2 months, the Advanced Computer Course takes 3 months and the Computer Diploma (DCA) takes 6 months. Weekend batches are also available."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is the fee for the Computer Course in Kharar?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The fee depends on the program you choose. Easy instalments and group or family discounts are available. Message us on WhatsApp for the latest fee and opening offer."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Which computer program in Kharar should a complete beginner choose?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Start with the basic program. It covers computer basics, Windows, typing, MS Word, internet and email, and you can continue to the advanced program later."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Are there evening computer classes in Kharar?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Morning, afternoon, evening and weekend batches are available, so you can learn around school, work or home."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "I have never used a computer. Can I join?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Our basic course starts from switching on the computer and using the mouse and keyboard. Trainers explain everything in simple English, Hindi or Punjabi."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is there an age limit for the computer course?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. We have students from school children to senior citizens. Every batch is taught at a comfortable pace."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Will I get a certificate?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. You receive a Rank Up Digitaly certificate after completing the course and passing the final test."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Does the course help with government jobs?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Many government and office jobs require computer knowledge and typing speed. Our course covers both, including Hindi and Punjabi typing practice."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I attend a free demo class?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. You can attend two days of free demo classes at our Kharar branch before you enrol."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "hero",
+      "badge": "Admissions Open at Our New Kharar Branch",
+      "title": "Computer Course in Kharar",
+      "lead": "Become confident on a computer with our <strong>Computer Course in Kharar</strong>. Learn the basics, MS Word, Excel, PowerPoint, typing, internet and AI tools at a comfortable pace, with a certificate and placement support from Rank Up Digitaly.",
+      "ctas": [
+        {
+          "label": "Book Free Demo Class",
+          "href": "https://wa.me/916284686544?text=Hi%20Rank%20Up%20Digitaly%2C%20I%20want%20a%20free%20demo%20of%20the%20Computer%20Course%20in%20Kharar."
+        },
+        {
+          "label": "View Syllabus",
+          "href": "#syllabus"
+        }
+      ],
+      "points": [
+        "2 Days Free Trial",
+        "One Computer per Student",
+        "Certificate on Completion",
+        "Courses for Every Age"
+      ],
+      "code": "C:\\Users\\Student> course --info\n\nCourse   : Computer Course\nCity     : Kharar\nSkills   : MS Word, Excel, PowerPoint, Typing\nBonus    : AI Tools, Internet, Email\nPractice : 100% hands-on\nResult   : Certified & job-ready_",
+      "marquee": [
+        "Computer Basics",
+        "Windows 11",
+        "Typing",
+        "MS Word",
+        "MS Excel",
+        "PowerPoint",
+        "Internet & Email",
+        "AI Tools"
+      ]
+    },
+    {
+      "type": "highlights",
+      "items": [
+        {
+          "value": "1, 3 & 6",
+          "label": "Month Programs"
+        },
+        {
+          "value": "8",
+          "label": "Core Modules"
+        },
+        {
+          "value": "10+",
+          "label": "Software & Tools"
+        },
+        {
+          "value": "100%",
+          "label": "Practical Training"
+        },
+        {
+          "value": "1:1",
+          "label": "Personal Attention"
+        },
+        {
+          "value": "All",
+          "label": "Age Groups"
+        }
+      ]
+    },
+    {
+      "type": "about",
+      "title": "Why Our Computer Course in Kharar Is Different",
+      "paragraphs": [
+        "Online forms, office work, school projects, shop accounts: almost everything now needs a computer. At <strong>Rank Up Digitaly Kharar</strong>, you learn by doing these tasks yourself in class, with one computer per student.",
+        "The Computer Course in Kharar suits every age. School and college students, homemakers, shopkeepers, job seekers and senior citizens can each pick a program that matches what they already know."
+      ],
+      "cta": {
+        "label": "Talk to a Course Advisor",
+        "href": "#contact"
+      },
+      "checks": [
+        "One Computer per Student in Every Class",
+        "LED Smart Classrooms at the Kharar Branch",
+        "Patient Trainers Who Explain in Simple Language",
+        "Classes in English, Hindi & Punjabi"
+      ]
+    },
+    {
+      "type": "cards",
+      "title": "Benefits of the Computer Course in Kharar",
+      "sub": "Why learners of every age choose our computer classes in Kharar.",
+      "cols": 3,
+      "cards": [
+        {
+          "icon": "tool",
+          "title": "100% Practical Training",
+          "text": "Learn by doing. Every topic is practised on your own computer with real office-style tasks."
+        },
+        {
+          "icon": "layout",
+          "title": "Complete MS Office",
+          "text": "Master Word, Excel and PowerPoint, the most asked-for skills in every office job."
+        },
+        {
+          "icon": "zap",
+          "title": "AI Tools for Everyday Work",
+          "text": "Use ChatGPT, Claude and Gemini to write letters, make notes and finish work faster."
+        },
+        {
+          "icon": "refresh",
+          "title": "Fast Typing Speed",
+          "text": "English, Hindi and Punjabi typing practice to reach the speed needed for jobs and exams."
+        },
+        {
+          "icon": "globe",
+          "title": "Internet & Online Services",
+          "text": "Web browsing, searching, downloading, email and safe internet use."
+        },
+        {
+          "icon": "star",
+          "title": "Certificate on Completion",
+          "text": "Get a Rank Up Digitaly certificate that you can add to your resume and job applications."
+        },
+        {
+          "icon": "users",
+          "title": "Job Assistance",
+          "text": "Resume building, interview preparation and job leads for office and computer operator roles."
+        },
+        {
+          "icon": "mail",
+          "title": "Free Spoken & PD Classes",
+          "text": "Communication and personality development sessions to help you in interviews and at work."
+        },
+        {
+          "icon": "pin",
+          "title": "Flexible Timings",
+          "text": "Morning, afternoon, evening and weekend batches to fit school, college, work or home."
+        },
+        {
+          "icon": "bar",
+          "title": "MS Excel Skills",
+          "text": "Data entry, formatting, formulas, sorting and filtering for everyday office work."
+        },
+        {
+          "icon": "video",
+          "title": "Presentation Skills",
+          "text": "Create clean, professional PowerPoint presentations for school, college and work."
+        },
+        {
+          "icon": "code",
+          "title": "Strong Foundation for IT",
+          "text": "A perfect first step before moving to web design, digital marketing or coding courses."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "title": "Choose Your Computer Course in Kharar",
+      "sub": "Pick the program that matches your goal. Not sure? Book a free counselling session.",
+      "cols": 3,
+      "cards": [
+        {
+          "title": "Basic Computer Course",
+          "text": "Computer basics, Windows, typing, MS Word, internet, email and online services. Perfect for beginners and senior citizens.",
+          "note": "Duration: 1 – 2 Months"
+        },
+        {
+          "title": "Advanced Computer Course",
+          "text": "Everything in Basic plus MS Excel, PowerPoint and AI tools for office jobs.",
+          "note": "Duration: 3 Months"
+        },
+        {
+          "title": "Computer Diploma (DCA)",
+          "text": "Complete program with computer fundamentals, Windows, typing, MS Word, Excel, PowerPoint, internet and AI tools, with extra practice and projects.",
+          "note": "Duration: 6 Months"
+        }
+      ]
+    },
+    {
+      "type": "modules",
+      "id": "syllabus",
+      "title": "Computer Course in Kharar: Complete Syllabus",
+      "sub": "A step-by-step curriculum that starts from switching on a computer and finishes with MS Office and AI tools.",
+      "modules": [
+        {
+          "number": "01",
+          "title": "Computer Fundamentals",
+          "text": "Parts of a computer, hardware, software, input and output devices."
+        },
+        {
+          "number": "02",
+          "title": "Windows 11 Operating System",
+          "text": "Desktop, settings, files, folders, shortcuts and managing your PC."
+        },
+        {
+          "number": "03",
+          "title": "Typing Master",
+          "text": "Correct finger placement and speed practice in English, Hindi and Punjabi."
+        },
+        {
+          "number": "04",
+          "title": "MS Word",
+          "text": "Letters, resumes, applications, tables, formatting and printing."
+        },
+        {
+          "number": "05",
+          "title": "MS Excel",
+          "text": "Data entry, formatting, basic formulas, sorting and filtering."
+        },
+        {
+          "number": "06",
+          "title": "MS PowerPoint",
+          "text": "Presentations, slide design, animations and transitions."
+        },
+        {
+          "number": "07",
+          "title": "Internet & Web Browsing",
+          "text": "Searching, downloading, email, bookmarks and using websites safely."
+        },
+        {
+          "number": "08",
+          "title": "AI Tools for Daily Work",
+          "text": "ChatGPT, Claude and Gemini for writing, notes, translation and ideas."
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Get Syllabus on WhatsApp",
+          "href": "https://wa.me/916284686544?text=Hi%20Rank%20Up%20Digitaly%2C%20please%20send%20me%20the%20Computer%20Course%20in%20Kharar%20syllabus%20PDF."
+        }
+      ]
+    },
+    {
+      "type": "chips",
+      "title": "Software & Tools You Will Learn",
+      "sub": "Hands-on practice on the software used in offices, shops, banks and businesses every day.",
+      "chips": [
+        "Windows 11",
+        "MS Word",
+        "MS Excel",
+        "MS PowerPoint",
+        "Notepad & WordPad",
+        "Gmail",
+        "Google Chrome",
+        "Typing Master",
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ]
+    },
+    {
+      "type": "cards",
+      "title": "Career Opportunities After the Computer Course in Kharar",
+      "sub": "Computer skills are needed in almost every job today, from offices and banks to shops, schools and hospitals.",
+      "cols": 3,
+      "cards": [
+        {
+          "title": "Computer Operator",
+          "text": "Handle documents, data and daily computer work in offices.",
+          "note": "Fresher: ₹1.5 – 2.5 LPA*"
+        },
+        {
+          "title": "Data Entry Operator",
+          "text": "Enter and manage data accurately in Excel and company software.",
+          "note": "Fresher: ₹1.5 – 2.4 LPA*"
+        },
+        {
+          "title": "Office Assistant",
+          "text": "Manage files, emails, letters and records for a business.",
+          "note": "Fresher: ₹1.6 – 2.6 LPA*"
+        },
+        {
+          "title": "Typist / Clerk",
+          "text": "Type letters, documents and records quickly and accurately.",
+          "note": "Fresher: ₹1.5 – 2.4 LPA*"
+        },
+        {
+          "title": "Back Office Executive",
+          "text": "Manage data, documents and reports in Word and Excel.",
+          "note": "Fresher: ₹1.6 – 2.6 LPA*"
+        },
+        {
+          "title": "Receptionist / Front Desk",
+          "text": "Handle bookings, billing and records at hotels, clinics and offices.",
+          "note": "Fresher: ₹1.5 – 2.5 LPA*"
+        }
+      ],
+      "note": "*Indicative fresher salary ranges in India. Actual offers depend on skills, company and location."
+    },
+    {
+      "type": "checks",
+      "title": "Who Can Join This Course?",
+      "items": [
+        "School students (8th, 10th and 12th class)",
+        "College students of any stream",
+        "Job seekers preparing for office and government jobs",
+        "Working professionals who want to upgrade skills",
+        "Shopkeepers and business owners",
+        "Homemakers who want to learn or work from home",
+        "Senior citizens who want to use computers and phones confidently",
+        "Complete beginners who have never used a computer"
+      ]
+    },
+    {
+      "type": "offer",
+      "title": "Grand Opening Offer on Computer Course in Kharar",
+      "text": "To celebrate our new branch, the first batches get special launch benefits. Join with three or more family members or friends and save even more with our group discount. Seats are limited.",
+      "chips": [
+        "Free 2-day demo classes",
+        "Group & family discount",
+        "Free career counselling",
+        "Free spoken English & PD sessions",
+        "Easy fee instalments",
+        "Free typing practice software"
+      ],
+      "ctas": [
+        {
+          "label": "Claim Opening Offer",
+          "href": "https://wa.me/916284686544?text=Hi%20Rank%20Up%20Digitaly%2C%20please%20share%20the%20opening%20offer%20for%20the%20Computer%20Course%20in%20Kharar."
+        }
+      ]
+    },
+    {
+      "type": "timeline",
+      "title": "Your Journey From Beginner to Computer Expert",
+      "items": [
+        {
+          "number": "01",
+          "title": "Free Counselling & 2-Day Demo",
+          "text": "Visit our Kharar branch, meet the trainers and attend two free classes before you decide."
+        },
+        {
+          "number": "02",
+          "title": "Learn Computer Basics",
+          "text": "Windows, typing, files, internet and email with daily hands-on practice."
+        },
+        {
+          "number": "03",
+          "title": "Master Office Software",
+          "text": "MS Word, Excel and PowerPoint with real office-style tasks."
+        },
+        {
+          "number": "04",
+          "title": "Practice Tests & Certification",
+          "text": "Weekly practice tests, a final exam and your Rank Up Digitaly certificate."
+        },
+        {
+          "number": "05",
+          "title": "Job, Business or Higher Skills",
+          "text": "Get job assistance, use your skills in your business, or move on to advanced IT courses."
+        }
+      ]
+    },
+    {
+      "type": "compare",
+      "title": "Rank Up Digitaly vs Other Institutes",
+      "head": [
+        "Feature",
+        "Rank Up Digitaly",
+        "Typical Institute"
+      ],
+      "rows": [
+        [
+          "Computers in class",
+          "One per student",
+          "Shared systems"
+        ],
+        [
+          "Classrooms",
+          "LED smart classrooms",
+          "Normal classrooms"
+        ],
+        [
+          "Typing practice",
+          "English, Hindi & Punjabi",
+          "English only"
+        ],
+        [
+          "AI tools training",
+          "Included",
+          "Not covered"
+        ],
+        [
+          "Classes in local language",
+          "Hindi & Punjabi too",
+          "English only"
+        ],
+        [
+          "Free demo classes",
+          "2 days",
+          "1 class or none"
+        ],
+        [
+          "Job assistance",
+          "Resume + interviews",
+          "Not included"
+        ],
+        [
+          "Spoken English & PD",
+          "Free",
+          "Paid or none"
+        ]
+      ]
+    },
+    {
+      "type": "counters",
+      "title": "Our Students in Numbers",
+      "items": [
+        {
+          "value": "4500+",
+          "label": "Students Trained"
+        },
+        {
+          "value": "150+",
+          "label": "Hiring Partners"
+        },
+        {
+          "value": "98%",
+          "label": "Placement Assistance"
+        },
+        {
+          "value": "10+",
+          "label": "Software Covered"
+        }
+      ]
+    },
+    {
+      "type": "chips",
+      "title": "Easy to Reach From Kharar and Nearby Areas",
+      "sub": "Our Computer Course in Kharar is convenient for learners from Kharar, Mohali and the surrounding towns, with live online batches for everyone else.",
+      "chips": [
+        "Sunny Enclave",
+        "Gillco Valley",
+        "Mundi Kharar",
+        "Sante Majra",
+        "Landran",
+        "Gharuan",
+        "Balongi",
+        "Daun",
+        "Kurali",
+        "Morinda",
+        "Mohali",
+        "Online Across India"
+      ]
+    },
+    {
+      "type": "branch",
+      "id": "visit",
+      "title": "Visit Our Kharar Branch",
+      "rows": [
+        {
+          "icon": "pin",
+          "title": "Address",
+          "text": "Rank Up Digitaly, Kharar, Punjab 140301"
+        },
+        {
+          "icon": "phone",
+          "title": "Call / WhatsApp",
+          "text": "<a href=\"tel:+916284686544\">+91 62846-86544</a>"
+        },
+        {
+          "icon": "mail",
+          "title": "Email",
+          "text": "<a href=\"mailto:rankupdigitaly@gmail.com\">rankupdigitaly@gmail.com</a>"
+        },
+        {
+          "icon": "zap",
+          "title": "Batch Timings",
+          "text": "Morning, afternoon, evening &amp; weekend batches<br>Monday to Saturday: 9:00 AM to 7:00 PM"
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Get Directions",
+          "href": "https://www.google.com/maps/search/?api=1&query=Rank+Up+Digitaly+Kharar"
+        },
+        {
+          "label": "Call Now",
+          "href": "tel:+916284686544"
+        }
+      ],
+      "map": "https://www.google.com/maps?q=Kharar,Punjab&output=embed"
+    },
+    {
+      "type": "faq",
+      "title": "Frequently Asked Questions",
+      "items": [
+        {
+          "q": "Which is the best Computer Course in Kharar?",
+          "a": "Rank Up Digitaly offers a 100% practical Computer Course in Kharar with one computer per student, MS Word, Excel, PowerPoint, typing, internet, AI tools, certification and job assistance."
+        },
+        {
+          "q": "What is the duration of the Computer Course in Kharar?",
+          "a": "The Basic Computer Course takes 1 to 2 months, the Advanced Computer Course takes 3 months and the Computer Diploma (DCA) takes 6 months. Weekend batches are also available."
+        },
+        {
+          "q": "What is the fee for the Computer Course in Kharar?",
+          "a": "The fee depends on the program you choose. Easy instalments and group or family discounts are available. Message us on WhatsApp for the latest fee and opening offer."
+        },
+        {
+          "q": "Which computer program in Kharar should a complete beginner choose?",
+          "a": "Start with the basic program. It covers computer basics, Windows, typing, MS Word, internet and email, and you can continue to the advanced program later."
+        },
+        {
+          "q": "Are there evening computer classes in Kharar?",
+          "a": "Yes. Morning, afternoon, evening and weekend batches are available, so you can learn around school, work or home."
+        },
+        {
+          "q": "I have never used a computer. Can I join?",
+          "a": "Yes. Our basic course starts from switching on the computer and using the mouse and keyboard. Trainers explain everything in simple English, Hindi or Punjabi."
+        },
+        {
+          "q": "Is there an age limit for the computer course?",
+          "a": "No. We have students from school children to senior citizens. Every batch is taught at a comfortable pace."
+        },
+        {
+          "q": "Will I get a certificate?",
+          "a": "Yes. You receive a Rank Up Digitaly certificate after completing the course and passing the final test."
+        },
+        {
+          "q": "Does the course help with government jobs?",
+          "a": "Yes. Many government and office jobs require computer knowledge and typing speed. Our course covers both, including Hindi and Punjabi typing practice."
+        },
+        {
+          "q": "Can I attend a free demo class?",
+          "a": "Yes. You can attend two days of free demo classes at our Kharar branch before you enrol."
+        }
+      ]
+    },
+    {
+      "type": "ctaBand",
+      "title": "Join the Best Computer Course in Kharar",
+      "text": "Not sure which program fits you? Visit our Kharar branch, try a free demo class and ask our trainers.",
+      "ctas": [
+        {
+          "label": "Book Free Demo Class",
+          "href": "https://wa.me/916284686544?text=Hi%20Rank%20Up%20Digitaly%2C%20I%20want%20a%20free%20demo%20of%20the%20Computer%20Course%20in%20Kharar."
+        },
+        {
+          "label": "Call +91 62846-86544",
+          "href": "tel:+916284686544"
+        }
+      ]
+    },
+    {
+      "type": "contact",
+      "id": "contact",
+      "title": "Ready to Learn Computers the Right Way?",
+      "text": "Fill in the form and our Kharar course advisor will call you with batch timings, fees and the current opening offer.",
+      "counters": [
+        {
+          "value": "4500+",
+          "label": "Students Trained"
+        },
+        {
+          "value": "1:1",
+          "label": "Computer per Student"
+        },
+        {
+          "value": "100%",
+          "label": "Practical Training"
+        }
+      ],
+      "fields": [
+        "Full Name",
+        "Phone / WhatsApp",
+        "Email Address"
+      ],
+      "selects": [
+        {
+          "label": "Program",
+          "options": [
+            "Basic Computer Course - 1 to 2 Months",
+            "Advanced Computer Course - 3 Months",
+            "Computer Diploma (DCA) - 6 Months",
+            "Typing Course",
+            "Other Course"
+          ]
+        },
+        {
+          "label": "Preferred Batch",
+          "options": [
+            "Morning",
+            "Afternoon",
+            "Evening",
+            "Weekend",
+            "Live Online"
+          ]
+        }
+      ],
+      "submit": "Book My Free Demo"
+    }
+  ]
+}

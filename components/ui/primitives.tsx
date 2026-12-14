@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import type { ReactNode } from "react";
+import { BrandLogos } from "./BrandLogos";
 
 /** Renders sanitised rich text (strong/span/em/br/a) from the original copy. */
 export function Rich({ html, as: Tag = "span", className = "" }: { html: string; as?: "span" | "p" | "h1" | "h2" | "h3" | "div"; className?: string }) {
@@ -104,8 +105,14 @@ export function StatGrid({ stats, className = "" }: { stats: { value: string; la
   );
 }
 
+/** Pill label. When the label names a brand ("Google Ads"), its official logo is shown before it. */
 export function Chip({ children }: { children: ReactNode }) {
-  return <span className="inline-flex items-center rounded-full border border-line bg-surface-2 px-3.5 py-1.5 text-sm text-text/90">{children}</span>;
+  return (
+    <span className="inline-flex items-center gap-2 rounded-full border border-line bg-surface-2 px-3.5 py-1.5 text-sm text-text/90">
+      {typeof children === "string" ? <BrandLogos text={children} size="size-[18px]" /> : null}
+      {children}
+    </span>
+  );
 }
 
 export function IconBox({ children }: { children: ReactNode }) {

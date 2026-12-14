@@ -1,6 +1,9 @@
 import { CircleCheck } from "lucide-react";
 import type { ServicePage } from "@/lib/types";
 import { Badge, Button, Container, Rich, Section, SectionHeader } from "@/components/ui/primitives";
+import { BrandLogos } from "@/components/ui/BrandLogos";
+import { CardPhoto } from "@/components/ui/CardPhoto";
+import { photoFor, pickPhotos } from "@/lib/photos";
 import { Faq } from "@/components/ui/Faq";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { OurWork } from "@/components/sections/Shared";
@@ -8,6 +11,8 @@ import { LaunchContact } from "@/components/sections/LaunchContact";
 
 export function ServiceTemplate({ page, crumbs }: { page: ServicePage; crumbs: { name: string; path: string }[] }) {
   const { hero, about, why, services, process, results, faq, final } = page;
+  const servicePhotos = services.items.map((s) => photoFor(s.title));
+  const whyPhotos = pickPhotos(why.cards.map((c) => c.title), page.meta.title, servicePhotos);
   return (
     <>
       <section className="relative overflow-hidden pb-20 pt-36 sm:pt-44">
@@ -50,6 +55,7 @@ export function ServiceTemplate({ page, crumbs }: { page: ServicePage; crumbs: {
                 <li key={p} className="flex items-center gap-3">
                   <CircleCheck className="size-5 shrink-0 text-brand" aria-hidden="true" />
                   {p}
+                  <BrandLogos text={p} size="size-5" />
                 </li>
               ))}
             </ul>
@@ -71,10 +77,13 @@ export function ServiceTemplate({ page, crumbs }: { page: ServicePage; crumbs: {
         <SectionHeader title={why.title} subtitle={why.text} />
         <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4" data-stagger>
           {why.cards.map((c, i) => (
-            <article key={c.title} className="card card-hover p-6">
+            <article key={c.title} className="card card-hover group overflow-hidden">
+              <CardPhoto id={whyPhotos[i]} />
+              <div className="p-6">
               <span className="font-display text-sm font-bold text-brand/70">{String(i + 1).padStart(2, "0")}</span>
               <h3 className="mt-3 text-lg font-bold">{c.title}</h3>
               <p className="mt-2 text-sm text-muted">{c.text}</p>
+              </div>
             </article>
           ))}
         </div>
@@ -89,9 +98,15 @@ export function ServiceTemplate({ page, crumbs }: { page: ServicePage; crumbs: {
           </div>
           <div className="grid gap-4" data-stagger>
             {services.items.map((s) => (
-              <article key={s.title} className="card card-hover p-6">
-                <h3 className="text-xl font-bold">{s.title}</h3>
+              <article key={s.title} className="card card-hover group overflow-hidden">
+                <CardPhoto id={photoFor(s.title)} className="aspect-[21/9]" />
+                <div className="p-6">
+                <div className="flex items-start justify-between gap-4">
+                  <h3 className="text-xl font-bold">{s.title}</h3>
+                  <BrandLogos text={`${s.title}. ${s.text}`} size="size-6" className="mt-0.5" />
+                </div>
                 <p className="mt-2 text-muted">{s.text}</p>
+                </div>
               </article>
             ))}
           </div>

@@ -2,6 +2,9 @@ import { Check, CircleCheck, CircleX, Clock, Mail, MapPin, Phone, Play, Sparkles
 import type { CoursePage } from "@/lib/types";
 import { waLink } from "@/lib/site";
 import { Badge, Button, Chip, cleanLabel, Container, IconBox, Rich, Section, SectionHeader, StatGrid } from "@/components/ui/primitives";
+import { BrandLogos, BrandTiles } from "@/components/ui/BrandLogos";
+import { CardPhoto } from "@/components/ui/CardPhoto";
+import { pickPhotos, photoFor } from "@/lib/photos";
 import { Faq } from "@/components/ui/Faq";
 import { Tabs } from "@/components/ui/Tabs";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
@@ -15,6 +18,9 @@ const infoIcon: Record<string, typeof Phone> = { "phone-alt": Phone, envelope: M
 export function CourseTemplate({ page, crumbs }: { page: CoursePage; crumbs: { name: string; path: string }[] }) {
   const { hero, problem, highlights, why, curriculum, benefits, group, faq, contact } = page;
   const courseName = hero.title;
+  const heroPhoto = photoFor(courseName) ?? "laptop-code";
+  const highlightPhotos = pickPhotos(highlights?.cards.map((c) => c.title) ?? [], courseName, [heroPhoto]);
+  const whyPhotos = pickPhotos(why?.cards.map((c) => c.title) ?? [], courseName, [heroPhoto, ...highlightPhotos]);
 
   return (
     <>
@@ -35,7 +41,8 @@ export function CourseTemplate({ page, crumbs }: { page: CoursePage; crumbs: { n
                     <span className="grid size-6 shrink-0 place-items-center rounded-full bg-brand/15 text-brand">
                       <Check className="size-3.5" aria-hidden="true" />
                     </span>
-                    {f}
+                    <span>{f}</span>
+                    <BrandLogos text={f} />
                   </li>
                 ))}
               </ul>
@@ -57,7 +64,7 @@ export function CourseTemplate({ page, crumbs }: { page: CoursePage; crumbs: { n
                   <span className="size-2.5 rounded-full bg-[#28c840]" />
                 </div>
                 <div className="relative mt-5 grid aspect-video place-items-center overflow-hidden rounded-2xl border border-line bg-[radial-gradient(circle_at_50%_40%,rgba(57,255,20,0.22),transparent_60%)]">
-                  <div className="bg-grid absolute inset-0 opacity-60" aria-hidden="true" />
+                  <CardPhoto id={heroPhoto} className="!absolute inset-0 !aspect-auto border-0 opacity-70" />
                   <span className="relative grid size-16 place-items-center rounded-full bg-brand text-brand-ink shadow-[0_0_40px_rgba(57,255,20,0.7)]">
                     <Play className="ml-1 size-7 fill-current" aria-hidden="true" />
                   </span>
@@ -66,9 +73,11 @@ export function CourseTemplate({ page, crumbs }: { page: CoursePage; crumbs: { n
                 <ul className="mt-5 grid gap-3">
                   {hero.cards.map((c, i) => (
                     <li key={c.title} className="flex items-center gap-3 rounded-xl border border-line bg-black/30 p-3" style={{ animation: `float ${5 + i}s ease-in-out ${i * 0.6}s infinite` }}>
-                      <IconBox>
-                        <Sparkles className="size-5" aria-hidden="true" />
-                      </IconBox>
+                      <BrandTiles title={c.title} max={1}>
+                        <IconBox>
+                          <Sparkles className="size-5" aria-hidden="true" />
+                        </IconBox>
+                      </BrandTiles>
                       <span>
                         <span className="block text-sm font-semibold">{c.title}</span>
                         <span className="block text-xs text-muted">{c.text}</span>
@@ -129,11 +138,17 @@ export function CourseTemplate({ page, crumbs }: { page: CoursePage; crumbs: { n
           <SectionHeader badge={highlights.badge} title={highlights.title} subtitle={highlights.subtitle} />
           <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4" data-stagger>
             {highlights.cards.map((c, i) => (
-              <article key={c.title} className="card card-hover flex flex-col p-6">
-                <span className="font-display text-sm font-bold text-brand/70">{String(i + 1).padStart(2, "0")}</span>
+              <article key={c.title} className="card card-hover group flex flex-col overflow-hidden">
+                <CardPhoto id={highlightPhotos[i]} />
+                <div className="flex flex-1 flex-col p-6">
+                <span className="flex items-center justify-between gap-3">
+                  <span className="font-display text-sm font-bold text-brand/70">{String(i + 1).padStart(2, "0")}</span>
+                  <BrandLogos text={c.title} size="size-7" />
+                </span>
                 <h3 className="mt-3 text-lg font-bold">{c.title}</h3>
                 <p className="mt-2 flex-1 text-sm text-muted">{c.text}</p>
                 {c.tag ? <span className="mt-5 w-fit rounded-full bg-brand/10 px-3 py-1 text-xs font-semibold text-brand">{c.tag}</span> : null}
+                </div>
               </article>
             ))}
           </div>
@@ -147,14 +162,17 @@ export function CourseTemplate({ page, crumbs }: { page: CoursePage; crumbs: { n
           <SectionHeader badge={why.badge} title={why.title} subtitle={why.subtitle} />
           <div className="grid gap-6 lg:grid-cols-[1.4fr_1fr]">
             <div className="grid gap-4 sm:grid-cols-2" data-stagger>
-              {why.cards.map((c) => (
-                <article key={c.title} className="card card-hover p-6">
+              {why.cards.map((c, i) => (
+                <article key={c.title} className="card card-hover group overflow-hidden">
+                  <CardPhoto id={whyPhotos[i]} />
+                  <div className="p-6">
                   <h3 className="text-lg font-bold">{c.title}</h3>
                   <p className="mt-2 text-sm text-muted">{c.text}</p>
+                  </div>
                 </article>
               ))}
             </div>
-            <aside className="card flex flex-col justify-between border-line-strong p-8 shadow-[0_30px_90px_-40px_rgba(57,255,20,0.5)]" data-reveal>
+            <aside className="card flex flex-col border-line-strong lg:sticky lg:top-28 lg:self-start p-8 shadow-[0_30px_90px_-40px_rgba(57,255,20,0.5)]" data-reveal>
               <div>
                 <h3 className="text-2xl font-bold">{why.impact.title}</h3>
                 <p className="mt-2 text-muted">{why.impact.text}</p>
@@ -193,14 +211,16 @@ export function CourseTemplate({ page, crumbs }: { page: CoursePage; crumbs: { n
                     <article key={m.title} className="card card-hover flex flex-col p-6">
                       <div className="flex items-center gap-3">
                         <span className="grid size-10 shrink-0 place-items-center rounded-xl bg-brand font-display font-bold text-brand-ink">{m.number}</span>
-                        <h3 className="text-lg font-bold">{m.title}</h3>
+                        <h3 className="flex-1 text-lg font-bold">{m.title}</h3>
+                        <BrandLogos text={m.title} size="size-6" max={3} />
                       </div>
                       {m.subtitle ? <p className="mt-2 text-xs text-muted">{m.subtitle}</p> : null}
                       <ul className="mt-4 grid flex-1 gap-2">
                         {m.topics.map((tp) => (
                           <li key={tp} className="flex gap-2 text-sm text-text/85">
                             <Check className="mt-0.5 size-4 shrink-0 text-brand" aria-hidden="true" />
-                            {tp}
+                            <span className="flex-1">{tp}</span>
+                            <BrandLogos text={tp} />
                           </li>
                         ))}
                       </ul>

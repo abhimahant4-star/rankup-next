@@ -6,7 +6,7 @@ import { loadSlim } from "@tsparticles/slim";
 import type { Engine, ISourceOptions } from "@tsparticles/engine";
 
 const options: ISourceOptions = {
-  fullScreen: { enable: true, zIndex: -1 },
+  fullScreen: { enable: false },
   background: { color: "transparent" },
   fpsLimit: 60,
   detectRetina: true,
@@ -19,6 +19,7 @@ const options: ISourceOptions = {
     move: { enable: true, speed: 0.6, outModes: { default: "out" } },
   },
   interactivity: {
+    detectsOn: "window",
     events: { onHover: { enable: true, mode: "grab" }, resize: { enable: true } },
     modes: { grab: { distance: 160, links: { opacity: 0.35 } } },
   },
@@ -44,8 +45,11 @@ export function ParticleField() {
 
   if (!enabled) return null;
   return (
-    <ParticlesProvider init={init}>
-      <Particles id="bg-particles" options={options} />
-    </ParticlesProvider>
+    // Fixed wrapper: the canvas is out of the page flow from its first frame, so it can't shift content.
+    <div className="pointer-events-none fixed inset-0 -z-10" aria-hidden="true">
+      <ParticlesProvider init={init}>
+        <Particles id="bg-particles" className="size-full" options={options} />
+      </ParticlesProvider>
+    </div>
   );
 }

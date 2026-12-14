@@ -1,6 +1,6 @@
 import Link from "next/link";
 import type { Metadata } from "next";
-import { COURSES, PATIALA_HUB } from "@/lib/site";
+import { BRANCHES, COURSES } from "@/lib/site";
 import { Button, Container } from "@/components/ui/primitives";
 
 export const metadata: Metadata = {
@@ -17,9 +17,11 @@ export default function NotFound() {
         <p className="mx-auto mt-4 max-w-xl text-muted">Try one of our popular courses below, or head back to the homepage.</p>
         <div className="mt-8 flex flex-wrap justify-center gap-3">
           <Button href="/">Go to Homepage</Button>
-          <Button href={PATIALA_HUB} variant="ghost">
-            Patiala Branch
-          </Button>
+          {BRANCHES.map((b) => (
+            <Button key={b.key} href={b.hub} variant="ghost">
+              {`${b.city} Branch`}
+            </Button>
+          ))}
         </div>
         <ul className="mx-auto mt-12 flex max-w-3xl flex-wrap justify-center gap-2">
           {COURSES.map((c) => (

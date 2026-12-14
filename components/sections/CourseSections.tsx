@@ -3,6 +3,7 @@ import type { Benefits, CoursePage, FaqMaster } from "@/lib/types";
 import { waLink } from "@/lib/site";
 import { Badge, Button, Chip, cleanLabel, IconBox, Rich, Section, SectionHeader } from "@/components/ui/primitives";
 import { Icon } from "@/components/ui/Icon";
+import { BrandLogos, BrandTiles } from "@/components/ui/BrandLogos";
 
 export function BenefitsSection({ b }: { b: Benefits }) {
   return (
@@ -11,9 +12,11 @@ export function BenefitsSection({ b }: { b: Benefits }) {
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3" data-stagger>
         {b.cards.map((c) => (
           <article key={c.title} className="card card-hover flex gap-4 p-5">
-            <IconBox>
-              <Icon name={c.icon} />
-            </IconBox>
+            <BrandTiles title={c.title} max={1}>
+              <IconBox>
+                <Icon name={c.icon} />
+              </IconBox>
+            </BrandTiles>
             <div>
               <h3 className="font-bold">{c.title}</h3>
               <p className="mt-1 text-sm text-muted">{c.text}</p>
@@ -78,9 +81,11 @@ export function GroupSection({ g, courseName }: { g: NonNullable<CoursePage["gro
           <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4" data-stagger>
             {g.skills.map((s) => (
               <li key={s.name} className="card card-hover flex items-center gap-3 p-4">
-                <IconBox>
-                  <Icon name={s.icon} />
-                </IconBox>
+                <BrandTiles title={`${s.name}. ${s.text}`} max={1}>
+                  <IconBox>
+                    <Icon name={s.icon} />
+                  </IconBox>
+                </BrandTiles>
                 <span>
                   <span className="block font-semibold">{s.name}</span>
                   <span className="block text-xs text-muted">{s.text}</span>
@@ -129,6 +134,7 @@ export function FaqInfo({ info, help, courseName }: { info: FaqMaster["info"]; h
                 <li key={l} className="flex items-center gap-2">
                   <span className="size-1.5 rounded-full bg-brand" aria-hidden="true" />
                   {l}
+                  <BrandLogos text={l} />
                 </li>
               ))}
             </ul>

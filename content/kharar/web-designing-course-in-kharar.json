@@ -1,0 +1,837 @@
+{
+  "slug": "web-designing-course-in-kharar",
+  "meta": {
+    "title": "Web Designing in Kharar | Best Web Designing Course in Kharar - Rank Up Digitaly",
+    "description": "Web Designing Course in Kharar: learn Figma, Photoshop, HTML, CSS, Tailwind and WordPress by designing and building real websites, with placement support.",
+    "keywords": "Web Designing Course in Kharar, web designing in Kharar, web design course in Kharar, web designing institute in Kharar, best web designing course in Kharar, UI design course Kharar, Figma course Kharar, WordPress course in Kharar",
+    "ogTitle": "Web Designing Course in Kharar | Rank Up Digitaly",
+    "ogDescription": "Web Designing Course in Kharar: learn Figma, Photoshop, HTML, CSS, Tailwind and WordPress by designing and building real websites, with placement support.",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1"
+  },
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "EducationalOrganization",
+          "@id": "https://www.rankupdigitaly.com/web-designing-course-in-kharar#org",
+          "name": "Rank Up Digitaly - Kharar",
+          "url": "https://www.rankupdigitaly.com/web-designing-course-in-kharar",
+          "logo": "https://rankupdigitaly.com/images/rank-logo.png",
+          "telephone": "+91-6284686544",
+          "email": "rankupdigitaly@gmail.com",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Kharar",
+            "addressRegion": "Punjab",
+            "postalCode": "140301",
+            "addressCountry": "IN"
+          },
+          "parentOrganization": {
+            "@type": "Organization",
+            "name": "Rank Up Digitaly",
+            "url": "https://www.rankupdigitaly.com/"
+          }
+        },
+        {
+          "@type": "Course",
+          "name": "Web Designing Course in Kharar",
+          "description": "Web Designing Course in Kharar: learn Figma, Photoshop, HTML, CSS, Tailwind and WordPress by designing and building real websites, with placement support.",
+          "url": "https://www.rankupdigitaly.com/web-designing-course-in-kharar",
+          "provider": {
+            "@id": "https://www.rankupdigitaly.com/web-designing-course-in-kharar#org"
+          },
+          "educationalCredentialAwarded": "Rank Up Digitaly Certificate",
+          "teaches": [
+            "Figma",
+            "UI Design",
+            "UX Basics",
+            "Photoshop",
+            "HTML5",
+            "CSS3",
+            "Responsive Design",
+            "Tailwind CSS",
+            "Bootstrap",
+            "WordPress"
+          ],
+          "hasCourseInstance": [
+            {
+              "@type": "CourseInstance",
+              "courseMode": "Onsite",
+              "location": "Kharar, Punjab",
+              "courseWorkload": "P3M"
+            },
+            {
+              "@type": "CourseInstance",
+              "courseMode": "Onsite",
+              "location": "Kharar, Punjab",
+              "courseWorkload": "P6M"
+            },
+            {
+              "@type": "CourseInstance",
+              "courseMode": "Online",
+              "courseWorkload": "P3M"
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Which is the best Web Designing Course in Kharar?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Rank Up Digitaly offers a 100% practical Web Designing Course in Kharar that covers both design and coding, with live client projects, AI design tools, certification and placement assistance."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is the duration of the Web Designing Course in Kharar?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "We offer a 3-month professional program and a 6-month advanced program with UI design, WordPress and a portfolio project. Weekend and online batches are also available."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is the fee for the Web Designing Course in Kharar?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The fee depends on the program you choose. Easy instalments and group discounts are available. Message us on WhatsApp for the latest fee and opening offer."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I make my own website after the Kharar course?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. You design and publish responsive websites during the course using HTML, CSS and WordPress."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I take web designing clients from Kharar and Mohali after this course?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. You learn to plan, design and deliver complete websites, and the course includes freelancing guidance."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is the difference between web designing and web development?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Web designing focuses on how a website looks and feels: layout, colours, UI and responsive pages. Web development focuses on functionality, databases and backend. Our design course also teaches the HTML and CSS needed to build your designs."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do I need drawing or coding skills to join?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. You do not need drawing skills or coding knowledge. We start from the basics and guide you step by step."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Will I get a job after completing the course?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "You get 100% placement assistance, including resume and portfolio building, mock interviews and 5 interview drives with our hiring partners."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I attend a free demo class?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. You can attend two days of free demo classes at our Kharar branch before you enrol."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I do freelancing after this course?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. We cover freelancing platforms, client handling and pricing so you can design websites for clients and earn from home."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "hero",
+      "badge": "Admissions Open at Our New Kharar Branch",
+      "title": "Web Designing in Kharar",
+      "lead": "Design a website, then build it yourself. Our <strong>Web Designing Course in Kharar</strong> covers Figma, Photoshop, HTML, CSS, Tailwind, WordPress and AI design tools, with a live portfolio, certification and placement support from Rank Up Digitaly.",
+      "ctas": [
+        {
+          "label": "Book Free Demo Class",
+          "href": "https://wa.me/916284686544?text=Hi%20Rank%20Up%20Digitaly%2C%20I%20want%20a%20free%20demo%20of%20the%20Web%20Designing%20Course%20in%20Kharar."
+        },
+        {
+          "label": "View Syllabus",
+          "href": "#syllabus"
+        }
+      ],
+      "points": [
+        "2 Days Free Trial",
+        "Design + Code Both",
+        "100% Placement Assistance",
+        "AI Design Tools"
+      ],
+      "code": "/* designer.css */\n.student {\n  course: web-designing;\n  city: kharar;\n  tools: figma, photoshop, html, css;\n  layout: responsive;\n  portfolio: 10+ projects;\n  career: ranking-up;\n}",
+      "marquee": [
+        "Figma",
+        "Photoshop",
+        "HTML5",
+        "CSS3",
+        "Tailwind CSS",
+        "Bootstrap",
+        "WordPress",
+        "UI Design",
+        "Responsive Design"
+      ]
+    },
+    {
+      "type": "highlights",
+      "items": [
+        {
+          "value": "3 & 6",
+          "label": "Month Programs"
+        },
+        {
+          "value": "20+",
+          "label": "Modules"
+        },
+        {
+          "value": "18+",
+          "label": "Design Tools"
+        },
+        {
+          "value": "10+",
+          "label": "Portfolio Projects"
+        },
+        {
+          "value": "1:1",
+          "label": "Mentorship"
+        },
+        {
+          "value": "5",
+          "label": "Interview Drives"
+        }
+      ]
+    },
+    {
+      "type": "about",
+      "title": "Why Our Web Designing Course in Kharar Is Different",
+      "paragraphs": [
+        "A good web designer can both plan a page and make it work in the browser. At <strong>Rank Up Digitaly Kharar</strong>, you learn the two together from people who create websites for clients.",
+        "The Web Designing Course in Kharar begins with layout and colour, moves to Figma, and then to HTML, CSS and WordPress. You publish responsive websites and use them as your portfolio."
+      ],
+      "cta": {
+        "label": "Talk to a Course Advisor",
+        "href": "#contact"
+      },
+      "checks": [
+        "Learn From Working Web Designers",
+        "LED Smart Classrooms at the Kharar Branch",
+        "Design and Code Real Client Websites",
+        "Classroom, Live Online & Hybrid Batches"
+      ]
+    },
+    {
+      "type": "cards",
+      "title": "Benefits of the Web Designing Course in Kharar",
+      "sub": "Design and build skills you get from our Kharar web designing classes.",
+      "cols": 3,
+      "cards": [
+        {
+          "icon": "brush",
+          "title": "Design + Code Together",
+          "text": "Design layouts in Figma, then turn them into real working websites with HTML, CSS and WordPress."
+        },
+        {
+          "icon": "layout",
+          "title": "Live Client Projects",
+          "text": "Design real websites from our agency so your portfolio shows professional, real-world work."
+        },
+        {
+          "icon": "zap",
+          "title": "AI Design Tools",
+          "text": "Use AI to generate layouts, images, colour palettes and content, and design faster than ever."
+        },
+        {
+          "icon": "globe",
+          "title": "Responsive Websites",
+          "text": "Every design you make works perfectly on mobile, tablet and desktop, the way clients expect."
+        },
+        {
+          "icon": "users",
+          "title": "Placement Assistance",
+          "text": "Resume, Behance and Dribbble profiles, mock interviews and 5 interview drives with hiring partners."
+        },
+        {
+          "icon": "trend",
+          "title": "Freelancing Guidance",
+          "text": "Learn how to find website design clients on Fiverr, Upwork and locally, and price your work."
+        },
+        {
+          "icon": "star",
+          "title": "Stunning Portfolio",
+          "text": "Graduate with 10+ designs, a live portfolio site and case studies that impress recruiters."
+        },
+        {
+          "icon": "refresh",
+          "title": "Updated Every 3 Months",
+          "text": "New design trends, Figma features and AI tools are added to the syllabus as the industry moves."
+        },
+        {
+          "icon": "shield",
+          "title": "One-to-One Feedback",
+          "text": "Get personal design reviews from mentors so every project looks professional and polished."
+        },
+        {
+          "icon": "mail",
+          "title": "Free Spoken & PD Classes",
+          "text": "Communication and presentation sessions so you can pitch your designs with confidence."
+        },
+        {
+          "icon": "wp",
+          "title": "WordPress Website Skills",
+          "text": "Build complete business websites and online stores without heavy coding, perfect for local clients."
+        },
+        {
+          "icon": "server",
+          "title": "Recorded Sessions & LMS",
+          "text": "Every class is recorded. Get long-term access to design files, templates and video lessons."
+        }
+      ]
+    },
+    {
+      "type": "modules",
+      "id": "syllabus",
+      "title": "Web Designing Course in Kharar: Complete Syllabus",
+      "sub": "A step-by-step curriculum that starts with design basics and finishes with live, responsive websites and a professional portfolio.",
+      "modules": [
+        {
+          "number": "01",
+          "title": "Web Design Fundamentals",
+          "text": "How websites work, design process, layout principles and good vs bad design."
+        },
+        {
+          "number": "02",
+          "title": "Colour Theory & Typography",
+          "text": "Colour palettes, font pairing, hierarchy and readable, beautiful text."
+        },
+        {
+          "number": "03",
+          "title": "Wireframing & Layouts",
+          "text": "Sketches, wireframes, grids and planning pages before designing."
+        },
+        {
+          "number": "04",
+          "title": "Figma Essentials",
+          "text": "Frames, auto layout, components, styles and design systems."
+        },
+        {
+          "number": "05",
+          "title": "UI Design",
+          "text": "Buttons, forms, cards, navigation and complete page designs in Figma."
+        },
+        {
+          "number": "06",
+          "title": "UX Basics",
+          "text": "User journeys, usability and designing websites people love to use."
+        },
+        {
+          "number": "07",
+          "title": "Prototyping in Figma",
+          "text": "Clickable prototypes, interactions and presenting designs to clients."
+        },
+        {
+          "number": "08",
+          "title": "Photoshop for Web",
+          "text": "Image editing, banners, mockups and exporting web-ready graphics."
+        },
+        {
+          "number": "09",
+          "title": "Illustrator & Canva",
+          "text": "Icons, logos, vector graphics and quick social creatives."
+        },
+        {
+          "number": "10",
+          "title": "HTML5",
+          "text": "Page structure, semantic tags, forms, media and SEO-friendly markup."
+        },
+        {
+          "number": "11",
+          "title": "CSS3, Flexbox & Grid",
+          "text": "Styling, layouts, spacing and turning Figma designs into code."
+        },
+        {
+          "number": "12",
+          "title": "Responsive Web Design",
+          "text": "Mobile-first design and media queries for every screen size."
+        },
+        {
+          "number": "13",
+          "title": "Bootstrap & Tailwind CSS",
+          "text": "Build professional layouts quickly with modern CSS frameworks."
+        },
+        {
+          "number": "14",
+          "title": "CSS Animations & Effects",
+          "text": "Transitions, hover effects, keyframes and smooth scroll animations."
+        },
+        {
+          "number": "15",
+          "title": "JavaScript for Designers",
+          "text": "Sliders, menus, tabs, popups and interactive website elements."
+        },
+        {
+          "number": "16",
+          "title": "WordPress Website Design",
+          "text": "Themes, page builders, plugins and complete business websites."
+        },
+        {
+          "number": "17",
+          "title": "AI Tools for Web Design",
+          "text": "AI layouts, images, copy and colour palettes with ChatGPT, Claude and more."
+        },
+        {
+          "number": "18",
+          "title": "SEO-Friendly Design",
+          "text": "Fast pages, image optimisation, headings and design that ranks on Google."
+        },
+        {
+          "number": "19",
+          "title": "Domain, Hosting & Publishing",
+          "text": "Buy a domain, set up hosting and put your websites live on the internet."
+        },
+        {
+          "number": "20",
+          "title": "Portfolio & Interview Prep",
+          "text": "Behance, Dribbble, portfolio site, resume and mock interviews."
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Get Syllabus on WhatsApp",
+          "href": "https://wa.me/916284686544?text=Hi%20Rank%20Up%20Digitaly%2C%20please%20send%20me%20the%20Web%20Designing%20Course%20in%20Kharar%20syllabus%20PDF."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "title": "Projects You Will Design",
+      "sub": "Real projects that go straight into your portfolio, Behance and Dribbble profiles.",
+      "cols": 3,
+      "cards": [
+        {
+          "icon": "star",
+          "title": "Personal Portfolio Website",
+          "text": "A responsive, animated portfolio to showcase your designs and get clients."
+        },
+        {
+          "icon": "layout",
+          "title": "Business Landing Page",
+          "text": "A conversion-focused page for a local business, designed in Figma and coded live."
+        },
+        {
+          "icon": "target",
+          "title": "Restaurant & Cafe Website",
+          "text": "Menu, gallery, reservations and Google Maps in an appetising design."
+        },
+        {
+          "icon": "brush",
+          "title": "E-Commerce Store UI",
+          "text": "Product, cart and checkout screens for an online shop in Figma."
+        },
+        {
+          "icon": "wp",
+          "title": "WordPress Business Website",
+          "text": "A complete multi-page website for a school, clinic or company."
+        },
+        {
+          "icon": "refresh",
+          "title": "Website Redesign Case Study",
+          "text": "Take an old website and redesign it with a modern look and better UX."
+        }
+      ]
+    },
+    {
+      "type": "chips",
+      "title": "Tools & Technologies You Will Master",
+      "sub": "Hands-on practice on the same tools professional web designers use every day.",
+      "chips": [
+        "Figma",
+        "Adobe Photoshop",
+        "Adobe Illustrator",
+        "Canva",
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Bootstrap",
+        "Tailwind CSS",
+        "WordPress",
+        "VS Code",
+        "Chrome DevTools",
+        "Google Fonts",
+        "GitHub",
+        "Netlify",
+        "Behance",
+        "Dribbble",
+        "ChatGPT",
+        "Claude"
+      ]
+    },
+    {
+      "type": "cards",
+      "title": "Career Opportunities After the Web Designing Course in Kharar",
+      "sub": "Every business needs a good-looking website. Web designers are hired by agencies, IT companies, startups and clients worldwide.",
+      "cols": 3,
+      "cards": [
+        {
+          "title": "Web Designer",
+          "text": "Design and build attractive, responsive websites for businesses.",
+          "note": "Fresher: ₹2.4 – 4 LPA*"
+        },
+        {
+          "title": "UI Designer",
+          "text": "Design screens and interfaces for websites and apps in Figma.",
+          "note": "Fresher: ₹3 – 5 LPA*"
+        },
+        {
+          "title": "Frontend Designer",
+          "text": "Turn designs into pixel-perfect HTML, CSS and JavaScript.",
+          "note": "Fresher: ₹3 – 4.5 LPA*"
+        },
+        {
+          "title": "WordPress Designer",
+          "text": "Create business websites and online stores for clients.",
+          "note": "Fresher: ₹2.4 – 4 LPA*"
+        },
+        {
+          "title": "Landing Page Designer",
+          "text": "Design high-converting pages for ads and marketing campaigns.",
+          "note": "Fresher: ₹2.4 – 4 LPA*"
+        },
+        {
+          "title": "Freelance Web Designer",
+          "text": "Design websites for local and global clients from home.",
+          "note": "Earning depends on clients"
+        }
+      ],
+      "note": "*Indicative fresher salary ranges in India. Actual offers depend on skills, portfolio, company and location."
+    },
+    {
+      "type": "checks",
+      "title": "Who Can Join This Course?",
+      "items": [
+        "10th / 12th pass students with a creative mind",
+        "College students of any stream",
+        "Graduates looking for a creative IT job",
+        "Graphic designers moving into web design",
+        "Business owners who want to design their own website",
+        "Freelancers who want to offer website services",
+        "Homemakers who want to earn from home",
+        "Complete beginners, no design or coding experience needed"
+      ]
+    },
+    {
+      "type": "offer",
+      "title": "Grand Opening Offer on Web Designing Course in Kharar",
+      "text": "To celebrate our new branch, the first batches get special launch benefits. Join with three or more friends and save even more with our group discount. Seats are limited.",
+      "chips": [
+        "Free 2-day demo classes",
+        "Group discount for 3+ students",
+        "Free career counselling",
+        "Free spoken English & PD sessions",
+        "Easy fee instalments",
+        "Free design templates kit"
+      ],
+      "ctas": [
+        {
+          "label": "Claim Opening Offer",
+          "href": "https://wa.me/916284686544?text=Hi%20Rank%20Up%20Digitaly%2C%20please%20share%20the%20opening%20offer%20for%20the%20Web%20Designing%20Course%20in%20Kharar."
+        }
+      ]
+    },
+    {
+      "type": "timeline",
+      "title": "Your Journey From Beginner to Web Designer",
+      "items": [
+        {
+          "number": "01",
+          "title": "Free Counselling & 2-Day Demo",
+          "text": "Visit our Kharar branch, meet the trainers and attend two free classes before you decide."
+        },
+        {
+          "number": "02",
+          "title": "Learn Design Skills",
+          "text": "Colour, typography, layouts and UI design in Figma and Photoshop."
+        },
+        {
+          "number": "03",
+          "title": "Turn Designs Into Websites",
+          "text": "HTML, CSS, Tailwind and WordPress to build responsive, working websites."
+        },
+        {
+          "number": "04",
+          "title": "Publish & Build Portfolio",
+          "text": "Put your websites live and showcase them on Behance, Dribbble and your portfolio site."
+        },
+        {
+          "number": "05",
+          "title": "Interviews, Job or Freelance",
+          "text": "Mock interviews, 5 interview drives with hiring partners, or start your freelance career."
+        }
+      ]
+    },
+    {
+      "type": "compare",
+      "title": "Rank Up Digitaly vs Other Institutes",
+      "head": [
+        "Feature",
+        "Rank Up Digitaly",
+        "Typical Institute"
+      ],
+      "rows": [
+        [
+          "Trainers",
+          "Working web designers",
+          "Theory-based trainers"
+        ],
+        [
+          "Design + coding",
+          "Both covered",
+          "Only one"
+        ],
+        [
+          "Figma & UI design",
+          "Full modules",
+          "Basic or none"
+        ],
+        [
+          "AI design tools",
+          "Included",
+          "Not covered"
+        ],
+        [
+          "Live client projects",
+          "Yes",
+          "Practice only"
+        ],
+        [
+          "Free demo classes",
+          "2 days",
+          "1 class or none"
+        ],
+        [
+          "Interview drives",
+          "5 drives",
+          "Job board only"
+        ],
+        [
+          "Freelancing training",
+          "Included",
+          "Not included"
+        ]
+      ]
+    },
+    {
+      "type": "counters",
+      "title": "Our Students in Numbers",
+      "items": [
+        {
+          "value": "4500+",
+          "label": "Students Trained"
+        },
+        {
+          "value": "150+",
+          "label": "Hiring Partners"
+        },
+        {
+          "value": "98%",
+          "label": "Placement Assistance"
+        },
+        {
+          "value": "10+",
+          "label": "Designs per Student"
+        }
+      ]
+    },
+    {
+      "type": "chips",
+      "title": "Easy to Reach From Kharar and Nearby Areas",
+      "sub": "Our Web Designing Course in Kharar is convenient for learners from Kharar, Mohali and the surrounding towns, with live online batches for everyone else.",
+      "chips": [
+        "Sunny Enclave",
+        "Gillco Valley",
+        "Mundi Kharar",
+        "Sante Majra",
+        "Landran",
+        "Gharuan",
+        "Balongi",
+        "Daun",
+        "Kurali",
+        "Morinda",
+        "Mohali",
+        "Online Across India"
+      ]
+    },
+    {
+      "type": "branch",
+      "id": "visit",
+      "title": "Visit Our Kharar Branch",
+      "rows": [
+        {
+          "icon": "pin",
+          "title": "Address",
+          "text": "Rank Up Digitaly, Kharar, Punjab 140301"
+        },
+        {
+          "icon": "phone",
+          "title": "Call / WhatsApp",
+          "text": "<a href=\"tel:+916284686544\">+91 62846-86544</a>"
+        },
+        {
+          "icon": "mail",
+          "title": "Email",
+          "text": "<a href=\"mailto:rankupdigitaly@gmail.com\">rankupdigitaly@gmail.com</a>"
+        },
+        {
+          "icon": "zap",
+          "title": "Batch Timings",
+          "text": "Morning, afternoon, evening &amp; weekend batches<br>Monday to Saturday: 9:00 AM to 7:00 PM"
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Get Directions",
+          "href": "https://www.google.com/maps/search/?api=1&query=Rank+Up+Digitaly+Kharar"
+        },
+        {
+          "label": "Call Now",
+          "href": "tel:+916284686544"
+        }
+      ],
+      "map": "https://www.google.com/maps?q=Kharar,Punjab&output=embed"
+    },
+    {
+      "type": "faq",
+      "title": "Frequently Asked Questions",
+      "items": [
+        {
+          "q": "Which is the best Web Designing Course in Kharar?",
+          "a": "Rank Up Digitaly offers a 100% practical Web Designing Course in Kharar that covers both design and coding, with live client projects, AI design tools, certification and placement assistance."
+        },
+        {
+          "q": "What is the duration of the Web Designing Course in Kharar?",
+          "a": "We offer a 3-month professional program and a 6-month advanced program with UI design, WordPress and a portfolio project. Weekend and online batches are also available."
+        },
+        {
+          "q": "What is the fee for the Web Designing Course in Kharar?",
+          "a": "The fee depends on the program you choose. Easy instalments and group discounts are available. Message us on WhatsApp for the latest fee and opening offer."
+        },
+        {
+          "q": "Can I make my own website after the Kharar course?",
+          "a": "Yes. You design and publish responsive websites during the course using HTML, CSS and WordPress."
+        },
+        {
+          "q": "Can I take web designing clients from Kharar and Mohali after this course?",
+          "a": "Yes. You learn to plan, design and deliver complete websites, and the course includes freelancing guidance."
+        },
+        {
+          "q": "What is the difference between web designing and web development?",
+          "a": "Web designing focuses on how a website looks and feels: layout, colours, UI and responsive pages. Web development focuses on functionality, databases and backend. Our design course also teaches the HTML and CSS needed to build your designs."
+        },
+        {
+          "q": "Do I need drawing or coding skills to join?",
+          "a": "No. You do not need drawing skills or coding knowledge. We start from the basics and guide you step by step."
+        },
+        {
+          "q": "Will I get a job after completing the course?",
+          "a": "You get 100% placement assistance, including resume and portfolio building, mock interviews and 5 interview drives with our hiring partners."
+        },
+        {
+          "q": "Can I attend a free demo class?",
+          "a": "Yes. You can attend two days of free demo classes at our Kharar branch before you enrol."
+        },
+        {
+          "q": "Can I do freelancing after this course?",
+          "a": "Yes. We cover freelancing platforms, client handling and pricing so you can design websites for clients and earn from home."
+        }
+      ]
+    },
+    {
+      "type": "ctaBand",
+      "title": "Join the Best Web Designing Course in Kharar",
+      "text": "Start with one page. Attend a free web designing demo class at our Kharar branch.",
+      "ctas": [
+        {
+          "label": "Book Free Demo Class",
+          "href": "https://wa.me/916284686544?text=Hi%20Rank%20Up%20Digitaly%2C%20I%20want%20a%20free%20demo%20of%20the%20Web%20Designing%20Course%20in%20Kharar."
+        },
+        {
+          "label": "Call +91 62846-86544",
+          "href": "tel:+916284686544"
+        }
+      ]
+    },
+    {
+      "type": "contact",
+      "id": "contact",
+      "title": "Ready to Start Your Web Design Career?",
+      "text": "Fill in the form and our Kharar course advisor will call you with batch timings, fees and the current opening offer.",
+      "counters": [
+        {
+          "value": "4500+",
+          "label": "Students Trained"
+        },
+        {
+          "value": "150+",
+          "label": "Hiring Partners"
+        },
+        {
+          "value": "100%",
+          "label": "Practical Training"
+        }
+      ],
+      "fields": [
+        "Full Name",
+        "Phone / WhatsApp",
+        "Email Address"
+      ],
+      "selects": [
+        {
+          "label": "Program",
+          "options": [
+            "Web Designing - 3 Month Professional",
+            "Web Designing - 6 Month Advanced",
+            "UI / UX Design",
+            "Graphic Designing",
+            "WordPress Website Design",
+            "Other Course"
+          ]
+        },
+        {
+          "label": "Preferred Batch",
+          "options": [
+            "Morning",
+            "Afternoon",
+            "Evening",
+            "Weekend",
+            "Live Online"
+          ]
+        }
+      ],
+      "submit": "Book My Free Demo"
+    }
+  ]
+}
