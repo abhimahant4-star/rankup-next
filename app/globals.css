@@ -181,3 +181,11 @@ html.lenis body {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* Phones: re-blurring every card over the moving particles each frame is expensive, and cards are nearly opaque anyway. */
+@media (max-width: 767px) {
+  .card {
+    backdrop-filter: none;
+    background: linear-gradient(180deg, rgba(16, 24, 16, 0.92), rgba(8, 12, 8, 0.92));
+  }
+}

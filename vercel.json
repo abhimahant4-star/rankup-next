@@ -1,0 +1,340 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    {
+      "source": "/index\\.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/courses/Basic-Computer-Course-in-Chandigarh\\.html",
+      "destination": "/courses/basic-computer-course-in-chandigarh",
+      "permanent": true
+    },
+    {
+      "source": "/courses/Best-Ai-Course-in-Chandigarh\\.html",
+      "destination": "/courses/best-ai-course-in-chandigarh",
+      "permanent": true
+    },
+    {
+      "source": "/courses/Best-Computer-Diploma-Course-in-Chandigarh\\.html",
+      "destination": "/courses/best-computer-diploma-course-in-chandigarh",
+      "permanent": true
+    },
+    {
+      "source": "/courses/Best-Digital-Marketing-Course-in-Chandigarh\\.html",
+      "destination": "/courses/best-digital-marketing-course-in-chandigarh",
+      "permanent": true
+    },
+    {
+      "source": "/courses/Best-Full-Stack-Web-Development-Course-In-Chandigarh\\.html",
+      "destination": "/courses/best-full-stack-web-development-course-in-chandigarh",
+      "permanent": true
+    },
+    {
+      "source": "/courses/Best-Mean-Stack-Course-in-Chandigarh\\.html",
+      "destination": "/courses/best-mean-stack-course-in-chandigarh",
+      "permanent": true
+    },
+    {
+      "source": "/courses/Best-Mern-stack-Course-in-Chandigarh\\.html",
+      "destination": "/courses/best-mern-stack-course-in-chandigarh",
+      "permanent": true
+    },
+    {
+      "source": "/courses/Best-React-Course-in-Chandigarh\\.html",
+      "destination": "/courses/best-react-course-in-chandigarh",
+      "permanent": true
+    },
+    {
+      "source": "/courses/Graphic-Designing-Course-in-Chandigarh\\.html",
+      "destination": "/courses/graphic-designing-course-in-chandigarh",
+      "permanent": true
+    },
+    {
+      "source": "/courses/SEO-Course-in-Chandigarh\\.html",
+      "destination": "/courses/seo-course-in-chandigarh",
+      "permanent": true
+    },
+    {
+      "source": "/courses/UI-UX-Design-Course-in-Chandigarh\\.html",
+      "destination": "/courses/ui-ux-design-course-in-chandigarh",
+      "permanent": true
+    },
+    {
+      "source": "/courses/Web-Designing-Course-in-Chandigarh\\.html",
+      "destination": "/courses/web-designing-course-in-chandigarh",
+      "permanent": true
+    },
+    {
+      "source": "/languages/C\\+\\+-Training-in-Chandigarh\\.html",
+      "destination": "/languages/c++-training-in-chandigarh",
+      "permanent": true
+    },
+    {
+      "source": "/languages/Java-Course-in-Chandigarh\\.html",
+      "destination": "/languages/java-course-in-chandigarh",
+      "permanent": true
+    },
+    {
+      "source": "/languages/PHP-Course-in-Chandigarh\\.html",
+      "destination": "/languages/php-course-in-chandigarh",
+      "permanent": true
+    },
+    {
+      "source": "/languages/Python-Course-in-Chandigarh\\.html",
+      "destination": "/languages/python-course-in-chandigarh",
+      "permanent": true
+    },
+    {
+      "source": "/languages/SQL-Course-in-Chandigarh\\.html",
+      "destination": "/languages/sql-course-in-chandigarh",
+      "permanent": true
+    },
+    {
+      "source": "/services/Best-Digital-Marketing-Company-in-Chandigarh\\.html",
+      "destination": "/services/best-digital-marketing-company-in-chandigarh",
+      "permanent": true
+    },
+    {
+      "source": "/services/Best-Web-Development-Company-in-Chandigarh\\.html",
+      "destination": "/services/best-web-development-company-in-chandigarh",
+      "permanent": true
+    },
+    {
+      "source": "/patiala-branch/Best-Ai-Course-in-Patiala\\.html",
+      "destination": "/ai-course-in-patiala",
+      "permanent": true
+    },
+    {
+      "source": "/patiala-branch/Basic-Computer-Course-in-Patiala\\.html",
+      "destination": "/computer-course-in-patiala",
+      "permanent": true
+    },
+    {
+      "source": "/patiala-branch/Best-Computer-Diploma-Course-in-Patiala\\.html",
+      "destination": "/computer-diploma-course-in-patiala",
+      "permanent": true
+    },
+    {
+      "source": "/patiala-branch/Best-Digital-Marketing-Course-in-Patiala\\.html",
+      "destination": "/digital-marketing-course-in-patiala",
+      "permanent": true
+    },
+    {
+      "source": "/patiala-branch/Graphic-Designing-Course-in-Patiala\\.html",
+      "destination": "/graphic-designing-course-in-patiala",
+      "permanent": true
+    },
+    {
+      "source": "/patiala-branch/Best-Mean-Stack-Course-in-Patiala\\.html",
+      "destination": "/mean-stack-course-in-patiala",
+      "permanent": true
+    },
+    {
+      "source": "/patiala-branch/Best-React-Course-in-Patiala\\.html",
+      "destination": "/react-course-in-patiala",
+      "permanent": true
+    },
+    {
+      "source": "/patiala-branch/SEO-Course-in-Patiala\\.html",
+      "destination": "/seo-course-in-patiala",
+      "permanent": true
+    },
+    {
+      "source": "/patiala-branch/UI-UX-Design-Course-in-Patiala\\.html",
+      "destination": "/ui-ux-design-course-in-patiala",
+      "permanent": true
+    },
+    {
+      "source": "/patiala-branch/Web-Designing-Course-in-Patiala\\.html",
+      "destination": "/web-designing-course-in-patiala",
+      "permanent": true
+    },
+    {
+      "source": "/basic-computer-course-in-chandigarh",
+      "destination": "/courses/basic-computer-course-in-chandigarh",
+      "permanent": true
+    },
+    {
+      "source": "/basic-computer-course-in-chandigarh\\.html",
+      "destination": "/courses/basic-computer-course-in-chandigarh",
+      "permanent": true
+    },
+    {
+      "source": "/best-ai-course-in-chandigarh",
+      "destination": "/courses/best-ai-course-in-chandigarh",
+      "permanent": true
+    },
+    {
+      "source": "/best-ai-course-in-chandigarh\\.html",
+      "destination": "/courses/best-ai-course-in-chandigarh",
+      "permanent": true
+    },
+    {
+      "source": "/best-computer-diploma-course-in-chandigarh",
+      "destination": "/courses/best-computer-diploma-course-in-chandigarh",
+      "permanent": true
+    },
+    {
+      "source": "/best-computer-diploma-course-in-chandigarh\\.html",
+      "destination": "/courses/best-computer-diploma-course-in-chandigarh",
+      "permanent": true
+    },
+    {
+      "source": "/best-digital-marketing-course-in-chandigarh",
+      "destination": "/courses/best-digital-marketing-course-in-chandigarh",
+      "permanent": true
+    },
+    {
+      "source": "/best-digital-marketing-course-in-chandigarh\\.html",
+      "destination": "/courses/best-digital-marketing-course-in-chandigarh",
+      "permanent": true
+    },
+    {
+      "source": "/best-full-stack-web-development-course-in-chandigarh",
+      "destination": "/courses/best-full-stack-web-development-course-in-chandigarh",
+      "permanent": true
+    },
+    {
+      "source": "/best-full-stack-web-development-course-in-chandigarh\\.html",
+      "destination": "/courses/best-full-stack-web-development-course-in-chandigarh",
+      "permanent": true
+    },
+    {
+      "source": "/services/best-web-development-company-mohali-chandigarh",
+      "destination": "/services/best-web-development-company-in-chandigarh",
+      "permanent": true
+    },
+    {
+      "source": "/services/best-web-development-company-mohali-chandigarh\\.html",
+      "destination": "/services/best-web-development-company-in-chandigarh",
+      "permanent": true
+    },
+    {
+      "source": "/services/best-digital-marketing-company-mohali-chandigarh",
+      "destination": "/services/best-digital-marketing-company-in-chandigarh",
+      "permanent": true
+    },
+    {
+      "source": "/services/best-digital-marketing-company-mohali-chandigarh\\.html",
+      "destination": "/services/best-digital-marketing-company-in-chandigarh",
+      "permanent": true
+    },
+    {
+      "source": "/web-development-company-mohali",
+      "destination": "/services/best-web-development-company-in-chandigarh",
+      "permanent": true
+    },
+    {
+      "source": "/web-development-company-mohali\\.html",
+      "destination": "/services/best-web-development-company-in-chandigarh",
+      "permanent": true
+    },
+    {
+      "source": "/patiala-branch/best-ai-course-in-patiala",
+      "destination": "/ai-course-in-patiala",
+      "permanent": true
+    },
+    {
+      "source": "/patiala-branch/best-ai-course-in-patiala\\.html",
+      "destination": "/ai-course-in-patiala",
+      "permanent": true
+    },
+    {
+      "source": "/patiala-branch/basic-computer-course-in-patiala",
+      "destination": "/computer-course-in-patiala",
+      "permanent": true
+    },
+    {
+      "source": "/patiala-branch/basic-computer-course-in-patiala\\.html",
+      "destination": "/computer-course-in-patiala",
+      "permanent": true
+    },
+    {
+      "source": "/patiala-branch/best-computer-diploma-course-in-patiala",
+      "destination": "/computer-diploma-course-in-patiala",
+      "permanent": true
+    },
+    {
+      "source": "/patiala-branch/best-computer-diploma-course-in-patiala\\.html",
+      "destination": "/computer-diploma-course-in-patiala",
+      "permanent": true
+    },
+    {
+      "source": "/patiala-branch/best-digital-marketing-course-in-patiala",
+      "destination": "/digital-marketing-course-in-patiala",
+      "permanent": true
+    },
+    {
+      "source": "/patiala-branch/best-digital-marketing-course-in-patiala\\.html",
+      "destination": "/digital-marketing-course-in-patiala",
+      "permanent": true
+    },
+    {
+      "source": "/patiala-branch/graphic-designing-course-in-patiala",
+      "destination": "/graphic-designing-course-in-patiala",
+      "permanent": true
+    },
+    {
+      "source": "/patiala-branch/graphic-designing-course-in-patiala\\.html",
+      "destination": "/graphic-designing-course-in-patiala",
+      "permanent": true
+    },
+    {
+      "source": "/patiala-branch/best-mean-stack-course-in-patiala",
+      "destination": "/mean-stack-course-in-patiala",
+      "permanent": true
+    },
+    {
+      "source": "/patiala-branch/best-mean-stack-course-in-patiala\\.html",
+      "destination": "/mean-stack-course-in-patiala",
+      "permanent": true
+    },
+    {
+      "source": "/patiala-branch/best-react-course-in-patiala",
+      "destination": "/react-course-in-patiala",
+      "permanent": true
+    },
+    {
+      "source": "/patiala-branch/best-react-course-in-patiala\\.html",
+      "destination": "/react-course-in-patiala",
+      "permanent": true
+    },
+    {
+      "source": "/patiala-branch/seo-course-in-patiala",
+      "destination": "/seo-course-in-patiala",
+      "permanent": true
+    },
+    {
+      "source": "/patiala-branch/seo-course-in-patiala\\.html",
+      "destination": "/seo-course-in-patiala",
+      "permanent": true
+    },
+    {
+      "source": "/patiala-branch/ui-ux-design-course-in-patiala",
+      "destination": "/ui-ux-design-course-in-patiala",
+      "permanent": true
+    },
+    {
+      "source": "/patiala-branch/ui-ux-design-course-in-patiala\\.html",
+      "destination": "/ui-ux-design-course-in-patiala",
+      "permanent": true
+    },
+    {
+      "source": "/patiala-branch/web-designing-course-in-patiala",
+      "destination": "/web-designing-course-in-patiala",
+      "permanent": true
+    },
+    {
+      "source": "/patiala-branch/web-designing-course-in-patiala\\.html",
+      "destination": "/web-designing-course-in-patiala",
+      "permanent": true
+    },
+    {
+      "source": "/:path(.*)\\.html",
+      "destination": "/:path",
+      "permanent": true
+    }
+  ]
+}

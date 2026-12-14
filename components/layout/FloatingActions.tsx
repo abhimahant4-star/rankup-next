@@ -7,15 +7,21 @@ import { SITE, waLink } from "@/lib/site";
 /** Floating WhatsApp / call / back-to-top buttons (from the old site's FAB component). */
 export function FloatingActions() {
   const [showTop, setShowTop] = useState(false);
+  // On phones the buttons wait until the visitor scrolls, so they never cover the buttons in the first screen.
+  const [scrolled, setScrolled] = useState(false);
   useEffect(() => {
-    const onScroll = () => setShowTop(window.scrollY > 600);
+    const onScroll = () => {
+      setShowTop(window.scrollY > 600);
+      setScrolled(window.scrollY > 240);
+    };
+    onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
   const btn = "grid size-12 place-items-center rounded-full shadow-lg transition-transform hover:scale-105";
   return (
-    <div className="fixed bottom-5 right-4 z-40 flex flex-col gap-3">
+    <div className={`fixed bottom-5 right-4 z-40 flex flex-col gap-3 transition-opacity duration-300 ${scrolled ? "" : "max-md:invisible max-md:opacity-0"}`}>
       <button
         type="button"
         aria-label="Back to top"
