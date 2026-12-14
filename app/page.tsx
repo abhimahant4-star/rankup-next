@@ -14,7 +14,6 @@ import { Faq } from "@/components/ui/Faq";
 import { JsonLd } from "@/components/JsonLd";
 import { BenefitsSection, FaqInfo, GroupSection } from "@/components/sections/CourseSections";
 import { Gallery, OurWork, Testimonials } from "@/components/sections/Shared";
-import { ComingSoonPill, ComingSoonSpotlight, SoonTag } from "@/components/sections/ComingSoon";
 import { LaunchContact } from "@/components/sections/LaunchContact";
 
 type CardGroup = {
@@ -44,7 +43,6 @@ type Home = {
 };
 
 const home = readJson<Home>("home.json");
-const SOON = BRANCHES.filter((b) => b.comingSoon);
 const WHAT_WE_DO_PHOTOS: PhotoId[] = ["art-marketing", "art-training", "art-webdev"];
 const SKILL_PHOTOS: PhotoId[] = ["web-design", "full-stack", "google-ads"];
 const WHY_PHOTOS = pickPhotos(home.whyLearn.cards.map((c) => c.title.replace(/<[^>]+>/g, "")), "Digital skills", [
@@ -58,12 +56,12 @@ export const metadata: Metadata = pageMetadata(home.meta, "/");
 
 const TECH: Record<string, string> = {
   html5: "HTML5", "css3-alt": "CSS3", js: "JavaScript", react: "React", node: "Node.js", python: "Python", php: "PHP",
-  laravel: "Laravel", "git-alt": "Git", github: "GitHub", docker: "Docker", aws: "AWS", wordpress: "WordPress",
+  laravel: "Laravel", "git-alt": "Git", github: "GitHub", docker: "Docker", aws: "AWS", nextjs: "Next.js",
   figma: "Figma", bootstrap: "Bootstrap", angular: "Angular",
 };
 // Floating labels around the hero: [name, left %, top %]. Kept below the menu and clear of the headline.
 const HERO_LABELS: [string, number, number][] = [
-  ["Google Ads", 6, 24], ["Meta Ads", 82, 20], ["React", 3, 45], ["Google Analytics", 85, 40], ["WordPress", 10, 66],
+  ["Google Ads", 6, 24], ["Meta Ads", 82, 20], ["React", 3, 45], ["Google Analytics", 85, 40], ["Canva", 10, 66],
   ["Figma", 87, 62], ["Instagram", 5, 84], ["Python", 78, 80], ["Node.js", 22, 92], ["ChatGPT", 68, 93],
 ];
 // "View Curriculum" links on the skill cards, pointed at the matching course pages.
@@ -134,9 +132,6 @@ export default function HomePage() {
             ))}
         </div>
         <Container className="text-center">
-          {SOON.map((b) => (
-            <ComingSoonPill key={b.key} branch={b} />
-          ))}
           <Badge>{hero.badge}</Badge>
           <Rich
             as="h1"
@@ -160,10 +155,6 @@ export default function HomePage() {
           </ul>
         </Container>
       </section>
-
-      {SOON.map((b) => (
-        <ComingSoonSpotlight key={b.key} branch={b} />
-      ))}
 
       {/* WHAT WE DO */}
       <Section>
@@ -287,7 +278,7 @@ export default function HomePage() {
       <Section id="branches">
         <SectionHeader
           badge="Our Branches"
-          title={SOON.length ? "Our New <span>City Branches</span>" : "Admissions Open at Our New <span>Patiala &amp; Kharar Branches</span>"}
+          title="Admissions Open at Our New <span>Patiala &amp; Kharar Branches</span>"
           subtitle="The same practical, project-based training from Rank Up Digitaly, beyond Mohali and Chandigarh. LED smart classrooms, 2 days free demo classes, live projects and 100% placement assistance."
         />
         <div className="grid gap-6 lg:grid-cols-2">
@@ -299,7 +290,6 @@ export default function HomePage() {
                 <h3 className="flex items-center gap-3 text-2xl font-bold sm:text-3xl">
                   <MapPin className="size-7 text-accent" aria-hidden="true" />
                   {b.city} Branch
-                  {b.comingSoon ? <SoonTag className="font-sans tracking-normal" /> : null}
                 </h3>
                 <ul className="mt-6 grid gap-2 sm:grid-cols-2">
                   {b.courses.map((c) => (

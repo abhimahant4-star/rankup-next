@@ -10,7 +10,8 @@
     "extract": "node scripts/extract-courses.mjs && node scripts/extract-patiala.mjs && node scripts/extract-pages.mjs && node scripts/fix-content.mjs",
     "assets": "node scripts/assets.mjs",
     "logos": "node scripts/logos.mjs",
-    "card-art": "node scripts/card-art.mjs"
+    "card-art": "node scripts/card-art.mjs",
+    "gallery": "node scripts/gallery.mjs"
   },
   "dependencies": {
     "@tsparticles/engine": "^4.6.0",

@@ -3,8 +3,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import type { BranchPage, CoursePage, ServicePage } from "./types";
-import { applyComingSoon } from "./comingSoon";
-import { BRANCHES, getBranch, type BranchKey } from "./site";
+import { BRANCHES, type BranchKey } from "./site";
 
 const ROOT = path.join(process.cwd(), "content");
 
@@ -25,11 +24,7 @@ export function getCourse(section: "courses" | "languages", slug: string): Cours
 }
 
 export function getBranchPages(key: BranchKey): BranchPage[] {
-  const { city, comingSoon } = getBranch(key);
-  return files(key).map((f) => {
-    const page = readJson<BranchPage>(`${key}/${f}`);
-    return comingSoon ? applyComingSoon(page, city) : page;
-  });
+  return files(key).map((f) => readJson<BranchPage>(`${key}/${f}`));
 }
 
 /** Finds a branch course page (and its branch) by its root-level slug. */

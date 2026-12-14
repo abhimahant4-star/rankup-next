@@ -8,7 +8,7 @@ const branch = getBranch("kharar");
 export const metadata: Metadata = pageMetadata(
   {
     title: "Kharar Branch | Computer, Digital Marketing, AI & Web Courses in Kharar - Rank Up Digitaly",
-    description: `${branch.comingSoon ? "Rank Up Digitaly is opening soon in Kharar" : "Rank Up Digitaly has opened in Kharar"}. Choose from 10 practical courses in computers, digital marketing, SEO, AI, coding and design. 2 days free demo classes and placement assistance.`,
+    description: "Rank Up Digitaly is now in Kharar. Choose from 10 practical courses in computers, digital marketing, SEO, AI, coding and design. 2 days free demo classes and placement assistance.",
     keywords:
       "courses in Kharar, computer centre in Kharar, computer institute in Kharar, digital marketing course in Kharar, IT training institute Kharar, web designing course Kharar, AI course Kharar, Rank Up Digitaly Kharar",
   },
@@ -26,13 +26,11 @@ const copy: HubCopy = {
     },
     {
       q: "Can I visit the Kharar branch before I enrol?",
-      a: branch.comingSoon
-        ? "The Kharar branch is opening soon. Once it opens, you can meet the trainers and attend two days of free demo classes before you decide. Message us on WhatsApp to know the opening date."
-        : "Yes. You can meet the trainers and attend two days of free demo classes before you decide.",
+      a: "Yes. You can meet the trainers and attend two days of free demo classes before you decide.",
     },
     {
       q: "What are the batch timings in Kharar?",
-      a: "Morning, afternoon, evening and weekend batches are planned, Monday to Saturday from 9:00 AM to 7:00 PM. Contact us for the timing of the next batch in your course.",
+      a: "Morning, afternoon, evening and weekend batches are available, Monday to Saturday from 9:00 AM to 7:00 PM. Contact us for the timing of the next batch in your course.",
     },
     {
       q: "Will I get placement support at the Kharar branch?",

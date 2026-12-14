@@ -197,10 +197,10 @@
       "github",
       "docker",
       "aws",
-      "wordpress",
       "figma",
       "bootstrap",
-      "angular"
+      "angular",
+      "nextjs"
     ]
   },
   "whyLearn": {
@@ -411,7 +411,7 @@
       },
       {
         "q": "What technologies are covered in the training?",
-        "a": "We cover HTML5, CSS3, JavaScript, React, Node.js, PHP, MySQL, WordPress, and modern frameworks. We also integrate digital marketing basics &amp; SEO principles."
+        "a": "We cover HTML5, CSS3, JavaScript, React, Node.js, PHP, MySQL, and modern frameworks. We also integrate digital marketing basics &amp; SEO principles."
       },
       {
         "q": "Are there hands-on projects as part of the training?",

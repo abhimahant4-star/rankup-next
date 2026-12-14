@@ -190,11 +190,11 @@
           "label": "Month Programs"
         },
         {
-          "value": "20",
+          "value": "19",
           "label": "Modules"
         },
         {
-          "value": "15+",
+          "value": "13",
           "label": "SEO Tools"
         },
         {
@@ -311,7 +311,7 @@
         {
           "number": "02",
           "title": "Website Basics for SEO",
-          "text": "Domains, hosting, WordPress setup and site structure."
+          "text": "Domains, hosting and site structure."
         },
         {
           "number": "03",
@@ -365,41 +365,36 @@
         },
         {
           "number": "13",
-          "title": "WordPress SEO",
-          "text": "Yoast and Rank Math setup, plugins and on-site optimisation."
-        },
-        {
-          "number": "14",
           "title": "Google Search Console",
           "text": "Indexing, performance reports, errors and fixing issues."
         },
         {
-          "number": "15",
+          "number": "14",
           "title": "Google Analytics 4",
           "text": "Traffic, users, conversions and measuring SEO results."
         },
         {
-          "number": "16",
+          "number": "15",
           "title": "AI SEO & AI Overviews",
           "text": "Optimising for AI search and using AI tools for SEO tasks."
         },
         {
-          "number": "17",
+          "number": "16",
           "title": "Google Updates & Penalties",
           "text": "Core updates, spam policies and penalty recovery."
         },
         {
-          "number": "18",
+          "number": "17",
           "title": "SEO Audits & Reporting",
           "text": "Complete site audits and client-ready SEO reports."
         },
         {
-          "number": "19",
+          "number": "18",
           "title": "Freelancing & SEO Agency",
           "text": "Proposals, pricing, client handling and monthly SEO packages."
         },
         {
-          "number": "20",
+          "number": "19",
           "title": "Live Project & Interview Prep",
           "text": "Rank a real website, then prepare with mock interviews."
         }
@@ -463,9 +458,6 @@
         "SEMrush",
         "Ahrefs",
         "Moz",
-        "WordPress",
-        "Yoast SEO",
-        "Rank Math",
         "Schema Markup Validator",
         "ChatGPT",
         "Claude",

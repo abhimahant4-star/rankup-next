@@ -35,11 +35,8 @@ const RULES: Rule[] = [
   { id: "amazon", match: /\bamazon\b/i },
   // Marketing tools
   { id: "semrush", match: /\bsemrush\b/i },
-  { id: "yoast", match: /\byoast( SEO)?\b/i },
   { id: "hotjar", match: /\bhotjar\b/i },
-  { id: "mailchimp", match: /\bmailchimp\b/i },
   { id: "shopify", match: /\bshopify\b/i },
-  { id: "wordpress", match: /\bwordpress\b/i },
   { id: "hubspot", match: /\bhubspot\b/i },
   { id: "upwork", match: /\bupwork\b/i },
   { id: "fiverr", match: /\bfiverr\b/i },

@@ -1,56 +1,325 @@
 {
   "images": [
     {
-      "src": "/images/newthree.jpeg",
-      "alt": "Award ceremony"
+      "src": "/images/gallery/students-with-their-course-completion-certificates-4307.webp",
+      "alt": "Students with their course completion certificates",
+      "width": 1400,
+      "height": 1173,
+      "thumb": "/images/gallery/thumbs/students-with-their-course-completion-certificates-4307.webp",
+      "category": "certification"
     },
     {
-      "src": "/images/one.jpeg",
-      "alt": "AI & coding"
+      "src": "/images/gallery/award-presented-to-rank-up-digitaly-by-college-staff-6435.webp",
+      "alt": "Award presented to Rank Up Digitaly by college staff",
+      "width": 1400,
+      "height": 1103,
+      "thumb": "/images/gallery/thumbs/award-presented-to-rank-up-digitaly-by-college-staff-6435.webp"
     },
     {
-      "src": "/images/two.jpeg",
-      "alt": "AI & coding"
+      "src": "/images/new-three.webp",
+      "alt": "Students working on projects together in class",
+      "width": 1400,
+      "height": 1867,
+      "thumb": "/images/gallery/thumbs/new-three.webp"
     },
     {
-      "src": "/images/three.jpeg",
-      "alt": "Neon classroom"
+      "src": "/images/gallery/student-receiving-a-rank-up-digitaly-course-certificate-3732.webp",
+      "alt": "Student receiving a Rank Up Digitaly course certificate",
+      "width": 1400,
+      "height": 1400,
+      "thumb": "/images/gallery/thumbs/student-receiving-a-rank-up-digitaly-course-certificate-3732.webp",
+      "category": "certification"
     },
     {
-      "src": "/images/four.jpeg",
-      "alt": "Graduation event"
+      "src": "/images/gallery/festive-celebration-with-the-rank-up-digitaly-team-7232.webp",
+      "alt": "Festive celebration with the Rank Up Digitaly team",
+      "width": 1400,
+      "height": 1091,
+      "thumb": "/images/gallery/thumbs/festive-celebration-with-the-rank-up-digitaly-team-7232.webp"
     },
     {
-      "src": "/images/five.jpeg",
-      "alt": "Developer meet"
+      "src": "/images/gallery/career-seminar-for-college-students-6424.webp",
+      "alt": "Career seminar for college students",
+      "width": 1350,
+      "height": 1800,
+      "thumb": "/images/gallery/thumbs/career-seminar-for-college-students-6424.webp"
     },
     {
-      "src": "/images/newone.jpeg",
-      "alt": "Award ceremony"
+      "src": "/images/gallery/group-photo-at-ganga-degree-college.webp",
+      "alt": "Group photo at Ganga Degree College",
+      "width": 1400,
+      "height": 1050,
+      "thumb": "/images/gallery/thumbs/group-photo-at-ganga-degree-college.webp"
     },
     {
-      "src": "/images/newtwo.jpeg",
-      "alt": "Award ceremony"
+      "src": "/images/newthree.webp",
+      "alt": "Rank Up Digitaly office with the illuminated logo",
+      "width": 960,
+      "height": 1280,
+      "thumb": "/images/gallery/thumbs/newthree.webp"
     },
     {
-      "src": "/images/newfour.jpeg",
-      "alt": "Award ceremony"
+      "src": "/images/gallery/student-receiving-a-rank-up-digitaly-course-certificate-4858.webp",
+      "alt": "Student receiving a Rank Up Digitaly course certificate",
+      "width": 1310,
+      "height": 1800,
+      "thumb": "/images/gallery/thumbs/student-receiving-a-rank-up-digitaly-course-certificate-4858.webp",
+      "category": "certification"
     },
     {
-      "src": "/images/new-one.jpg",
-      "alt": ""
+      "src": "/images/gallery/trainer-speaking-to-students-at-a-college-seminar-6413.webp",
+      "alt": "Trainer speaking to students at a college seminar",
+      "width": 1350,
+      "height": 1800,
+      "thumb": "/images/gallery/thumbs/trainer-speaking-to-students-at-a-college-seminar-6413.webp"
     },
     {
-      "src": "/images/new-two.jpg",
-      "alt": ""
+      "src": "/images/new-one.webp",
+      "alt": "Students learning on laptops in a small batch",
+      "width": 1400,
+      "height": 1867,
+      "thumb": "/images/gallery/thumbs/new-one.webp"
     },
     {
-      "src": "/images/new-three.jpg",
-      "alt": ""
+      "src": "/images/gallery/working-at-the-rank-up-digitaly-office-2612.webp",
+      "alt": "Working at the Rank Up Digitaly office",
+      "width": 1350,
+      "height": 1800,
+      "thumb": "/images/gallery/thumbs/working-at-the-rank-up-digitaly-office-2612.webp"
     },
     {
-      "src": "/images/new-four.jpg",
-      "alt": ""
+      "src": "/images/gallery/portrait-at-the-rank-up-digitaly-office.webp",
+      "alt": "Portrait at the Rank Up Digitaly office",
+      "width": 1350,
+      "height": 1800,
+      "thumb": "/images/gallery/thumbs/portrait-at-the-rank-up-digitaly-office.webp"
+    },
+    {
+      "src": "/images/gallery/rank-up-digitaly-at-a-brand-event-6343.webp",
+      "alt": "Rank Up Digitaly at a brand event",
+      "width": 1400,
+      "height": 1426,
+      "thumb": "/images/gallery/thumbs/rank-up-digitaly-at-a-brand-event-6343.webp"
+    },
+    {
+      "src": "/images/newone.webp",
+      "alt": "Students coding at their computers",
+      "width": 1280,
+      "height": 960,
+      "thumb": "/images/gallery/thumbs/newone.webp"
+    },
+    {
+      "src": "/images/gallery/certificate-day-with-our-students-4306.webp",
+      "alt": "Certificate day with our students",
+      "width": 1400,
+      "height": 1342,
+      "thumb": "/images/gallery/thumbs/certificate-day-with-our-students-4306.webp",
+      "category": "certification"
+    },
+    {
+      "src": "/images/gallery/student-receiving-a-rank-up-digitaly-course-certificate-2508.webp",
+      "alt": "Student receiving a Rank Up Digitaly course certificate",
+      "width": 1400,
+      "height": 1620,
+      "thumb": "/images/gallery/thumbs/student-receiving-a-rank-up-digitaly-course-certificate-2508.webp",
+      "category": "certification"
+    },
+    {
+      "src": "/images/gallery/birthday-celebration-at-the-institute.webp",
+      "alt": "Birthday celebration at the institute",
+      "width": 704,
+      "height": 1057,
+      "thumb": "/images/gallery/thumbs/birthday-celebration-at-the-institute.webp"
+    },
+    {
+      "src": "/images/gallery/student-receiving-a-rank-up-digitaly-course-certificate-2512.webp",
+      "alt": "Student receiving a Rank Up Digitaly course certificate",
+      "width": 1350,
+      "height": 1800,
+      "thumb": "/images/gallery/thumbs/student-receiving-a-rank-up-digitaly-course-certificate-2512.webp",
+      "category": "certification"
+    },
+    {
+      "src": "/images/gallery/celebrating-a-birthday-in-the-classroom.webp",
+      "alt": "Celebrating a birthday in the classroom",
+      "width": 960,
+      "height": 1280,
+      "thumb": "/images/gallery/thumbs/celebrating-a-birthday-in-the-classroom.webp"
+    },
+    {
+      "src": "/images/gallery/student-receiving-a-rank-up-digitaly-course-certificate-2862.webp",
+      "alt": "Student receiving a Rank Up Digitaly course certificate",
+      "width": 1350,
+      "height": 1800,
+      "thumb": "/images/gallery/thumbs/student-receiving-a-rank-up-digitaly-course-certificate-2862.webp",
+      "category": "certification"
+    },
+    {
+      "src": "/images/gallery/rank-up-digitaly-team-with-staff-and-students-at-ganga-degree-college.webp",
+      "alt": "Rank Up Digitaly team with staff and students at Ganga Degree College",
+      "width": 1400,
+      "height": 1050,
+      "thumb": "/images/gallery/thumbs/rank-up-digitaly-team-with-staff-and-students-at-ganga-degree-college.webp"
+    },
+    {
+      "src": "/images/gallery/student-receiving-a-rank-up-digitaly-course-certificate-3728.webp",
+      "alt": "Student receiving a Rank Up Digitaly course certificate",
+      "width": 1400,
+      "height": 1593,
+      "thumb": "/images/gallery/thumbs/student-receiving-a-rank-up-digitaly-course-certificate-3728.webp",
+      "category": "certification"
+    },
+    {
+      "src": "/images/new-four.webp",
+      "alt": "Student receiving a Rank Up Digitaly certificate",
+      "width": 1400,
+      "height": 1744,
+      "thumb": "/images/gallery/thumbs/new-four.webp",
+      "category": "certification"
+    },
+    {
+      "src": "/images/gallery/student-receiving-a-rank-up-digitaly-course-certificate-4289.webp",
+      "alt": "Student receiving a Rank Up Digitaly course certificate",
+      "width": 1344,
+      "height": 1800,
+      "thumb": "/images/gallery/thumbs/student-receiving-a-rank-up-digitaly-course-certificate-4289.webp",
+      "category": "certification"
+    },
+    {
+      "src": "/images/new-two.webp",
+      "alt": "Classroom with students practising on computers",
+      "width": 1400,
+      "height": 1867,
+      "thumb": "/images/gallery/thumbs/new-two.webp"
+    },
+    {
+      "src": "/images/gallery/student-receiving-a-rank-up-digitaly-course-certificate-4292.webp",
+      "alt": "Student receiving a Rank Up Digitaly course certificate",
+      "width": 1236,
+      "height": 1800,
+      "thumb": "/images/gallery/thumbs/student-receiving-a-rank-up-digitaly-course-certificate-4292.webp",
+      "category": "certification"
+    },
+    {
+      "src": "/images/two.webp",
+      "alt": "Counselling session with two students",
+      "width": 1250,
+      "height": 1600,
+      "thumb": "/images/gallery/thumbs/two.webp"
+    },
+    {
+      "src": "/images/gallery/student-receiving-a-rank-up-digitaly-course-certificate-4293.webp",
+      "alt": "Student receiving a Rank Up Digitaly course certificate",
+      "width": 1222,
+      "height": 1800,
+      "thumb": "/images/gallery/thumbs/student-receiving-a-rank-up-digitaly-course-certificate-4293.webp",
+      "category": "certification"
+    },
+    {
+      "src": "/images/newfour.webp",
+      "alt": "Students working on laptops and desktops in class",
+      "width": 1280,
+      "height": 960,
+      "thumb": "/images/gallery/thumbs/newfour.webp"
+    },
+    {
+      "src": "/images/gallery/student-receiving-a-rank-up-digitaly-course-certificate-4294.webp",
+      "alt": "Student receiving a Rank Up Digitaly course certificate",
+      "width": 1148,
+      "height": 1800,
+      "thumb": "/images/gallery/thumbs/student-receiving-a-rank-up-digitaly-course-certificate-4294.webp",
+      "category": "certification"
+    },
+    {
+      "src": "/images/five.webp",
+      "alt": "Trainer guiding two students at the desk",
+      "width": 1400,
+      "height": 1491,
+      "thumb": "/images/gallery/thumbs/five.webp"
+    },
+    {
+      "src": "/images/gallery/student-receiving-a-rank-up-digitaly-course-certificate-4295.webp",
+      "alt": "Student receiving a Rank Up Digitaly course certificate",
+      "width": 1276,
+      "height": 1800,
+      "thumb": "/images/gallery/thumbs/student-receiving-a-rank-up-digitaly-course-certificate-4295.webp",
+      "category": "certification"
+    },
+    {
+      "src": "/images/one.webp",
+      "alt": "Students practising on computers",
+      "width": 1200,
+      "height": 1600,
+      "thumb": "/images/gallery/thumbs/one.webp"
+    },
+    {
+      "src": "/images/gallery/student-receiving-a-rank-up-digitaly-course-certificate-4296.webp",
+      "alt": "Student receiving a Rank Up Digitaly course certificate",
+      "width": 1220,
+      "height": 1800,
+      "thumb": "/images/gallery/thumbs/student-receiving-a-rank-up-digitaly-course-certificate-4296.webp",
+      "category": "certification"
+    },
+    {
+      "src": "/images/newtwo.webp",
+      "alt": "Students working together around a table",
+      "width": 960,
+      "height": 1280,
+      "thumb": "/images/gallery/thumbs/newtwo.webp"
+    },
+    {
+      "src": "/images/gallery/student-receiving-a-rank-up-digitaly-course-certificate-4297.webp",
+      "alt": "Student receiving a Rank Up Digitaly course certificate",
+      "width": 1224,
+      "height": 1800,
+      "thumb": "/images/gallery/thumbs/student-receiving-a-rank-up-digitaly-course-certificate-4297.webp",
+      "category": "certification"
+    },
+    {
+      "src": "/images/three.webp",
+      "alt": "One-to-one session with a student",
+      "width": 1370,
+      "height": 1600,
+      "thumb": "/images/gallery/thumbs/three.webp"
+    },
+    {
+      "src": "/images/gallery/student-receiving-a-rank-up-digitaly-course-certificate-4298.webp",
+      "alt": "Student receiving a Rank Up Digitaly course certificate",
+      "width": 1206,
+      "height": 1800,
+      "thumb": "/images/gallery/thumbs/student-receiving-a-rank-up-digitaly-course-certificate-4298.webp",
+      "category": "certification"
+    },
+    {
+      "src": "/images/four.webp",
+      "alt": "Trainer talking with a student",
+      "width": 1400,
+      "height": 1575,
+      "thumb": "/images/gallery/thumbs/four.webp"
+    },
+    {
+      "src": "/images/gallery/student-receiving-a-rank-up-digitaly-course-certificate-4299.webp",
+      "alt": "Student receiving a Rank Up Digitaly course certificate",
+      "width": 1305,
+      "height": 1800,
+      "thumb": "/images/gallery/thumbs/student-receiving-a-rank-up-digitaly-course-certificate-4299.webp",
+      "category": "certification"
+    },
+    {
+      "src": "/images/gallery/student-receiving-a-rank-up-digitaly-course-certificate-4300.webp",
+      "alt": "Student receiving a Rank Up Digitaly course certificate",
+      "width": 1259,
+      "height": 1800,
+      "thumb": "/images/gallery/thumbs/student-receiving-a-rank-up-digitaly-course-certificate-4300.webp",
+      "category": "certification"
+    },
+    {
+      "src": "/images/gallery/student-receiving-a-rank-up-digitaly-course-certificate-4301.webp",
+      "alt": "Student receiving a Rank Up Digitaly course certificate",
+      "width": 1274,
+      "height": 1800,
+      "thumb": "/images/gallery/thumbs/student-receiving-a-rank-up-digitaly-course-certificate-4301.webp",
+      "category": "certification"
     }
   ]
 }

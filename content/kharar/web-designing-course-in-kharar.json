@@ -2,10 +2,10 @@
   "slug": "web-designing-course-in-kharar",
   "meta": {
     "title": "Web Designing in Kharar | Best Web Designing Course in Kharar - Rank Up Digitaly",
-    "description": "Web Designing Course in Kharar: learn Figma, Photoshop, HTML, CSS, Tailwind and WordPress by designing and building real websites, with placement support.",
-    "keywords": "Web Designing Course in Kharar, web designing in Kharar, web design course in Kharar, web designing institute in Kharar, best web designing course in Kharar, UI design course Kharar, Figma course Kharar, WordPress course in Kharar",
+    "description": "Web Designing Course in Kharar: learn Figma, Photoshop, HTML, CSS and Tailwind by designing and building real websites, with placement support.",
+    "keywords": "Web Designing Course in Kharar, web designing in Kharar, web design course in Kharar, web designing institute in Kharar, best web designing course in Kharar, UI design course Kharar, Figma course Kharar",
     "ogTitle": "Web Designing Course in Kharar | Rank Up Digitaly",
-    "ogDescription": "Web Designing Course in Kharar: learn Figma, Photoshop, HTML, CSS, Tailwind and WordPress by designing and building real websites, with placement support.",
+    "ogDescription": "Web Designing Course in Kharar: learn Figma, Photoshop, HTML, CSS and Tailwind by designing and building real websites, with placement support.",
     "robots": "index, follow, max-image-preview:large, max-snippet:-1"
   },
   "jsonLd": [
@@ -36,7 +36,7 @@
         {
           "@type": "Course",
           "name": "Web Designing Course in Kharar",
-          "description": "Web Designing Course in Kharar: learn Figma, Photoshop, HTML, CSS, Tailwind and WordPress by designing and building real websites, with placement support.",
+          "description": "Web Designing Course in Kharar: learn Figma, Photoshop, HTML, CSS and Tailwind by designing and building real websites, with placement support.",
           "url": "https://www.rankupdigitaly.com/web-designing-course-in-kharar",
           "provider": {
             "@id": "https://www.rankupdigitaly.com/web-designing-course-in-kharar#org"
@@ -51,8 +51,7 @@
             "CSS3",
             "Responsive Design",
             "Tailwind CSS",
-            "Bootstrap",
-            "WordPress"
+            "Bootstrap"
           ],
           "hasCourseInstance": [
             {
@@ -90,7 +89,7 @@
               "name": "What is the duration of the Web Designing Course in Kharar?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "We offer a 3-month professional program and a 6-month advanced program with UI design, WordPress and a portfolio project. Weekend and online batches are also available."
+                "text": "We offer a 3-month professional program and a 6-month advanced program with UI design and a portfolio project. Weekend and online batches are also available."
               }
             },
             {
@@ -106,7 +105,7 @@
               "name": "Can I make my own website after the Kharar course?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Yes. You design and publish responsive websites during the course using HTML, CSS and WordPress."
+                "text": "Yes. You design and publish responsive websites during the course using HTML, CSS and Tailwind."
               }
             },
             {
@@ -167,7 +166,7 @@
       "type": "hero",
       "badge": "Admissions Open at Our New Kharar Branch",
       "title": "Web Designing in Kharar",
-      "lead": "Design a website, then build it yourself. Our <strong>Web Designing Course in Kharar</strong> covers Figma, Photoshop, HTML, CSS, Tailwind, WordPress and AI design tools, with a live portfolio, certification and placement support from Rank Up Digitaly.",
+      "lead": "Design a website, then build it yourself. Our <strong>Web Designing Course in Kharar</strong> covers Figma, Photoshop, HTML, CSS, Tailwind and AI design tools, with a live portfolio, certification and placement support from Rank Up Digitaly.",
       "ctas": [
         {
           "label": "Book Free Demo Class",
@@ -192,7 +191,6 @@
         "CSS3",
         "Tailwind CSS",
         "Bootstrap",
-        "WordPress",
         "UI Design",
         "Responsive Design"
       ]
@@ -205,7 +203,7 @@
           "label": "Month Programs"
         },
         {
-          "value": "20+",
+          "value": "19",
           "label": "Modules"
         },
         {
@@ -231,7 +229,7 @@
       "title": "Why Our Web Designing Course in Kharar Is Different",
       "paragraphs": [
         "A good web designer can both plan a page and make it work in the browser. At <strong>Rank Up Digitaly Kharar</strong>, you learn the two together from people who create websites for clients.",
-        "The Web Designing Course in Kharar begins with layout and colour, moves to Figma, and then to HTML, CSS and WordPress. You publish responsive websites and use them as your portfolio."
+        "The Web Designing Course in Kharar begins with layout and colour, moves to Figma, and then to HTML, CSS and Tailwind. You publish responsive websites and use them as your portfolio."
       ],
       "cta": {
         "label": "Talk to a Course Advisor",
@@ -253,7 +251,7 @@
         {
           "icon": "brush",
           "title": "Design + Code Together",
-          "text": "Design layouts in Figma, then turn them into real working websites with HTML, CSS and WordPress."
+          "text": "Design layouts in Figma, then turn them into real working websites with HTML, CSS and Tailwind."
         },
         {
           "icon": "layout",
@@ -299,11 +297,6 @@
           "icon": "mail",
           "title": "Free Spoken & PD Classes",
           "text": "Communication and presentation sessions so you can pitch your designs with confidence."
-        },
-        {
-          "icon": "wp",
-          "title": "WordPress Website Skills",
-          "text": "Build complete business websites and online stores without heavy coding, perfect for local clients."
         },
         {
           "icon": "server",
@@ -395,26 +388,21 @@
         },
         {
           "number": "16",
-          "title": "WordPress Website Design",
-          "text": "Themes, page builders, plugins and complete business websites."
-        },
-        {
-          "number": "17",
           "title": "AI Tools for Web Design",
           "text": "AI layouts, images, copy and colour palettes with ChatGPT, Claude and more."
         },
         {
-          "number": "18",
+          "number": "17",
           "title": "SEO-Friendly Design",
           "text": "Fast pages, image optimisation, headings and design that ranks on Google."
         },
         {
-          "number": "19",
+          "number": "18",
           "title": "Domain, Hosting & Publishing",
           "text": "Buy a domain, set up hosting and put your websites live on the internet."
         },
         {
-          "number": "20",
+          "number": "19",
           "title": "Portfolio & Interview Prep",
           "text": "Behance, Dribbble, portfolio site, resume and mock interviews."
         }
@@ -454,7 +442,7 @@
         },
         {
           "icon": "wp",
-          "title": "WordPress Business Website",
+          "title": "Business Website",
           "text": "A complete multi-page website for a school, clinic or company."
         },
         {
@@ -478,7 +466,6 @@
         "JavaScript",
         "Bootstrap",
         "Tailwind CSS",
-        "WordPress",
         "VS Code",
         "Chrome DevTools",
         "Google Fonts",
@@ -510,11 +497,6 @@
           "title": "Frontend Designer",
           "text": "Turn designs into pixel-perfect HTML, CSS and JavaScript.",
           "note": "Fresher: ₹3 – 4.5 LPA*"
-        },
-        {
-          "title": "WordPress Designer",
-          "text": "Create business websites and online stores for clients.",
-          "note": "Fresher: ₹2.4 – 4 LPA*"
         },
         {
           "title": "Landing Page Designer",
@@ -579,7 +561,7 @@
         {
           "number": "03",
           "title": "Turn Designs Into Websites",
-          "text": "HTML, CSS, Tailwind and WordPress to build responsive, working websites."
+          "text": "HTML, CSS and Tailwind to build responsive, working websites."
         },
         {
           "number": "04",
@@ -733,7 +715,7 @@
         },
         {
           "q": "What is the duration of the Web Designing Course in Kharar?",
-          "a": "We offer a 3-month professional program and a 6-month advanced program with UI design, WordPress and a portfolio project. Weekend and online batches are also available."
+          "a": "We offer a 3-month professional program and a 6-month advanced program with UI design and a portfolio project. Weekend and online batches are also available."
         },
         {
           "q": "What is the fee for the Web Designing Course in Kharar?",
@@ -741,7 +723,7 @@
         },
         {
           "q": "Can I make my own website after the Kharar course?",
-          "a": "Yes. You design and publish responsive websites during the course using HTML, CSS and WordPress."
+          "a": "Yes. You design and publish responsive websites during the course using HTML, CSS and Tailwind."
         },
         {
           "q": "Can I take web designing clients from Kharar and Mohali after this course?",
@@ -816,7 +798,6 @@
             "Web Designing - 6 Month Advanced",
             "UI / UX Design",
             "Graphic Designing",
-            "WordPress Website Design",
             "Other Course"
           ]
         },

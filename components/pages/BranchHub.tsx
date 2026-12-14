@@ -7,8 +7,6 @@ import { Badge, Button, Chip, Container, IconBox, Section, SectionHeader } from 
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { CardPhoto } from "@/components/ui/CardPhoto";
 import { photoFor, type PhotoId } from "@/lib/photos";
-import { ComingSoonNotice } from "@/components/sections/ComingSoon";
-import { notifyLink } from "@/lib/comingSoon";
 import { Faq } from "@/components/ui/Faq";
 import { JsonLd } from "@/components/JsonLd";
 
@@ -32,7 +30,7 @@ const perks = (city: string) => [
 
 /** Landing page for a city branch: /patiala-branch, /kharar-branch. */
 export function BranchHub({ branchKey, copy }: { branchKey: BranchKey; copy: HubCopy }) {
-  const { city, hub, courses, postalCode, comingSoon } = getBranch(branchKey);
+  const { city, hub, courses, postalCode } = getBranch(branchKey);
   const pages = getBranchPages(branchKey);
   const bySlug = new Map(pages.map((p) => [p.slug, p]));
   const branch = pages[0]?.blocks.find((b) => b.type === "branch");
@@ -51,7 +49,7 @@ export function BranchHub({ branchKey, copy }: { branchKey: BranchKey; copy: Hub
           <div className="grid items-end gap-10 lg:grid-cols-[1.3fr_0.7fr]">
             <div>
               <Badge className="border-accent/50 bg-accent/10 text-accent">
-                <MapPin className="size-3.5" aria-hidden="true" /> {comingSoon ? `Opening Soon in ${city}` : `Admissions Open at Our New ${city} Branch`}
+                <MapPin className="size-3.5" aria-hidden="true" /> Admissions Open at Our New {city} Branch
               </Badge>
               <h1 className="mt-6 font-display text-5xl font-bold leading-[1.02] sm:text-6xl lg:text-7xl">
                 Rank Up Digitaly <span className="block bg-gradient-to-r from-accent to-brand bg-clip-text text-transparent">{city} Branch</span>
@@ -59,13 +57,8 @@ export function BranchHub({ branchKey, copy }: { branchKey: BranchKey; copy: Hub
               <p className="mt-6 max-w-2xl text-lg text-muted sm:text-xl">
                 {copy.intro}
               </p>
-              {comingSoon ? <ComingSoonNotice city={city} /> : null}
               <div className="mt-9 flex flex-wrap gap-3">
-                {comingSoon ? (
-                  <Button href={notifyLink(city)}>Notify Me When It Opens</Button>
-                ) : (
-                  <Button href={waLink(`Hi Rank Up Digitaly, I want to book a free demo class at the ${city} branch.`)}>Book Free Demo Class</Button>
-                )}
+                <Button href={waLink(`Hi Rank Up Digitaly, I want to book a free demo class at the ${city} branch.`)}>Book Free Demo Class</Button>
                 <Button href={SITE.phoneHref} variant="ghost">
                   <Phone className="size-4" aria-hidden="true" /> Call {SITE.phone}
                 </Button>

@@ -5,7 +5,6 @@ import { Icon } from "@/components/ui/Icon";
 import { BrandLogos, BrandTiles, TextLogos } from "@/components/ui/BrandLogos";
 import { CardPhoto } from "@/components/ui/CardPhoto";
 import { pickPhotos, photoFor, type PhotoId } from "@/lib/photos";
-import { ComingSoonNotice } from "@/components/sections/ComingSoon";
 import { Faq } from "@/components/ui/Faq";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { EnquiryForm } from "@/components/ui/EnquiryForm";
@@ -358,7 +357,7 @@ function Block({ b, courseName, city, photos }: { b: BranchBlock; courseName: st
   }
 }
 
-export function BranchCourseTemplate({ page, city, comingSoon, crumbs }: { page: BranchPage; city: string; comingSoon?: boolean; crumbs: { name: string; path: string }[] }) {
+export function BranchCourseTemplate({ page, city, crumbs }: { page: BranchPage; city: string; crumbs: { name: string; path: string }[] }) {
   const hero = page.blocks.find((b) => b.type === "hero");
   const rest = page.blocks.filter((b) => b.type !== "hero");
   const courseName = hero?.type === "hero" ? hero.title : "Course";
@@ -388,7 +387,6 @@ export function BranchCourseTemplate({ page, city, comingSoon, crumbs }: { page:
                   <span className="text-gradient">{hero.title}</span>
                 </h1>
                 <Rich as="p" html={hero.lead} className="mt-6 max-w-2xl text-lg text-muted" />
-                {comingSoon ? <ComingSoonNotice city={city} /> : null}
                 <Ctas ctas={hero.ctas} />
                 <ul className="mt-8 flex flex-wrap gap-x-6 gap-y-3" data-stagger>
                   {hero.points.map((p) => (

@@ -77,13 +77,14 @@ export function Header() {
             <Image src="/images/rank-logo.webp" alt={SITE.name} width={144} height={64} priority className="h-12 w-auto sm:h-14" />
           </Link>
 
-          <ul className="hidden items-center gap-1 lg:flex">
-            <li>
-              <Link href="/" className={`rounded-full px-3 py-2 text-sm font-medium hover:text-brand ${isActive("/") ? "text-brand" : "text-text"}`}>
+          <ul className="hidden items-center lg:flex xl:gap-1">
+            {/* The logo also links home, so this item waits for wider screens. */}
+            <li className="hidden xl:block">
+              <Link href="/" className={`rounded-full px-2 py-2 text-sm font-medium hover:text-brand xl:px-3 ${isActive("/") ? "text-brand" : "text-text"}`}>
                 Home
               </Link>
             </li>
-            {NAV_GROUPS.map((g) => {
+            {NAV_GROUPS.map((g, i) => {
               const expanded = open === g.label;
               const wide = g.links.length > 6;
               return (
@@ -97,12 +98,14 @@ export function Header() {
                     }`}
                   >
                     {g.label}
-                    {g.soon ? <span className="absolute -top-1 right-2 rounded-full bg-accent px-1.5 text-[10px] font-bold leading-4 text-brand-ink">Soon</span> : null}
                     <ChevronDown className={`size-4 transition-transform ${expanded ? "rotate-180" : ""}`} aria-hidden="true" />
                   </button>
                   {/* Always in the DOM (links stay crawlable); shown on hover/click. */}
                   <div
-                    className={`absolute left-1/2 top-full -translate-x-1/2 pt-3 transition-all duration-200 ${
+                    className={`absolute top-full pt-3 transition-all duration-200 ${
+                      // The first menu opens from its left edge on small laptops; centred, it would run off the screen.
+                      i === 0 ? "left-0 xl:left-1/2 xl:-translate-x-1/2" : "left-1/2 -translate-x-1/2"
+                    } ${
                       expanded ? "visible translate-y-0 opacity-100" : "invisible -translate-y-1 opacity-0"
                     }`}
                   >
@@ -134,8 +137,13 @@ export function Header() {
               );
             })}
             <li>
-              <Link href="/about" className={`rounded-full px-3 py-2 text-sm font-medium hover:text-brand ${isActive("/about") ? "text-brand" : "text-text"}`}>
+              <Link href="/about" className={`rounded-full px-2 py-2 text-sm font-medium hover:text-brand xl:px-3 ${isActive("/about") ? "text-brand" : "text-text"}`}>
                 About
+              </Link>
+            </li>
+            <li>
+              <Link href="/gallery" className={`rounded-full px-2 py-2 text-sm font-medium hover:text-brand xl:px-3 ${isActive("/gallery") ? "text-brand" : "text-text"}`}>
+                Gallery
               </Link>
             </li>
           </ul>
@@ -193,7 +201,6 @@ export function Header() {
                 >
                   <span className={g.branch ? "text-accent" : ""}>
                     {g.label}
-                    {g.soon ? <span className="ml-2 rounded-full bg-accent px-2 py-0.5 text-xs font-bold text-brand-ink">Soon</span> : null}
                   </span>
                   <ChevronDown className={`size-4 transition-transform ${ex ? "rotate-180" : ""}`} aria-hidden="true" />
                 </button>
@@ -219,6 +226,9 @@ export function Header() {
           })}
           <Link href="/about" className="border-b border-line py-3.5 font-medium">
             About
+          </Link>
+          <Link href="/gallery" className="border-b border-line py-3.5 font-medium">
+            Gallery
           </Link>
           <Link href="/contact-us" className="mt-6 inline-flex min-h-12 items-center justify-center rounded-full bg-brand font-semibold text-brand-ink">
             Contact Us

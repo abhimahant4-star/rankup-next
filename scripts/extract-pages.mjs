@@ -312,10 +312,5 @@ for (const [file, slug] of [
     })),
   });
 }
-{
-  const $ = load(P("components/gallery.html"));
-  write(path.join(OUT, "gallery.json"), {
-    images: list($, $.root(), ".gallery-item img", (i) => ({ src: i.attr("src").replace("../images/", "/images/"), alt: (i.attr("alt") || "").trim() })),
-  });
-}
+// Gallery photos are managed by scripts/gallery.mjs.
 console.log("done");

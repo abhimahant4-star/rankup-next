@@ -94,7 +94,7 @@ export default function ContactPage() {
                 </IconBox>
                 <span>
                   <span className="block font-semibold text-accent">{b.city} Branch</span>
-                  <span className="text-sm text-muted">{b.comingSoon ? "Opening soon. See the courses and get notified" : "Admissions open. See courses, timings and directions"}</span>
+                  <span className="text-sm text-muted">Admissions open. See courses, timings and directions</span>
                 </span>
               </Link>
             ))}

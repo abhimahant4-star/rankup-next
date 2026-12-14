@@ -33,7 +33,6 @@ export const PHOTO_ALT = {
   "art-marketing": "Campaign growth chart with Google Ads, Google Analytics, Meta and Instagram logos",
   "art-training": "Laptop with a graduation cap, a skills checklist and a certificate",
   "art-webdev": "Code editor, website and mobile view with React, HTML5 and Node.js logos",
-  "art-kharar": "Illustration of the new Rank Up Digitaly Kharar branch with a Coming Soon banner",
   // Rank Up Digitaly's own photos
   "own-mentor": "Rank Up Digitaly trainer guiding two students",
   "own-guidance": "Student in a one-to-one session at Rank Up Digitaly",

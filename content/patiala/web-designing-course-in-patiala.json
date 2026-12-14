@@ -3,8 +3,8 @@
   "oldFile": "patiala-branch/Web-Designing-Course-in-Patiala.html",
   "meta": {
     "title": "Web Designing in Patiala | Best Web Designing Course in Patiala - Rank Up Digitaly",
-    "description": "Join the best Web Designing Course in Patiala. Learn Figma, Photoshop, HTML, CSS, Tailwind & WordPress with live projects and placement support.",
-    "keywords": "Web Designing Course in Patiala, web designing in Patiala, web design course in Patiala, web designing institute in Patiala, best web designing course in Patiala, UI design course Patiala, Figma course Patiala, WordPress course in Patiala",
+    "description": "Join the best Web Designing Course in Patiala. Learn Figma, Photoshop, HTML, CSS & Tailwind with live projects and placement support.",
+    "keywords": "Web Designing Course in Patiala, web designing in Patiala, web design course in Patiala, web designing institute in Patiala, best web designing course in Patiala, UI design course Patiala, Figma course Patiala",
     "ogTitle": "Web Designing Course in Patiala | Rank Up Digitaly",
     "ogDescription": "100% practical Web Designing Course in Patiala covering design and code, live projects and placement support. Book a free demo.",
     "robots": "index, follow, max-image-preview:large, max-snippet:-1"
@@ -37,7 +37,7 @@
         {
           "@type": "Course",
           "name": "Web Designing Course in Patiala",
-          "description": "Join the best Web Designing Course in Patiala. Learn Figma, Photoshop, HTML, CSS, Tailwind & WordPress with live projects and placement support.",
+          "description": "Join the best Web Designing Course in Patiala. Learn Figma, Photoshop, HTML, CSS & Tailwind with live projects and placement support.",
           "url": "https://www.rankupdigitaly.com/web-designing-course-in-patiala",
           "provider": {
             "@id": "https://www.rankupdigitaly.com/web-designing-course-in-patiala#org"
@@ -52,8 +52,7 @@
             "CSS3",
             "Responsive Design",
             "Tailwind CSS",
-            "Bootstrap",
-            "WordPress"
+            "Bootstrap"
           ],
           "hasCourseInstance": [
             {
@@ -91,7 +90,7 @@
               "name": "What is the duration of the Web Designing Course in Patiala?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "We offer a 3-month professional program and a 6-month advanced program with UI design, WordPress and a portfolio project. Weekend and online batches are also available."
+                "text": "We offer a 3-month professional program and a 6-month advanced program with UI design and a portfolio project. Weekend and online batches are also available."
               }
             },
             {
@@ -152,7 +151,7 @@
       "type": "hero",
       "badge": "Admissions Open at Our New Patiala Branch",
       "title": "Web Designing in Patiala",
-      "lead": "Join the most creative and practical <strong>Web Designing Course in Patiala</strong> and learn Figma, Photoshop, HTML, CSS, Tailwind, WordPress and AI design tools by designing real websites. Build a stunning portfolio, get certified and receive placement support from Rank Up Digitaly.",
+      "lead": "Join the most creative and practical <strong>Web Designing Course in Patiala</strong> and learn Figma, Photoshop, HTML, CSS, Tailwind and AI design tools by designing real websites. Build a stunning portfolio, get certified and receive placement support from Rank Up Digitaly.",
       "ctas": [
         {
           "label": "Book Free Demo Class",
@@ -177,7 +176,6 @@
         "CSS3",
         "Tailwind CSS",
         "Bootstrap",
-        "WordPress",
         "UI Design",
         "Responsive Design"
       ]
@@ -190,7 +188,7 @@
           "label": "Month Programs"
         },
         {
-          "value": "20+",
+          "value": "19",
           "label": "Modules"
         },
         {
@@ -216,7 +214,7 @@
       "title": "Why Our Web Designing Course in Patiala Is Different",
       "paragraphs": [
         "Most institutes teach either design or code. At <strong>Rank Up Digitaly</strong>, you learn both, from working designers and developers who create websites for real clients in Mohali, Chandigarh and now Patiala.",
-        "Our Web Designing Course in Patiala takes you from design basics to beautiful, responsive, live websites. You design in Figma, build with HTML, CSS and WordPress, and leave with a portfolio that gets you hired or gets you clients."
+        "Our Web Designing Course in Patiala takes you from design basics to beautiful, responsive, live websites. You design in Figma, build with HTML, CSS and Tailwind, and leave with a portfolio that gets you hired or gets you clients."
       ],
       "cta": {
         "label": "Talk to a Course Advisor",
@@ -238,7 +236,7 @@
         {
           "icon": "brush",
           "title": "Design + Code Together",
-          "text": "Design layouts in Figma, then turn them into real working websites with HTML, CSS and WordPress."
+          "text": "Design layouts in Figma, then turn them into real working websites with HTML, CSS and Tailwind."
         },
         {
           "icon": "layout",
@@ -284,11 +282,6 @@
           "icon": "mail",
           "title": "Free Spoken & PD Classes",
           "text": "Communication and presentation sessions so you can pitch your designs with confidence."
-        },
-        {
-          "icon": "wp",
-          "title": "WordPress Website Skills",
-          "text": "Build complete business websites and online stores without heavy coding, perfect for local clients."
         },
         {
           "icon": "server",
@@ -380,26 +373,21 @@
         },
         {
           "number": "16",
-          "title": "WordPress Website Design",
-          "text": "Themes, page builders, plugins and complete business websites."
-        },
-        {
-          "number": "17",
           "title": "AI Tools for Web Design",
           "text": "AI layouts, images, copy and colour palettes with ChatGPT, Claude and more."
         },
         {
-          "number": "18",
+          "number": "17",
           "title": "SEO-Friendly Design",
           "text": "Fast pages, image optimisation, headings and design that ranks on Google."
         },
         {
-          "number": "19",
+          "number": "18",
           "title": "Domain, Hosting & Publishing",
           "text": "Buy a domain, set up hosting and put your websites live on the internet."
         },
         {
-          "number": "20",
+          "number": "19",
           "title": "Portfolio & Interview Prep",
           "text": "Behance, Dribbble, portfolio site, resume and mock interviews."
         }
@@ -439,7 +427,7 @@
         },
         {
           "icon": "wp",
-          "title": "WordPress Business Website",
+          "title": "Business Website",
           "text": "A complete multi-page website for a school, clinic or company."
         },
         {
@@ -463,7 +451,6 @@
         "JavaScript",
         "Bootstrap",
         "Tailwind CSS",
-        "WordPress",
         "VS Code",
         "Chrome DevTools",
         "Google Fonts",
@@ -495,11 +482,6 @@
           "title": "Frontend Designer",
           "text": "Turn designs into pixel-perfect HTML, CSS and JavaScript.",
           "note": "Fresher: ₹3 – 4.5 LPA*"
-        },
-        {
-          "title": "WordPress Designer",
-          "text": "Create business websites and online stores for clients.",
-          "note": "Fresher: ₹2.4 – 4 LPA*"
         },
         {
           "title": "Landing Page Designer",
@@ -564,7 +546,7 @@
         {
           "number": "03",
           "title": "Turn Designs Into Websites",
-          "text": "HTML, CSS, Tailwind and WordPress to build responsive, working websites."
+          "text": "HTML, CSS and Tailwind to build responsive, working websites."
         },
         {
           "number": "04",
@@ -718,7 +700,7 @@
         },
         {
           "q": "What is the duration of the Web Designing Course in Patiala?",
-          "a": "We offer a 3-month professional program and a 6-month advanced program with UI design, WordPress and a portfolio project. Weekend and online batches are also available."
+          "a": "We offer a 3-month professional program and a 6-month advanced program with UI design and a portfolio project. Weekend and online batches are also available."
         },
         {
           "q": "What is the fee for the Web Designing Course in Patiala?",
@@ -793,7 +775,6 @@
             "Web Designing - 6 Month Advanced",
             "UI / UX Design",
             "Graphic Designing",
-            "WordPress Website Design",
             "Other Course"
           ]
         },

@@ -73,30 +73,27 @@ export const PATIALA: NavLink[] = [
 export const KHARAR: NavLink[] = PATIALA.map((l) => ({ ...l, href: l.href.replace(/-patiala$/, "-kharar") }));
 
 export type BranchKey = "patiala" | "kharar";
-export type Branch = { key: BranchKey; city: string; hub: string; courses: NavLink[]; postalCode: string; comingSoon?: boolean };
+export type Branch = { key: BranchKey; city: string; hub: string; courses: NavLink[]; postalCode: string };
 
-/**
- * City branches with their own hub and course pages. Content lives in content/<key>/.
- * `comingSoon: true` shows "Opening Soon" across the site; delete it on the day the branch opens.
- */
+/** City branches with their own hub and course pages. Content lives in content/<key>/. */
 export const BRANCHES: Branch[] = [
   { key: "patiala", city: "Patiala", hub: "/patiala-branch", courses: PATIALA, postalCode: "147001" },
-  { key: "kharar", city: "Kharar", hub: "/kharar-branch", courses: KHARAR, postalCode: "140301", comingSoon: true },
+  { key: "kharar", city: "Kharar", hub: "/kharar-branch", courses: KHARAR, postalCode: "140301" },
 ];
 
 export const getBranch = (key: BranchKey): Branch => BRANCHES.find((b) => b.key === key)!;
 
-export const NAV_GROUPS: { label: string; links: NavLink[]; all?: NavLink; branch?: boolean; soon?: boolean }[] = [
-  { label: "Courses", links: COURSES },
-  { label: "Services", links: SERVICES },
-  { label: "Languages", links: LANGUAGES },
+export const NAV_GROUPS: { label: string; links: NavLink[]; all?: NavLink; branch?: boolean }[] = [
+  // Mohali is the main branch: its courses are the main course pages, so it has no separate hub page.
+  { label: "Mohali Branch", links: COURSES, branch: true },
   ...BRANCHES.map((b) => ({
     label: `${b.city} Branch`,
     links: b.courses,
     all: { label: `${b.city} Branch overview`, href: b.hub },
     branch: true,
-    soon: b.comingSoon,
   })),
+  { label: "Services", links: SERVICES },
+  { label: "Languages", links: LANGUAGES },
 ];
 
 export const labelFor = (href: string) =>

@@ -121,7 +121,7 @@ const COPY = {
     band: "Want to see how ranking really works? Attend a free SEO demo class at our Kharar branch.",
     faq: [
       ["Will I learn local SEO for Kharar and Mohali businesses?", "Yes. Local SEO is a full module covering Google Business Profile, reviews, citations and Maps ranking."],
-      ["Should I learn SEO or full digital marketing in Kharar?", "Choose SEO if you want to specialise in Google rankings. Choose digital marketing if you also want ads, social media and email. Our counsellor can help you decide."],
+      ["Should I learn SEO or full digital marketing in Kharar?", "Choose SEO if you want to specialise in Google rankings. Choose digital marketing if you also want ads and social media. Our counsellor can help you decide."],
     ],
   },
   "ui-ux-design-course": {
@@ -139,16 +139,16 @@ const COPY = {
     ],
   },
   "web-designing-course": {
-    desc: "Web Designing Course in Kharar: learn Figma, Photoshop, HTML, CSS, Tailwind and WordPress by designing and building real websites, with placement support.",
-    lead: "Design a website, then build it yourself. Our <strong>Web Designing Course in Kharar</strong> covers Figma, Photoshop, HTML, CSS, Tailwind, WordPress and AI design tools, with a live portfolio, certification and placement support from Rank Up Digitaly.",
+    desc: "Web Designing Course in Kharar: learn Figma, Photoshop, HTML, CSS and Tailwind by designing and building real websites, with placement support.",
+    lead: "Design a website, then build it yourself. Our <strong>Web Designing Course in Kharar</strong> covers Figma, Photoshop, HTML, CSS, Tailwind and AI design tools, with a live portfolio, certification and placement support from Rank Up Digitaly.",
     about: [
       "A good web designer can both plan a page and make it work in the browser. At <strong>Rank Up Digitaly Kharar</strong>, you learn the two together from people who create websites for clients.",
-      "The Web Designing Course in Kharar begins with layout and colour, moves to Figma, and then to HTML, CSS and WordPress. You publish responsive websites and use them as your portfolio.",
+      "The Web Designing Course in Kharar begins with layout and colour, moves to Figma, and then to HTML, CSS and Tailwind. You publish responsive websites and use them as your portfolio.",
     ],
     sub: "Design and build skills you get from our Kharar web designing classes.",
     band: "Start with one page. Attend a free web designing demo class at our Kharar branch.",
     faq: [
-      ["Can I make my own website after the Kharar course?", "Yes. You design and publish responsive websites during the course using HTML, CSS and WordPress."],
+      ["Can I make my own website after the Kharar course?", "Yes. You design and publish responsive websites during the course using HTML, CSS and Tailwind."],
       ["Can I take web designing clients from Kharar and Mohali after this course?", "Yes. You learn to plan, design and deliver complete websites, and the course includes freelancing guidance."],
     ],
   },

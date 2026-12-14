@@ -79,4 +79,64 @@ for (const f of fs.readdirSync(patialaDir)) {
   log.push(`${f.replace(".json", "")}: removed [Branch Address] placeholder`);
 }
 
+// 5. Email Marketing and WordPress are not taught. (Using email, e.g. Gmail in the computer courses, is.)
+const NOT_TAUGHT = /word\s?press|e-?mail marketing|yoast|rank math|mailchimp|klaviyo|email automation/i;
+const REWRITES = [
+  // Digital marketing
+  ["social media, email marketing, analytics", "social media, analytics"],
+  ["Social Media Marketing, Email Marketing, and advanced", "Social Media Marketing, and advanced"],
+  ["Content Marketing, Email Marketing, YouTube", "Content Marketing, YouTube"],
+  ["WordPress, headless CMS", "Headless CMS"],
+  ["Website Creation with WordPress", "Website & Landing Page Setup"],
+  ["Domain, hosting, WordPress setup and a landing page", "Domain, hosting and a landing page"],
+  ["Email & WhatsApp Marketing", "WhatsApp Marketing"],
+  ["Email automation, WhatsApp Business API", "WhatsApp Business API"],
+  ["HubSpot Content & Email", "HubSpot Content Marketing"],
+  ["certifications in inbound, content and email marketing", "certifications in inbound and content marketing"],
+  // SEO
+  ["Domains, hosting, WordPress setup and site structure", "Domains, hosting and site structure"],
+  // Web designing
+  ["Tailwind & WordPress with live", "& Tailwind with live"],
+  ["HTML, CSS, & Tailwind", "HTML, CSS & Tailwind"],
+  [", WordPress course in Patiala", ""],
+  ["UI design, WordPress and a portfolio", "UI design and a portfolio"],
+  ["HTML, CSS, Tailwind, WordPress and AI design tools", "HTML, CSS, Tailwind and AI design tools"],
+  ["build with HTML, CSS and WordPress", "build with HTML, CSS and Tailwind"],
+  ["websites with HTML, CSS and WordPress", "websites with HTML, CSS and Tailwind"],
+  ["HTML, CSS, Tailwind and WordPress to build", "HTML, CSS and Tailwind to build"],
+  ["WordPress Business Website", "Business Website"],
+  // Home
+  ["MySQL, WordPress, and modern frameworks", "MySQL, and modern frameworks"],
+  // Reviews: the students' own words are only shortened ("…"), never reworded.
+  ["HTML, CSS, JavaScript, and even WordPress. Within", "HTML, CSS, JavaScript… Within"],
+  ["Meta Ads, email marketing, and content strategy", "Meta Ads… and content strategy"],
+];
+const rewrite = (v) => {
+  if (typeof v === "string") return REWRITES.reduce((s, [a, b]) => s.replaceAll(a, b), v);
+  // List entries that are only about a removed topic are dropped whole.
+  if (Array.isArray(v)) return v.map(rewrite).filter((x) => !NOT_TAUGHT.test(typeof x === "string" ? x : (x?.title ?? "")));
+  if (v && typeof v === "object") return Object.fromEntries(Object.entries(v).map(([k, x]) => [k, rewrite(x)]));
+  return v;
+};
+for (const file of ["content/about.json", "content/home.json", "content/testimonials.json", ...["courses", "services", "patiala"].flatMap((d) => fs.readdirSync(`content/${d}`).map((f) => `content/${d}/${f}`))]) {
+  const before = fs.readFileSync(file, "utf8");
+  const d = rewrite(JSON.parse(before));
+  if (file.endsWith("home.json")) d.banner.icons = [...new Set(d.banner.icons.concat("nextjs"))]; // keeps the 4x4 logo grid full
+  if (d.slug === "best-digital-marketing-course-in-chandigarh")
+    for (const t of d.curriculum.tabs) for (const m of t.modules) if (m.title === "Email & WhatsApp") m.title = "WhatsApp Marketing";
+  if (d.slug === "digital-marketing-course-in-patiala") d.blocks[0].marquee = d.blocks[0].marquee.map((m) => (m === "Email & WhatsApp" ? "WhatsApp Marketing" : m));
+  // Module numbers and the headline counts must match what is still listed.
+  for (const b of d.blocks ?? []) {
+    if (b.type !== "modules") continue;
+    b.modules.forEach((m, i) => (m.number = String(i + 1).padStart(2, "0")));
+    const stat = d.blocks.find((x) => x.type === "highlights")?.items.find((i) => i.label === "Modules");
+    if (stat && parseInt(stat.value) > b.modules.length) stat.value = String(b.modules.length);
+  }
+  if (d.slug === "seo-course-in-patiala") d.blocks.find((b) => b.type === "highlights").items.find((i) => i.label === "SEO Tools").value = String(d.blocks.find((b) => b.type === "chips").chips.length);
+  const after = JSON.stringify(d, null, 2) + "\n";
+  if (after === before) continue;
+  fs.writeFileSync(file, after);
+  log.push(`${file}: removed Email Marketing / WordPress`);
+}
+
 console.log(log.length ? log.join("\n") : "fix-content: nothing to change");

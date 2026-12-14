@@ -50,7 +50,7 @@
             "Google Analytics 4",
             "AI for Marketing",
             "Content Marketing",
-            "Email & WhatsApp Marketing"
+            "WhatsApp Marketing"
           ],
           "hasCourseInstance": [
             {
@@ -185,7 +185,7 @@
         "AI Marketing",
         "Google Analytics 4",
         "Content Writing",
-        "Email & WhatsApp",
+        "WhatsApp Marketing",
         "Freelancing"
       ]
     },
@@ -317,8 +317,8 @@
         },
         {
           "number": "02",
-          "title": "Website Creation with WordPress",
-          "text": "Domain, hosting, WordPress setup and a landing page built without coding."
+          "title": "Website & Landing Page Setup",
+          "text": "Domain, hosting and a landing page built without coding."
         },
         {
           "number": "03",
@@ -362,8 +362,8 @@
         },
         {
           "number": "11",
-          "title": "Email & WhatsApp Marketing",
-          "text": "Email automation, WhatsApp Business API and broadcast campaigns."
+          "title": "WhatsApp Marketing",
+          "text": "WhatsApp Business API and broadcast campaigns."
         },
         {
           "number": "12",
@@ -432,7 +432,6 @@
         "Meta Ads Manager",
         "SEMrush",
         "Ahrefs",
-        "WordPress",
         "Canva",
         "CapCut",
         "ChatGPT",
@@ -646,8 +645,8 @@
         },
         {
           "icon": "mail",
-          "title": "HubSpot Content & Email",
-          "text": "Free HubSpot Academy certifications in inbound, content and email marketing."
+          "title": "HubSpot Content Marketing",
+          "text": "Free HubSpot Academy certifications in inbound and content marketing."
         },
         {
           "icon": "search",

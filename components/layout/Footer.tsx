@@ -3,12 +3,12 @@ import Image from "next/image";
 import { ArrowRight, Clock, Mail, MapPin, MessageCircle, Phone } from "lucide-react";
 import { BRANCHES, COURSES, LANGUAGES, SERVICES, SITE, waLink, type NavLink } from "@/lib/site";
 import { BrandLogos } from "@/components/ui/BrandLogos";
-import { SoonTag } from "@/components/sections/ComingSoon";
 import { SocialIcons } from "./SocialIcons";
 
 const COMPANY: NavLink[] = [
   { label: "About", href: "/about" },
   ...BRANCHES.map((b) => ({ label: `${b.city} Branch`, href: b.hub })),
+  { label: "Gallery", href: "/gallery" },
   { label: "Contact", href: "/contact-us" },
 ];
 
@@ -81,7 +81,6 @@ export function Footer() {
             <Link href="/" aria-label={`${SITE.name} — home`} className="inline-block">
               <Image src="/images/rank-logo.webp" alt={SITE.name} width={180} height={80} className="h-16 w-auto" />
             </Link>
-            <p className="mt-4 max-w-xs text-sm leading-relaxed text-muted">Empowering businesses &amp; careers with next-gen web &amp; marketing solutions</p>
             <ul className="mt-5 grid gap-1 text-sm text-muted lg:mt-6 lg:gap-3">
               {CONTACT.map(({ icon: I, text, text2, href }) => (
                 <li key={text}>
@@ -132,7 +131,6 @@ export function Footer() {
                 <h2 className="flex flex-wrap items-center gap-2.5 text-lg font-bold">
                   <MapPin className="size-5 text-accent" aria-hidden="true" />
                   {b.city} Branch
-                  {b.comingSoon ? <SoonTag className="font-sans tracking-normal" /> : null}
                 </h2>
                 <Link href={b.hub} className="-my-2 inline-flex min-h-11 shrink-0 items-center gap-1.5 text-sm font-semibold text-accent hover:text-brand">
                   View branch <ArrowRight className="size-4" aria-hidden="true" />

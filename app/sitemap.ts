@@ -19,6 +19,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...BRANCHES.flatMap((b) => [entry(b.hub, 0.9), ...b.courses.map((c) => entry(c.href, 0.85))]),
     ...SERVICES.map((c) => entry(c.href, 0.8, "monthly")),
     entry("/about", 0.6, "monthly"),
+    entry("/gallery", 0.6, "weekly"),
     entry("/contact-us", 0.6, "monthly"),
   ];
 }

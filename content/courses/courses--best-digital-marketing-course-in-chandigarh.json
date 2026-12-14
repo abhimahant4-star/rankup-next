@@ -299,13 +299,11 @@
           },
           {
             "number": "4",
-            "title": "Email & WhatsApp",
+            "title": "WhatsApp Marketing",
             "subtitle": "2 Weeks",
             "topics": [
-              "Email Automation Flows",
               "WhatsApp Business API",
-              "Lead Nurturing Campaigns",
-              "Klaviyo & Mailchimp"
+              "Lead Nurturing Campaigns"
             ],
             "tag": "Automation"
           },
@@ -467,7 +465,7 @@
       {
         "icon": "bullhorn",
         "title": "Basic & Advanced Digital Marketing",
-        "text": "Learn SEO, Google Ads, Meta Ads, Social Media Marketing, Email Marketing, and advanced digital growth strategies."
+        "text": "Learn SEO, Google Ads, Meta Ads, Social Media Marketing, and advanced digital growth strategies."
       },
       {
         "icon": "check-circle",
@@ -593,7 +591,7 @@
       {
         "icon": "cubes",
         "name": "Content Management System",
-        "text": "WordPress, headless CMS"
+        "text": "Headless CMS"
       },
       {
         "icon": "mobile-alt",
@@ -640,7 +638,7 @@
       },
       {
         "q": "What topics are covered in the Digital Marketing training?",
-        "a": "We cover SEO, Google Ads, Meta Ads, Social Media Marketing, Content Marketing, Email Marketing, YouTube Marketing, Affiliate Marketing, AI tools, and complete online business growth strategies."
+        "a": "We cover SEO, Google Ads, Meta Ads, Social Media Marketing, Content Marketing, YouTube Marketing, Affiliate Marketing, AI tools, and complete online business growth strategies."
       },
       {
         "q": "Are there practical projects included in the course?",
@@ -685,7 +683,6 @@
           "Content Marketing",
           "Affiliate Marketing",
           "YouTube Marketing",
-          "Email Marketing",
           "Website Development",
           "Short Term Digital Marketing Course"
         ],
@@ -710,7 +707,6 @@
           "SEO Tutorials",
           "Google Ads Tutorials",
           "Social Media Tutorials",
-          "Email Marketing Tutorials",
           "YouTube Marketing Tutorials",
           "Website Optimization Tutorials",
           "AI Marketing Tutorials"

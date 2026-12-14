@@ -49,3 +49,8 @@ logo a label gets, so writing "Google Ads" in any chip, card or syllabus line sh
 
 `public/photos/*.webp` is made by `node scripts/photos.mjs <folder>` (one image per id in `lib/photos.ts`).
 `pickPhotos()` in `lib/photos.ts` chooses a photo from each card's title; `own-*` ids are the institute's own photos.
+
+## Gallery
+
+`npm run gallery -- <folder>` compresses the photos in a folder and puts them first on `/gallery`. File names become the
+descriptions, e.g. `annual-function-2026.jpg`; names containing "certificate" go to the Certification section. Remove a photo by deleting its entry in `content/gallery.json`.

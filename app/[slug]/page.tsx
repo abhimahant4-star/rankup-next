@@ -37,7 +37,7 @@ export default async function Page({ params }: PageProps<"/[slug]">) {
   ];
   return (
     <>
-      <BranchCourseTemplate page={page} city={branch.city} comingSoon={branch.comingSoon} crumbs={crumbs} />
+      <BranchCourseTemplate page={page} city={branch.city} crumbs={crumbs} />
       {page.jsonLd.map((ld, i) => (
         <JsonLd key={i} data={fixLdUrls(ld)} />
       ))}

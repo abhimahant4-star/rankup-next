@@ -24,8 +24,8 @@ const SOURCES = {
   linkedin: "logos:linkedin-icon", youtube: "logos:youtube-icon", pinterest: "logos:pinterest", behance: ["simple-icons:behance", "#1769FF"],
   dribbble: "logos:dribbble-icon", amazon: ["simple-icons:amazon", "#FF9900"],
   // Marketing
-  semrush: ["simple-icons:semrush", "#FF642D"], yoast: ["simple-icons:yoast", "#D87BB5"], hotjar: "logos:hotjar-icon",
-  mailchimp: "logos:mailchimp-freddie", shopify: "logos:shopify", wordpress: ["simple-icons:wordpress", W],
+  semrush: ["simple-icons:semrush", "#FF642D"], hotjar: "logos:hotjar-icon",
+  shopify: "logos:shopify",
   hubspot: ["simple-icons:hubspot", "#FF7A59"], intellij: "logos:intellij-idea",
   upwork: ["simple-icons:upwork", "#6FDA44"], fiverr: ["simple-icons:fiverr", "#1DBF73"],
   // Design

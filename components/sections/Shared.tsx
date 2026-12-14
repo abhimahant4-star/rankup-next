@@ -1,12 +1,13 @@
 import Image from "next/image";
 import { ArrowUpRight, Quote, Star } from "lucide-react";
 import { readJson } from "@/lib/content";
+import { GalleryGrid, type GalleryImage } from "./GalleryGrid";
 import { BrandLogo } from "@/components/ui/BrandLogos";
-import { Badge, Rich, Section, SectionHeader, StatGrid } from "@/components/ui/primitives";
+import { Badge, Button, Rich, Section, SectionHeader, StatGrid } from "@/components/ui/primitives";
 
 // Logos in the scrolling tools strip under "Our Work".
 const TOOL_LOGOS = [
-  "google-ads", "meta", "google-analytics", "instagram", "facebook", "wordpress", "shopify", "html5", "css3", "javascript", "react",
+  "google-ads", "meta", "google-analytics", "instagram", "facebook", "shopify", "html5", "css3", "javascript", "react",
   "nextjs", "nodejs", "mongodb", "php", "python", "figma", "photoshop", "illustrator", "canva", "openai", "claude", "gemini",
 ];
 
@@ -24,7 +25,6 @@ type OurWork = {
   stats: { value: string; label: string }[];
   projects: { link?: string; badge: string; title: string; service: string; text: string; image: string }[];
 };
-type Gallery = { images: { src: string; alt: string }[] };
 
 const sizes: Record<string, [number, number]> = {
   "/images/firstwork.webp": [1400, 680],
@@ -32,23 +32,6 @@ const sizes: Record<string, [number, number]> = {
   "/images/strat-up.webp": [1400, 674],
   "/images/bloodcare.webp": [1400, 678],
   "/images/corprote.webp": [1400, 668],
-};
-
-// Real pixel sizes of the compressed gallery images (prevents layout shift).
-const GALLERY_SIZES: Record<string, [number, number]> = {
-  "/images/one.jpeg": [1200, 1600],
-  "/images/two.jpeg": [1250, 1600],
-  "/images/three.jpeg": [1370, 1600],
-  "/images/four.jpeg": [1400, 1575],
-  "/images/five.jpeg": [1400, 1491],
-  "/images/newone.jpeg": [1280, 960],
-  "/images/newtwo.jpeg": [960, 1280],
-  "/images/newthree.jpeg": [960, 1280],
-  "/images/newfour.jpeg": [1280, 960],
-  "/images/new-one.jpg": [1400, 1867],
-  "/images/new-two.jpg": [1400, 1867],
-  "/images/new-three.jpg": [1400, 1867],
-  "/images/new-four.jpg": [1400, 1744],
 };
 
 export function Testimonials() {
@@ -145,25 +128,15 @@ export function OurWork() {
   );
 }
 
+/** Short photo preview on the home and course pages; the full set is on /gallery. */
 export function Gallery({ badge, title }: { badge?: string; title?: string }) {
-  const g = readJson<Gallery>("gallery.json");
+  const { images } = readJson<{ images: GalleryImage[] }>("gallery.json");
   return (
     <Section id="gallery">
       <SectionHeader badge={badge ?? "digital showcase"} title={title ?? "High-Tech <span>Gallery</span> • Moments of Excellence"} />
-      <div className="columns-2 gap-4 md:columns-3 lg:columns-4" data-stagger>
-        {g.images.map((img, i) => (
-          <figure key={img.src} className="card mb-4 break-inside-avoid overflow-hidden p-0">
-            <Image
-              src={img.src.replace(/\.(jpe?g|png)$/, ".webp")}
-              alt={img.alt || `Rank Up Digitaly students and events ${i + 1}`}
-              width={GALLERY_SIZES[img.src]?.[0] ?? 1200}
-              height={GALLERY_SIZES[img.src]?.[1] ?? 1600}
-              sizes="(min-width: 1024px) 25vw, (min-width: 768px) 33vw, 50vw"
-              loading="lazy"
-              className="h-auto w-full transition-transform duration-500 hover:scale-105"
-            />
-          </figure>
-        ))}
+      <GalleryGrid images={images.slice(0, 8)} />
+      <div className="mt-8 flex justify-center">
+        <Button href="/gallery">View Full Gallery</Button>
       </div>
     </Section>
   );
