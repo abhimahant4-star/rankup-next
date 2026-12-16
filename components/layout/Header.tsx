@@ -71,7 +71,7 @@ export function Header() {
                 <Mail className="size-3.5 text-brand" aria-hidden="true" /> {SITE.email}
               </a>
             </div>
-            <span>Mohali · Chandigarh · Patiala · Kharar</span>
+            <span>Mohali · Patiala · Kharar</span>
           </div>
         </div>
 

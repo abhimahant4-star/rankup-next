@@ -1,6 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
-import { ArrowRight, Clock, Mail, MapPin, Phone } from "lucide-react";
+import { ArrowRight, Clock, Lock, Mail, MapPin, Phone } from "lucide-react";
 import { WhatsAppIcon } from "@/components/ui/WhatsAppIcon";
 import { BRANCHES, COURSES, LANGUAGES, SERVICES, SITE, waLink, type NavLink } from "@/lib/site";
 import { BrandLogos } from "@/components/ui/BrandLogos";
@@ -158,7 +158,19 @@ export function Footer() {
         {/* Right padding keeps the text clear of the floating call/WhatsApp buttons. */}
         <div className="mt-10 flex flex-col gap-2 border-t border-line pt-6 text-xs text-muted sm:flex-row sm:justify-between sm:pr-20">
           <p>© {new Date().getFullYear()} Rank Up Digitaly — Your Growth Partner</p>
-          <p>Mohali · Chandigarh · Patiala · Kharar</p>
+          <div className="flex items-center gap-4">
+            <p>Mohali · Patiala · Kharar</p>
+            {/* Staff portal: always a new tab, so the public site stays open. */}
+            <a
+              href="/admin"
+              target="_blank"
+              rel="noopener nofollow"
+              className="inline-flex min-h-11 items-center gap-1.5 rounded-full border border-line px-3 font-semibold text-muted transition-colors hover:border-brand hover:text-brand"
+            >
+              <Lock className="size-3.5" aria-hidden="true" />
+              Admin
+            </a>
+          </div>
         </div>
       </div>
     </footer>
