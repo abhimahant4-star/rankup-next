@@ -16,13 +16,22 @@ export const STEP_TEXT: Record<Step, string> = {
  * Face-embedding distance below which two faces count as the same person (face-api.js scale; 0.6 is its loose default).
  * Measured on the institute gallery: same person 0.15–0.30 across photos, different people 0.52–0.69.
  */
-export const MATCH_DISTANCE = 0.45;
+export const MATCH_DISTANCE = 0.5;
 /** Share of frames that must match the registered face. */
 export const MATCH_SHARE = 0.8;
 /** Two different teachers' faces must be at least this far apart to register. */
 export const DUPLICATE_DISTANCE = 0.4;
-/** Registration samples (straight, turned, tilted) must all be this close to each other: below the 0.52 seen between different people. */
-export const SAMPLE_DISTANCE = 0.5;
+/**
+ * Registration samples (straight, turned left/right, chin up) on a real phone camera spread more than
+ * photos do, so each sample must be within this distance of one anchor sample (face-api.js same-person limit).
+ */
+export const SAMPLE_DISTANCE = 0.6;
+/** While capturing, a new sample must be this close to the first (straight) sample, else it is retaken. */
+export const CAPTURE_DISTANCE = 0.55;
+
+/** True when one sample is within SAMPLE_DISTANCE of all the others (all samples are one person). */
+export const samplesAgree = (samples: ArrayLike<number>[]) =>
+  samples.some((a) => samples.every((b) => distance(a, b) <= SAMPLE_DISTANCE));
 export const MIN_SCORE = 0.5;
 
 export function distance(a: ArrayLike<number>, b: ArrayLike<number>) {

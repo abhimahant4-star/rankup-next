@@ -8,9 +8,9 @@ import { api } from "../api";
 import { Alert, btn, Panel } from "../ui";
 import { CameraView, useCamera } from "./Camera";
 import { analyse, loadFaceApi } from "./engine";
-import { distance } from "@/lib/liveness";
+import { CAPTURE_DISTANCE, distance } from "@/lib/liveness";
 
-const PROMPTS = ["Look straight at the camera", "Turn your head slightly to the left", "Turn your head slightly to the right", "Tilt your chin slightly up", "Look straight at the camera again"];
+const PROMPTS = ["Look straight at the camera", "Turn your head a little to the left", "Turn your head a little to the right", "Lift your chin a little", "Look straight at the camera again"];
 
 /** Admin captures 5 face samples of a teacher and saves them as the teacher's face template. */
 export function FaceRegister({ teacherId, name, registered }: { teacherId: string; name: string; registered: boolean }) {
@@ -37,6 +37,7 @@ export function FaceRegister({ teacherId, name, registered }: { teacherId: strin
       running.current = true;
       const got: number[][] = [];
       let promptAt = performance.now();
+      let prev: number[] | null = null;
       while (running.current && got.length < PROMPTS.length) {
         const a = await analyse(faceapi, cam.videoRef.current!);
         if (!running.current) break;
@@ -53,12 +54,28 @@ export function FaceRegister({ teacherId, name, registered }: { teacherId: strin
           setTone("amber");
           setHint("Face not clear. Improve the light.");
         } else {
-          setTone("brand");
-          setHint(PROMPTS[got.length]);
+          const d = a.frame!.descriptor;
+          // Only a steady frame counts (two frames in a row that agree), not one blurred by movement.
+          const steady = prev !== null && distance(d, prev) < 0.3;
+          prev = d;
+          // Every sample must look like the first, straight one; otherwise this prompt is retaken.
+          const sameFace = !got.length || distance(d, got[0]) <= CAPTURE_DISTANCE;
+          const waited = performance.now() - promptAt;
+          if (!sameFace && waited > 12000) {
+            // The first sample was probably poor: start again from the straight sample.
+            got.length = 0;
+            setSamples([]);
+            promptAt = performance.now();
+            setTone("amber");
+            setHint("Let us start again. Look straight at the camera and hold still.");
+            continue;
+          }
+          setTone(sameFace || waited < 4000 ? "brand" : "amber");
+          setHint(sameFace || waited < 4000 ? PROMPTS[got.length] : "Hold still, face the light and turn only a little.");
           // Give the teacher a moment to follow each prompt, and keep samples distinct.
-          const fresh = !got.length || distance(a.frame!.descriptor, got.at(-1)!) > 0.06;
-          if (performance.now() - promptAt > 1200 && fresh) {
-            got.push(a.frame!.descriptor);
+          const fresh = !got.length || distance(d, got.at(-1)!) > 0.06;
+          if (waited > 1200 && steady && sameFace && fresh) {
+            got.push(d);
             setSamples([...got]);
             promptAt = performance.now();
           }
