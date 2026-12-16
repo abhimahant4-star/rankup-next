@@ -5,6 +5,7 @@ import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import { FloatingActions } from "@/components/layout/FloatingActions";
 import { ScholarshipPopup } from "@/components/layout/ScholarshipPopup";
+import { SiteOnly } from "@/components/layout/SiteOnly";
 import { Motion } from "@/components/motion/Motion";
 import { ParticleField } from "@/components/motion/Particles";
 import { JsonLd } from "@/components/JsonLd";
@@ -50,14 +51,18 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           <div className="absolute -left-40 -top-40 size-[520px] rounded-full bg-brand/15 blur-[140px]" />
           <div className="absolute -right-40 top-1/3 size-[460px] rounded-full bg-accent/10 blur-[150px]" />
         </div>
-        <ParticleField />
-        <Header />
+        <SiteOnly>
+          <ParticleField />
+          <Header />
+        </SiteOnly>
         <main id="main">{children}</main>
-        <Footer />
-        <FloatingActions />
-        <ScholarshipPopup />
-        <Motion />
-        <JsonLd data={organizationLd()} />
+        <SiteOnly>
+          <Footer />
+          <FloatingActions />
+          <ScholarshipPopup />
+          <Motion />
+          <JsonLd data={organizationLd()} />
+        </SiteOnly>
       </body>
     </html>
   );

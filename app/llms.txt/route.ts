@@ -34,6 +34,7 @@ export function GET() {
     "## About",
     line("/about", "About Rank Up Digitaly"),
     line("/gallery", "Gallery"),
+    line("/blog", "Blog: guides on digital marketing, SEO, web development and IT careers"),
     "",
   ].join("\n");
   return new Response(text, { headers: { "Content-Type": "text/plain; charset=utf-8" } });

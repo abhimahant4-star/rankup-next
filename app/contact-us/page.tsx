@@ -73,7 +73,7 @@ export default function ContactPage() {
                     <h2 className="font-semibold">{c.title}</h2>
                     {c.lines.map((l, i) =>
                       c.links?.[i] ? (
-                        <a key={l} href={c.links[i]} className="block py-1 text-sm text-muted hover:text-brand">
+                        <a key={l} href={c.links[i]} className="flex min-h-11 items-center text-sm text-muted hover:text-brand">
                           {l}
                         </a>
                       ) : (
