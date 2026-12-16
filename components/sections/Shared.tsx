@@ -28,6 +28,7 @@ type OurWork = {
 
 const sizes: Record<string, [number, number]> = {
   "/images/firstwork.webp": [1400, 680],
+  "/images/college-universe.webp": [1400, 680],
   "/images/a1pro.webp": [1400, 669],
   "/images/strat-up.webp": [1400, 674],
   "/images/bloodcare.webp": [1400, 678],

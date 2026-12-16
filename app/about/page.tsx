@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
-import { ArrowUpRight, Award, MonitorPlay, Briefcase, Trophy } from "lucide-react";
+import { ArrowUpRight, Award, MonitorPlay, Briefcase, MapPin, Navigation, Phone, Trophy } from "lucide-react";
 import Link from "next/link";
 import { readJson } from "@/lib/content";
-import { SITE } from "@/lib/site";
+import { BRANCHES, COURSES, LANGUAGES, SITE } from "@/lib/site";
 import { breadcrumbLd, pageMetadata } from "@/lib/seo";
 import type { Meta } from "@/lib/types";
 import { Badge, Button, Chip, Container, Rich, Section } from "@/components/ui/primitives";
@@ -56,6 +56,31 @@ const MISSION_PHOTOS: PhotoId[] = ["own-office", "own-students"];
 const VALUE_PHOTOS: PhotoId[] = ["own-practice", "seo", "own-guidance", "own-class", "own-batch"];
 const WHY_PHOTOS: PhotoId[] = ["lead-generation", "training", "own-certificate", "own-counselling"];
 const WHY_ICONS = [Trophy, MonitorPlay, Award, Briefcase];
+
+/** All three branches. Mohali is the main institute; its courses are the main course pages. */
+const ALL_BRANCHES: { city: string; tag: string; address: string; note: string; photo: PhotoId; courses: number; href: string; cta: string; external?: boolean }[] = [
+  {
+    city: "Mohali",
+    tag: "Main Branch",
+    address: `${SITE.address.street}, Mohali, Punjab`,
+    note: "Serving Chandigarh, Mohali and the Tricity",
+    photo: "own-office",
+    courses: COURSES.length + LANGUAGES.length,
+    href: "https://www.google.com/maps/search/?api=1&query=Rank+Up+Digitaly+Sohana+Mohali",
+    cta: "Get Directions",
+    external: true,
+  },
+  ...BRANCHES.map((b) => ({
+    city: b.city,
+    tag: "Branch",
+    address: `${b.city}, Punjab ${b.postalCode}`,
+    note: `Serving ${b.city} and nearby towns`,
+    photo: `branch-${b.key}` as PhotoId,
+    courses: b.courses.length,
+    href: b.hub,
+    cta: `Explore ${b.city} Branch`,
+  })),
+];
 
 function Head({ label, title, center }: { label: string; title: string; center?: boolean }) {
   return (
@@ -242,6 +267,47 @@ export default function AboutPage() {
               </article>
             );
           })}
+        </div>
+      </Section>
+
+      <Section id="branches">
+        <Head label="Our Branches" title="Learn at a branch <span>near you</span>" />
+        <div className="grid gap-5 lg:grid-cols-3" data-stagger>
+          {ALL_BRANCHES.map((b) => (
+            <article key={b.city} className="card group flex flex-col overflow-hidden">
+              <CardPhoto id={b.photo} />
+              <div className="flex flex-1 flex-col p-6">
+                <div className="flex items-center justify-between gap-3">
+                  <h3 className="flex items-center gap-2 text-2xl font-bold">
+                    <MapPin className="size-6 text-accent" aria-hidden="true" />
+                    {b.city}
+                  </h3>
+                  <span className={`rounded-full px-3 py-1 text-xs font-semibold ${b.tag === "Main Branch" ? "bg-brand text-brand-ink" : "border border-accent/50 text-accent"}`}>{b.tag}</span>
+                </div>
+                <p className="mt-4 text-sm text-text/90">{b.address}</p>
+                <p className="mt-1 text-sm text-muted">{b.note}</p>
+                <ul className="mt-5 grid gap-2 text-sm text-muted">
+                  <li className="flex items-center gap-2">
+                    <Award className="size-4 text-brand" aria-hidden="true" /> {b.courses} practical courses
+                  </li>
+                  <li>
+                    <a href={SITE.phoneHref} className="flex min-h-11 items-center gap-2 hover:text-brand">
+                      <Phone className="size-4 text-brand" aria-hidden="true" /> {SITE.phone}
+                    </a>
+                  </li>
+                </ul>
+                <div className="mt-auto pt-6">
+                  {b.external ? (
+                    <a href={b.href} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-12 items-center gap-2 rounded-full bg-brand px-6 text-sm font-semibold text-brand-ink transition-shadow hover:shadow-[0_0_28px_-4px_rgba(57,255,20,0.8)]">
+                      <Navigation className="size-4" aria-hidden="true" /> {b.cta}
+                    </a>
+                  ) : (
+                    <Button href={b.href}>{b.cta}</Button>
+                  )}
+                </div>
+              </div>
+            </article>
+          ))}
         </div>
       </Section>
 

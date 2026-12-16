@@ -45,6 +45,13 @@ body {
   overflow-x: hidden;
 }
 
+/* Room for the fixed quick-contact bar on phones (components/layout/FloatingActions.tsx), so it never hides the footer. */
+@media (max-width: 767px) {
+  body {
+    padding-bottom: calc(4rem + env(safe-area-inset-bottom));
+  }
+}
+
 h1,
 h2,
 h3,

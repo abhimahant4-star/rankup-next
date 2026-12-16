@@ -1,7 +1,7 @@
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { getCourse, getCourses } from "@/lib/content";
-import { breadcrumbLd, courseLd, faqLd, pageMetadata } from "@/lib/seo";
+import { breadcrumbLd, courseLd, faqLd, pageMetadata, seoFor } from "@/lib/seo";
 import { JsonLd } from "@/components/JsonLd";
 import { CourseTemplate } from "./CourseTemplate";
 
@@ -30,7 +30,7 @@ export function courseRoute(section: Section) {
     return (
       <>
         <CourseTemplate page={page} crumbs={crumbs} />
-        <JsonLd data={courseLd({ name: page.hero.title, description: page.meta.description, path, city: "Mohali / Chandigarh" })} />
+        <JsonLd data={courseLd({ name: page.hero.title, description: seoFor(path)?.description ?? page.meta.description, path, city: "Mohali / Chandigarh" })} />
         {page.faq ? <JsonLd data={faqLd(page.faq.items)} /> : null}
         <JsonLd data={breadcrumbLd(crumbs)} />
       </>

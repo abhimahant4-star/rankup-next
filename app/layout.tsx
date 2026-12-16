@@ -4,6 +4,7 @@ import "./globals.css";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import { FloatingActions } from "@/components/layout/FloatingActions";
+import { ScholarshipPopup } from "@/components/layout/ScholarshipPopup";
 import { Motion } from "@/components/motion/Motion";
 import { ParticleField } from "@/components/motion/Particles";
 import { JsonLd } from "@/components/JsonLd";
@@ -32,6 +33,8 @@ export const metadata: Metadata = {
 export const viewport: Viewport = {
   themeColor: "#030503",
   colorScheme: "dark",
+  // Lets the phone action bar sit above the iPhone home indicator (env(safe-area-inset-bottom)).
+  viewportFit: "cover",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
@@ -52,6 +55,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <main id="main">{children}</main>
         <Footer />
         <FloatingActions />
+        <ScholarshipPopup />
         <Motion />
         <JsonLd data={organizationLd()} />
       </body>

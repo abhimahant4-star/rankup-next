@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
-import { ArrowRight, Clock, Mail, MapPin, MessageCircle, Phone } from "lucide-react";
+import { ArrowRight, Clock, Mail, MapPin, Phone } from "lucide-react";
+import { WhatsAppIcon } from "@/components/ui/WhatsAppIcon";
 import { BRANCHES, COURSES, LANGUAGES, SERVICES, SITE, waLink, type NavLink } from "@/lib/site";
 import { BrandLogos } from "@/components/ui/BrandLogos";
 import { SocialIcons } from "./SocialIcons";
@@ -14,9 +15,10 @@ const COMPANY: NavLink[] = [
 
 const CONTACT: { icon: typeof Phone; text: string; text2?: string; href?: string }[] = [
   { icon: Phone, text: SITE.phone, href: SITE.phoneHref },
+  { icon: Phone, text: SITE.phone2, href: SITE.phone2Href },
   { icon: Mail, text: SITE.email, href: `mailto:${SITE.email}` },
   { icon: MapPin, text: "SCO 78, near Sohana Gurudwara, Mohali" },
-  { icon: Clock, text: "Mon - Sat: 9:00 AM - 8:00 PM", text2: "Sunday: 10:00 AM - 4:00 PM" },
+  { icon: Clock, text: "Mon - Sat: 9:00 AM - 8:00 PM", text2: "Sunday: Closed" },
 ];
 
 const linkClass = "inline-flex items-center gap-2.5 py-2.5 lg:py-1.5 text-sm text-muted transition-colors hover:text-brand";
@@ -67,7 +69,7 @@ export function Footer() {
               rel="noopener noreferrer"
               className="inline-flex min-h-12 items-center gap-2 rounded-full bg-brand px-6 text-sm font-semibold text-brand-ink transition-shadow hover:shadow-[0_0_28px_-4px_rgba(57,255,20,0.8)]"
             >
-              <MessageCircle className="size-4" aria-hidden="true" /> Chat on WhatsApp
+              <WhatsAppIcon className="size-4" /> Chat on WhatsApp
             </a>
             <Link href="/contact-us" className="inline-flex min-h-12 items-center gap-2 rounded-full border border-line-strong px-6 text-sm font-semibold transition-colors hover:border-brand hover:text-brand">
               Book a Free Demo
@@ -154,7 +156,7 @@ export function Footer() {
 
         {/* Right padding keeps the text clear of the floating call/WhatsApp buttons. */}
         <div className="mt-10 flex flex-col gap-2 border-t border-line pt-6 text-xs text-muted sm:flex-row sm:justify-between sm:pr-20">
-          <p>© {new Date().getFullYear()} Rank Up Digitaly — Built for Ambitious Growth</p>
+          <p>© {new Date().getFullYear()} Rank Up Digitaly — Your Growth Partner</p>
           <p>Mohali · Chandigarh · Patiala · Kharar</p>
         </div>
       </div>

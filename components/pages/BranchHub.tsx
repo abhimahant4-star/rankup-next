@@ -2,7 +2,7 @@ import Link from "next/link";
 import { ArrowUpRight, CalendarCheck, CircleCheck, GraduationCap, MapPin, MonitorSmartphone, Phone, Sparkles, Users } from "lucide-react";
 import { getBranchPages } from "@/lib/content";
 import { getBranch, SITE, waLink, type BranchKey } from "@/lib/site";
-import { abs, breadcrumbLd, faqLd, orgId } from "@/lib/seo";
+import { abs, breadcrumbLd, faqLd, HOURS, ogImage, orgId } from "@/lib/seo";
 import { Badge, Button, Chip, Container, IconBox, Section, SectionHeader } from "@/components/ui/primitives";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { CardPhoto } from "@/components/ui/CardPhoto";
@@ -204,6 +204,8 @@ export function BranchHub({ branchKey, copy }: { branchKey: BranchKey; copy: Hub
           email: SITE.email,
           address: { "@type": "PostalAddress", addressLocality: city, addressRegion: "Punjab", postalCode, addressCountry: "IN" },
           parentOrganization: { "@id": orgId },
+          image: abs(ogImage(hub)),
+          openingHoursSpecification: HOURS.map((h) => ({ "@type": "OpeningHoursSpecification", dayOfWeek: h.days, opens: h.opens, closes: h.closes })),
           hasOfferCatalog: {
             "@type": "OfferCatalog",
             name: `Courses in ${city}`,

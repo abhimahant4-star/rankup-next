@@ -64,6 +64,9 @@ export function Header() {
               <a href={SITE.phoneHref} className="flex h-9 items-center gap-1.5 hover:text-brand">
                 <Phone className="size-3.5 text-brand" aria-hidden="true" /> {SITE.phone}
               </a>
+              <a href={SITE.phone2Href} className="hidden h-9 items-center gap-1.5 hover:text-brand lg:flex">
+                <Phone className="size-3.5 text-brand" aria-hidden="true" /> {SITE.phone2}
+              </a>
               <a href={`mailto:${SITE.email}`} className="flex h-9 items-center gap-1.5 hover:text-brand">
                 <Mail className="size-3.5 text-brand" aria-hidden="true" /> {SITE.email}
               </a>
@@ -235,6 +238,9 @@ export function Header() {
           </Link>
           <a href={SITE.phoneHref} className="mt-3 inline-flex min-h-12 items-center justify-center gap-2 rounded-full border border-line-strong font-semibold">
             <Phone className="size-4" aria-hidden="true" /> {SITE.phone}
+          </a>
+          <a href={SITE.phone2Href} className="mt-3 inline-flex min-h-12 items-center justify-center gap-2 rounded-full border border-line-strong font-semibold">
+            <Phone className="size-4" aria-hidden="true" /> {SITE.phone2}
           </a>
         </div>
       </div>

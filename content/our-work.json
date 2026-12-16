@@ -25,6 +25,14 @@
       "image": "/images/firstwork.png"
     },
     {
+      "link": "https://collage-universe.vercel.app/",
+      "badge": "Education",
+      "title": "College Universe",
+      "service": "Website Design + Build",
+      "text": "Admissions website for an online degree counselling brand, comparing UGC-entitled programmes from CU, LPU, DBU and GKU Online with fees, scholarships and free counselling enquiries.",
+      "image": "/images/college-universe.webp"
+    },
+    {
       "badge": "E-Commerce",
       "title": "High-Converting E-Commerce Store",
       "service": "Performance Marketing + CRO",

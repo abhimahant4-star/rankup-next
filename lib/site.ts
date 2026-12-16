@@ -7,6 +7,9 @@ export const SITE = {
   phone: "+91 62846-86544",
   phoneHref: "tel:+916284686544",
   whatsapp: "916284686544",
+  // Second number (calls). WhatsApp stays on the main number.
+  phone2: "+91 96536-75538",
+  phone2Href: "tel:+919653675538",
   email: "rankupdigitaly@gmail.com",
   address: {
     street: "SCO 78, near Sohana Gurudwara",

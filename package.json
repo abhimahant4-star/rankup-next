@@ -11,7 +11,8 @@
     "assets": "node scripts/assets.mjs",
     "logos": "node scripts/logos.mjs",
     "card-art": "node scripts/card-art.mjs",
-    "gallery": "node scripts/gallery.mjs"
+    "gallery": "node scripts/gallery.mjs",
+    "og-images": "node scripts/og-images.mjs"
   },
   "dependencies": {
     "@tsparticles/engine": "^4.6.0",

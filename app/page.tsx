@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import { ArrowRight, ArrowUpRight, Check, Clock, MapPin, PhoneCall, Rocket, ShieldCheck } from "lucide-react";
 import { readJson } from "@/lib/content";
 import { BRANCHES, COURSES, LANGUAGES, SITE } from "@/lib/site";
-import { faqLd, pageMetadata } from "@/lib/seo";
+import { faqLd, pageMetadata, websiteLd } from "@/lib/seo";
 import type { Benefits, CoursePage, FaqMaster, Meta } from "@/lib/types";
 import { Badge, Button, Container, IconBox, Rich, Section, SectionHeader } from "@/components/ui/primitives";
 import { Icon } from "@/components/ui/Icon";
@@ -328,6 +328,7 @@ export default function HomePage() {
 
       <LaunchContact context="Home page — business enquiry" />
       <JsonLd data={faqLd(faq.items)} />
+      <JsonLd data={websiteLd()} />
     </>
   );
 }

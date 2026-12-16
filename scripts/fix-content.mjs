@@ -105,6 +105,10 @@ const REWRITES = [
   ["websites with HTML, CSS and WordPress", "websites with HTML, CSS and Tailwind"],
   ["HTML, CSS, Tailwind and WordPress to build", "HTML, CSS and Tailwind to build"],
   ["WordPress Business Website", "Business Website"],
+  // About page badge lists every branch, not only the Mohali address.
+  ["SCO 78, Mohali, Punjab", "Mohali · Patiala · Kharar, Punjab"],
+  // The institute is closed on Sunday.
+  ["Sunday: 10:00 AM - 4:00 PM", "Sunday: Closed"],
   // Home
   ["MySQL, WordPress, and modern frameworks", "MySQL, and modern frameworks"],
   // Reviews: the students' own words are only shortened ("…"), never reworded.
@@ -137,6 +141,22 @@ for (const file of ["content/about.json", "content/home.json", "content/testimon
   if (after === before) continue;
   fs.writeFileSync(file, after);
   log.push(`${file}: removed Email Marketing / WordPress`);
+}
+
+// 6. Second phone number in the contact details of the course and branch pages.
+for (const file of [...["courses", "patiala"].flatMap((d) => fs.readdirSync(`content/${d}`).map((f) => `content/${d}/${f}`))]) {
+  const before = fs.readFileSync(file, "utf8");
+  if (before.includes("9653675538") || before.includes("96536 75538")) continue;
+  const d = JSON.parse(before);
+  for (const c of d.contact?.info ?? []) if (c.lines.includes("+91 62846 86544")) c.lines.push("+91 96536 75538");
+  for (const b of d.blocks ?? [])
+    for (const r of b.rows ?? [])
+      if (r.text === '<a href="tel:+916284686544">+91 62846-86544</a>') r.text += '<br><a href="tel:+919653675538">+91 96536-75538</a>';
+  const after = JSON.stringify(d, null, 2) + "\n";
+  if (after !== before) {
+    fs.writeFileSync(file, after);
+    log.push(`${file}: added second phone number`);
+  }
 }
 
 console.log(log.length ? log.join("\n") : "fix-content: nothing to change");
