@@ -36,7 +36,7 @@ export default async function SettingsPage() {
         <Panel title="Attendance rules" className="xl:col-span-2">
           <ul className="grid list-disc gap-1.5 pl-5 text-sm text-muted">
             <li>One check-in and one check-out per teacher per day, using the server&apos;s clock in India time.</li>
-            <li>Each scan asks for a blink and a head turn in a random order, so a photo or a recorded video does not work.</li>
+            <li>Each scan asks for a small head turn, so a still photo does not work. The face must also match the registered face.</li>
             <li>A face matches when its distance to the registered template is below {MATCH_DISTANCE} in at least 80% of camera frames.</li>
             <li>Sunday is treated as a holiday in reports. Admin corrections always need a reason.</li>
           </ul>

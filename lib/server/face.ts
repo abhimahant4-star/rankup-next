@@ -44,7 +44,7 @@ export async function verifyAttempt(
   if (frames.some((f) => f.score < MIN_SCORE)) throw new HttpError(400, "Your face was not clear in every frame. Use better light and try again.");
 
   if (!stepsDone(frames, ch.steps)) {
-    throw new HttpError(422, "Liveness check failed: the requested head movement or blink was not seen. A live face is required, not a photo or video.");
+    throw new HttpError(422, "Liveness check failed: the head turn was not seen. Please turn your head a little to one side.");
   }
 
   const dists = frames.map((f) => bestDistance(f.descriptor, samples));

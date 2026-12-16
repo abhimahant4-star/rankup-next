@@ -18,7 +18,7 @@ const MAX_FRAMES = 110;
 const TIME_LIMIT_MS = 45000;
 
 /**
- * Face attendance: camera → steady single face → server challenge (blink + head turn in random order)
+ * Face attendance: camera → steady single face → server challenge (one small head turn to either side)
  * → frames sent to the server, which re-checks liveness and matches the face before saving the server time.
  */
 export function MarkAttendance({ action }: { action: Action }) {
@@ -57,7 +57,7 @@ export function MarkAttendance({ action }: { action: Action }) {
       setHint("Starting face recognition (the first scan can take up to 20 seconds)…");
       let steady = 0;
       const alignUntil = performance.now() + 45000;
-      while (running.current && steady < 3) {
+      while (running.current && steady < 2) {
         if (performance.now() > alignUntil) return fail("No clear face found. Sit in good light, face the camera and try again.");
         const a = await analyse(faceapi, video);
         const problem =
@@ -67,7 +67,7 @@ export function MarkAttendance({ action }: { action: Action }) {
               ? "Only you should be in front of the camera."
               : (a.size ?? 0) < 0.2
                 ? "Come a little closer."
-                : Math.abs(a.frame!.yaw) > 0.12
+                : Math.abs(a.frame!.yaw) > 0.2
                   ? "Look straight at the camera."
                   : "";
         steady = problem ? 0 : steady + 1;
@@ -108,8 +108,8 @@ export function MarkAttendance({ action }: { action: Action }) {
             setDoneSteps(stepIdx);
           }
         } else {
-          setHint("Look straight at the camera…");
-          if (++extra >= 3) break; // a few frames after the last step, so a blink's "eyes open again" is recorded
+          setHint("Done, look at the camera…");
+          if (++extra >= 2 && frames.length >= 6) break; // the server needs at least 6 frames
         }
       }
       if (!running.current) return;
@@ -185,7 +185,7 @@ export function MarkAttendance({ action }: { action: Action }) {
           <ul className="mb-5 grid list-disc gap-1.5 pl-5 text-sm text-muted">
             <li>Sit in good light and look straight at the camera.</li>
             <li>Remove mask or sunglasses. Only you should be in view.</li>
-            <li>You will be asked to blink and turn your head. This proves it is really you, not a photo.</li>
+            <li>You will be asked to turn your head a little to either side. This proves it is really you, not a photo.</li>
           </ul>
         )}
         {cam.error ? <div className="mb-4"><Alert>{cam.error}</Alert></div> : null}

@@ -3,10 +3,12 @@
  * (which re-checks every frame before marking attendance; the browser's verdict is never trusted).
  */
 
-export type Step = "blink" | "left" | "right";
+/** "turn" (either side) is what new challenges use; blink/left/right are kept for challenges already issued. */
+export type Step = "turn" | "blink" | "left" | "right";
 export type Frame = { t: number; descriptor: number[]; ear: number; yaw: number; score: number };
 
 export const STEP_TEXT: Record<Step, string> = {
+  turn: "Turn your head a little to either side",
   blink: "Close your eyes for a moment, then open them",
   left: "Slowly turn your head to your LEFT",
   right: "Slowly turn your head to your RIGHT",
@@ -84,9 +86,13 @@ export function findStep(frames: Frame[], step: Step, from = 0): number {
     }
     return -1;
   }
-  const centre = median(frames.slice(0, 4).map((f) => f.yaw));
+  const centre = median(frames.slice(0, 3).map((f) => f.yaw));
   for (let i = from; i < frames.length; i++) {
     const turn = frames[i].yaw - centre;
+    if (step === "turn") {
+      if (Math.abs(turn) > TURN_YAW) return i;
+      continue;
+    }
     if (step === "left" ? turn > 0.2 : turn < -0.2) return i;
   }
   return -1;
@@ -103,8 +109,14 @@ export function stepsDone(frames: Frame[], steps: Step[]) {
   return true;
 }
 
-/** Random challenge: a blink and a head turn, in random order. */
-export function randomSteps(rand: () => number): Step[] {
-  const turn: Step = rand() < 0.5 ? "left" : "right";
-  return rand() < 0.5 ? ["blink", turn] : [turn, "blink"];
+/**
+ * The challenge: one small head turn to either side (about 1–2 seconds). A blink step was dropped because
+ * the browser landmark model does not reliably see closed eyes on phone cameras, so real teachers failed it.
+ */
+export function randomSteps(_rand?: () => number): Step[] {
+  void _rand;
+  return ["turn"];
 }
+
+/** Yaw change (nose offset / eye distance) that counts as a head turn: a real small turn gives 0.25+. */
+export const TURN_YAW = 0.15;
