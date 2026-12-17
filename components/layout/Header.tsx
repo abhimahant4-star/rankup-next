@@ -56,7 +56,7 @@ export function Header() {
   return (
     <>
       <header
-        className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 ${stuck ? "bg-black/75 shadow-[0_10px_40px_-20px_rgba(57,255,20,0.35)] backdrop-blur-xl" : "bg-transparent"}`}
+        className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 ${stuck ? "bg-[#050805]/95 shadow-[0_10px_40px_-20px_rgba(57,255,20,0.35)]" : "bg-transparent"}`}
       >
         <div className={`hidden border-b border-line text-xs text-muted transition-all md:block ${stuck ? "h-0 overflow-hidden opacity-0" : "h-9 opacity-100"}`}>
           <div className="mx-auto flex h-9 max-w-[1200px] items-center justify-between px-6">

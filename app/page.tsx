@@ -115,11 +115,11 @@ export default function HomePage() {
       {/* HERO */}
       <section className="relative flex min-h-[92svh] items-center overflow-hidden pb-20 pt-40">
         <div className="pointer-events-none absolute inset-0 -z-10" aria-hidden="true">
-          <div className="absolute left-1/2 top-1/3 size-[640px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-brand/20 blur-[160px]" data-parallax="18" />
+          <div className="absolute left-1/2 top-1/3 size-[640px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-brand/20 blur-[160px]" />
           {HERO_LABELS.map(([t, left, top], i) => (
               <span
                 key={t}
-                className="absolute hidden items-center gap-2 whitespace-nowrap rounded-full border border-line bg-black/40 px-3 py-1.5 font-display text-xs text-text/80 backdrop-blur xl:flex [@media(max-height:640px)]:!hidden"
+                className="absolute hidden items-center gap-2 whitespace-nowrap rounded-full border border-line bg-[#070b07]/85 px-3 py-1.5 font-display text-xs text-text/80 xl:flex [@media(max-height:640px)]:!hidden"
                 style={{
                   left: `${left}%`,
                   top: `${top}%`,

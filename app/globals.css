@@ -113,10 +113,10 @@ p {
 /* Glass card used across the site */
 .card {
   position: relative;
-  background: linear-gradient(180deg, rgba(16, 24, 16, 0.82), rgba(8, 12, 8, 0.82));
+  /* No backdrop blur: re-blurring every card over the moving particles each frame slowed the page down. */
+  background: linear-gradient(180deg, rgba(16, 24, 16, 0.9), rgba(8, 12, 8, 0.9));
   border: 1px solid var(--line);
   border-radius: 20px;
-  backdrop-filter: blur(10px);
   transition:
     border-color 0.25s ease,
     transform 0.25s ease,
@@ -171,14 +171,6 @@ details[open] .faq-icon {
   transform: rotate(45deg);
 }
 
-html.lenis,
-html.lenis body {
-  height: auto;
-}
-.lenis.lenis-smooth {
-  scroll-behavior: auto !important;
-}
-
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
@@ -186,14 +178,6 @@ html.lenis body {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
-  }
-}
-
-/* Phones: re-blurring every card over the moving particles each frame is expensive, and cards are nearly opaque anyway. */
-@media (max-width: 767px) {
-  .card {
-    backdrop-filter: none;
-    background: linear-gradient(180deg, rgba(16, 24, 16, 0.92), rgba(8, 12, 8, 0.92));
   }
 }
 

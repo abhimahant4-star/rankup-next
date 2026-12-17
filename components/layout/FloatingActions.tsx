@@ -31,7 +31,7 @@ export function FloatingActions() {
           type="button"
           aria-label="Back to top"
           onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
-          className={`${btn} border border-line-strong bg-black/80 text-brand backdrop-blur ${showTop ? "opacity-100" : "pointer-events-none opacity-0"}`}
+          className={`${btn} border border-line-strong bg-[#050805]/95 text-brand ${showTop ? "opacity-100" : "pointer-events-none opacity-0"}`}
         >
           <ArrowUp className="size-5" aria-hidden="true" />
         </button>
@@ -45,7 +45,7 @@ export function FloatingActions() {
 
       <nav
         aria-label="Quick contact"
-        className="fixed inset-x-0 bottom-0 z-40 grid grid-cols-3 border-t border-line-strong bg-[#050805]/95 pb-[env(safe-area-inset-bottom)] backdrop-blur md:hidden"
+        className="fixed inset-x-0 bottom-0 z-40 grid grid-cols-3 border-t border-line-strong bg-[#050805] pb-[env(safe-area-inset-bottom)] md:hidden"
       >
         <Link href="/contact-us#enquiry" className={`${cell} bg-brand text-brand-ink active:bg-brand/80`}>
           <CalendarCheck className="size-5" aria-hidden="true" />
