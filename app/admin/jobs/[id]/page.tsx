@@ -7,6 +7,7 @@ import { getApplication } from "@/lib/server/jobs";
 import { dayKey, formatDay, formatTime } from "@/lib/time";
 import { btn, PageHeader, Panel } from "@/components/portal/ui";
 import { JobActions } from "@/components/portal/JobActions";
+import { JobDelete } from "@/components/portal/JobDelete";
 import { JobStatusPill } from "@/components/portal/JobStatusPill";
 import { WhatsAppIcon } from "@/components/ui/WhatsAppIcon";
 
@@ -65,6 +66,7 @@ export default async function AdminJobPage({ params }: PageProps<"/admin/jobs/[i
             <a href={`mailto:${a.email}`} className={btn.secondary}>
               <Mail className="size-4" aria-hidden="true" /> Email
             </a>
+            <JobDelete id={a.id} name={a.fullName} />
           </>
         }
       />
@@ -80,7 +82,7 @@ export default async function AdminJobPage({ params }: PageProps<"/admin/jobs/[i
           </dl>
         </Panel>
         <Panel title="Follow-up">
-          <JobActions id={a.id} name={a.fullName} status={a.status} notes={a.notes} />
+          <JobActions id={a.id} status={a.status} notes={a.notes} />
           {a.updatedBy ? <p className="mt-4 text-xs text-muted">Last updated by {a.updatedBy}</p> : null}
         </Panel>
       </div>

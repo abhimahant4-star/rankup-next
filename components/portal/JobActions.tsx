@@ -2,13 +2,13 @@
 
 import { useState, type FormEvent } from "react";
 import { useRouter } from "next/navigation";
-import { Save, Trash2 } from "lucide-react";
+import { Save } from "lucide-react";
 import { JOB_STATUS, JOB_STATUS_LABEL, type JobStatus } from "@/lib/jobs";
 import { api } from "./api";
 import { Alert, btn, Field, inputCls } from "./ui";
 
-/** Status, private notes and delete for one job application. */
-export function JobActions({ id, name, status, notes }: { id: string; name: string; status: JobStatus; notes: string }) {
+/** Status and private notes for one job application. */
+export function JobActions({ id, status, notes }: { id: string; status: JobStatus; notes: string }) {
   const router = useRouter();
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
@@ -26,19 +26,6 @@ export function JobActions({ id, name, status, notes }: { id: string; name: stri
     } catch (err) {
       setError((err as Error).message);
     } finally {
-      setBusy(false);
-    }
-  }
-
-  async function remove() {
-    if (!confirm(`Delete ${name}'s application? This cannot be undone.`)) return;
-    setBusy(true);
-    try {
-      await api(`/api/admin/jobs/${id}`, "DELETE");
-      router.push("/admin/jobs");
-      router.refresh();
-    } catch (err) {
-      setError((err as Error).message);
       setBusy(false);
     }
   }
@@ -61,9 +48,6 @@ export function JobActions({ id, name, status, notes }: { id: string; name: stri
       <div className="flex flex-wrap items-center gap-2">
         <button type="submit" disabled={busy} className={btn.primary}>
           <Save className="size-4" aria-hidden="true" /> Save
-        </button>
-        <button type="button" onClick={remove} disabled={busy} className={btn.danger}>
-          <Trash2 className="size-4" aria-hidden="true" /> Delete
         </button>
         <span role="status" className="text-sm text-brand">
           {saved ? "Saved" : ""}
