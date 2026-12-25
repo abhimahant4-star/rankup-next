@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState, type ReactNode } from "react";
-import Link from "next/link";
+import Link from "@/components/ui/SmartLink";
 import Image from "next/image";
 import { usePathname, useRouter } from "next/navigation";
 import {
@@ -108,7 +108,7 @@ export function PortalShell({ role, name, children }: { role: "admin" | "teacher
       </aside>
 
       {/* Phone top bar */}
-      <header className="sticky top-0 z-30 flex items-center justify-between border-b border-line bg-bg/90 px-4 py-2 backdrop-blur lg:hidden">
+      <header className="sticky top-0 z-30 flex items-center justify-between border-b border-line bg-bg px-4 py-2 lg:hidden">
         {brand}
         <button type="button" onClick={() => setOpen(true)} aria-label="Open menu" aria-expanded={open} className="grid size-11 place-items-center rounded-xl border border-line">
           <Menu className="size-5" aria-hidden="true" />

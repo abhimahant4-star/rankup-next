@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { redirect } from "next/navigation";
 import { connection } from "next/server";
 import Image from "next/image";
-import Link from "next/link";
+import Link from "@/components/ui/SmartLink";
 import { currentUser } from "@/lib/server/auth";
 import { isDbConfigured } from "@/lib/server/db";
 import { DbMissing } from "@/components/portal/DbMissing";

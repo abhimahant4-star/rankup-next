@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/ui/SmartLink";
 import { notFound } from "next/navigation";
 import { Pencil, ScanFace } from "lucide-react";
 import { requireRole } from "@/lib/server/auth";

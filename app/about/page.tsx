@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { ArrowUpRight, Award, MonitorPlay, Briefcase, MapPin, Navigation, Phone, Trophy } from "lucide-react";
-import Link from "next/link";
+import Link from "@/components/ui/SmartLink";
 import { readJson } from "@/lib/content";
 import { BRANCHES, COURSES, LANGUAGES, SITE } from "@/lib/site";
 import { breadcrumbLd, pageMetadata } from "@/lib/seo";
@@ -179,7 +179,7 @@ export default function AboutPage() {
         <div className="grid items-start gap-10 lg:grid-cols-[0.8fr_1.2fr]">
           <div className="card relative grid aspect-square place-items-center overflow-hidden border-line-strong" data-reveal>
             <div className="bg-grid absolute inset-0" aria-hidden="true" />
-            <div className="absolute size-2/3 rounded-full bg-brand/20 blur-3xl" aria-hidden="true" />
+            <div className="absolute size-2/3 glow text-brand/20" aria-hidden="true" />
             <div className="relative text-center">
               <span className="font-display text-8xl font-bold text-brand">{founder.initials}</span>
               <p className="mt-2 font-mono text-xs text-muted">{founder.role}</p>
@@ -334,7 +334,7 @@ export default function AboutPage() {
       <Section>
         <div className="relative overflow-hidden rounded-3xl border border-line-strong px-6 py-16 text-center sm:px-12" data-reveal>
           <div className="bg-grid absolute inset-0" aria-hidden="true" />
-          <div className="absolute left-1/2 top-0 size-96 -translate-x-1/2 rounded-full bg-brand/20 blur-3xl" aria-hidden="true" />
+          <div className="absolute left-1/2 top-0 size-96 -translate-x-1/2 glow text-brand/20" aria-hidden="true" />
           <div className="relative">
             <p className="font-mono text-sm text-brand">{cta.label}</p>
             <Rich as="h2" html={cta.title} className="mt-4 font-display text-5xl font-bold leading-[0.95] sm:text-7xl" />

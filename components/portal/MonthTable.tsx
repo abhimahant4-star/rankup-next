@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/ui/SmartLink";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import type { MonthDay, totalsOf } from "@/lib/server/attendance";
 import { addMonths, formatDay, formatDuration, formatMonth, formatTime, monthKey } from "@/lib/time";

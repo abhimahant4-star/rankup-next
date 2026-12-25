@@ -13,7 +13,7 @@ export function LaunchContact({ context }: { context: string }) {
     <Section id="contact">
       <div className="relative overflow-hidden rounded-3xl border border-line-strong p-6 sm:p-12">
         <div className="bg-grid absolute inset-0 opacity-60" aria-hidden="true" />
-        <div className="absolute -left-24 -top-24 size-72 rounded-full bg-brand/20 blur-3xl" aria-hidden="true" />
+        <div className="absolute -left-24 -top-24 size-72 glow text-brand/20" aria-hidden="true" />
         <div className="relative grid items-center gap-10 lg:grid-cols-2">
           <div data-reveal>
             <Rich as="h2" html={contact.title} className="font-display text-4xl font-bold uppercase sm:text-6xl" />

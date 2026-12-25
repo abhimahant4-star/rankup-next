@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/ui/SmartLink";
 import type { Metadata } from "next";
 import { BRANCHES, COURSES } from "@/lib/site";
 import { Button, Container } from "@/components/ui/primitives";

@@ -58,7 +58,7 @@ export function GroupSection({ g, courseName }: { g: NonNullable<CoursePage["gro
         <Rich as="h2" html={g.title} className="mt-4 text-3xl font-bold sm:text-4xl lg:text-5xl" />
       </div>
       <div className="relative mx-auto mt-10 max-w-3xl overflow-hidden rounded-3xl border border-brand/40 bg-gradient-to-br from-brand/15 via-black/40 to-accent/10 p-8 text-center sm:p-12" data-reveal>
-        <div className="absolute -right-16 -top-16 size-48 rounded-full bg-brand/20 blur-3xl" aria-hidden="true" />
+        <div className="absolute -right-16 -top-16 size-48 glow text-brand/20" aria-hidden="true" />
         <span className="relative mx-auto grid size-14 place-items-center rounded-2xl bg-brand text-brand-ink">
           <Users className="size-7" aria-hidden="true" />
         </span>

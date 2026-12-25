@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import Link from "next/link";
+import Link from "@/components/ui/SmartLink";
 import { ArrowUp, CalendarCheck, Phone } from "lucide-react";
 import { SITE, waLink } from "@/lib/site";
 import { WhatsAppIcon } from "@/components/ui/WhatsAppIcon";

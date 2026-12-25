@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/ui/SmartLink";
 import { CalendarCheck, Clock, LogIn, LogOut, ScanFace, Timer } from "lucide-react";
 import { requireRole } from "@/lib/server/auth";
 import { getTeacher } from "@/lib/server/teachers";

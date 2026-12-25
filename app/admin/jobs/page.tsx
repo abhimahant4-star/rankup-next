@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/ui/SmartLink";
 import { Briefcase, ExternalLink, Phone, Search } from "lucide-react";
 import { requireRole } from "@/lib/server/auth";
 import { listApplications } from "@/lib/server/jobs";

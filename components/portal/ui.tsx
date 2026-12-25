@@ -135,3 +135,15 @@ export function Avatar({ id, name, hasPhoto, size = "size-10" }: { id: string; n
     </span>
   );
 }
+
+/** Shown at once when a dashboard page is opened, while its data loads. */
+export function PageLoading() {
+  return (
+    <div role="status" className="grid animate-pulse gap-5">
+      <span className="sr-only">Loading</span>
+      <div className="h-9 w-56 rounded-lg bg-surface-2" />
+      <div className="h-28 rounded-2xl bg-surface-2" />
+      <div className="h-72 rounded-2xl bg-surface-2" />
+    </div>
+  );
+}

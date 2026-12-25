@@ -1,7 +1,7 @@
 "use client";
 
 import { useRef, useState } from "react";
-import Link from "next/link";
+import Link from "@/components/ui/SmartLink";
 import { useRouter } from "next/navigation";
 import { Camera, CircleCheck, Loader2, RotateCcw, Save, Trash2 } from "lucide-react";
 import { api } from "../api";

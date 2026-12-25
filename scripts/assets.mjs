@@ -28,8 +28,7 @@ console.log("logo", logo.width, logo.height);
 fs.mkdirSync(path.join(PUB, "icons"), { recursive: true });
 for (const f of fs.readdirSync(path.join(OLD, "icons"))) fs.copyFileSync(path.join(OLD, "icons", f), path.join(PUB, "icons", f));
 
-fs.mkdirSync(path.join(PUB, "videos"), { recursive: true });
-for (const f of ["one.mp4", "nine.mp4"]) fs.copyFileSync(path.join(OLD, "videos", f), path.join(PUB, "videos", f));
+// public/videos holds smaller re-encoded copies (960px, no sound) with a poster image each; the old originals were 5 to 10 MB.
 
 // Favicons for the App Router file conventions.
 fs.copyFileSync(path.join(OLD, "fav-icon", "U-favicon-64.png"), path.resolve("app", "icon.png"));

@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/ui/SmartLink";
 import type { Metadata } from "next";
 import { ArrowRight, ArrowUpRight, Check, Clock, MapPin, PhoneCall, Rocket, ShieldCheck } from "lucide-react";
 import { readJson } from "@/lib/content";
@@ -115,7 +115,7 @@ export default function HomePage() {
       {/* HERO */}
       <section className="relative flex min-h-[92svh] items-center overflow-hidden pb-20 pt-40">
         <div className="pointer-events-none absolute inset-0 -z-10" aria-hidden="true">
-          <div className="absolute left-1/2 top-1/3 size-[640px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-brand/20 blur-[160px]" />
+          <div className="absolute left-1/2 top-1/3 size-[640px] -translate-x-1/2 -translate-y-1/2 glow text-brand/20" />
           {HERO_LABELS.map(([t, left, top], i) => (
               <span
                 key={t}
@@ -285,7 +285,7 @@ export default function HomePage() {
           {BRANCHES.map((b) => (
             <div key={b.key} className="group relative overflow-hidden rounded-3xl border border-accent/40 bg-gradient-to-br from-accent/15 via-black/60 to-brand/10" data-reveal>
               <CardPhoto id={`branch-${b.key}`} className="aspect-[21/9]" />
-              <div className="absolute -right-24 -top-24 size-64 rounded-full bg-accent/15 blur-3xl" aria-hidden="true" />
+              <div className="absolute -right-24 -top-24 size-64 glow text-accent/15" aria-hidden="true" />
               <div className="relative p-6 sm:p-8">
                 <h3 className="flex items-center gap-3 text-2xl font-bold sm:text-3xl">
                   <MapPin className="size-7 text-accent" aria-hidden="true" />

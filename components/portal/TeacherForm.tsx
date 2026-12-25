@@ -1,7 +1,7 @@
 "use client";
 
 import { useRef, useState, type FormEvent } from "react";
-import Link from "next/link";
+import Link from "@/components/ui/SmartLink";
 import { useRouter } from "next/navigation";
 import { Camera, CircleCheck, KeyRound, Save, ScanFace, Trash2, UserRound } from "lucide-react";
 import { api, fieldErrors } from "./api";

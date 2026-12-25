@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/ui/SmartLink";
 import { ExternalLink, Newspaper, Plus, Search } from "lucide-react";
 import { requireRole } from "@/lib/server/auth";
 import { adminPosts, imageUrl } from "@/lib/server/blog";

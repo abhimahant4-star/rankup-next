@@ -48,8 +48,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         {/* Decorative background: grid, glow orbs and particle network. */}
         <div className="pointer-events-none fixed inset-0 -z-10" aria-hidden="true">
           <div className="bg-grid absolute inset-0" />
-          <div className="absolute -left-40 -top-40 size-[520px] rounded-full bg-brand/15 blur-[140px]" />
-          <div className="absolute -right-40 top-1/3 size-[460px] rounded-full bg-accent/10 blur-[150px]" />
+          <div className="absolute -left-40 -top-40 size-[520px] glow text-brand/15" />
+          <div className="absolute -right-40 top-1/3 size-[460px] glow text-accent/10" />
         </div>
         <SiteOnly>
           <ParticleField />

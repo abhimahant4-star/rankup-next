@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/ui/SmartLink";
 import { ArrowUpRight, CalendarCheck, CircleCheck, GraduationCap, MapPin, MonitorSmartphone, Phone, Sparkles, Users } from "lucide-react";
 import { getBranchPages } from "@/lib/content";
 import { getBranch, SITE, waLink, type BranchKey } from "@/lib/site";
@@ -43,7 +43,7 @@ export function BranchHub({ branchKey, copy }: { branchKey: BranchKey; copy: Hub
   return (
     <>
       <section className="relative overflow-hidden pb-16 pt-36 sm:pt-44">
-        <div className="pointer-events-none absolute right-0 top-20 -z-10 size-[520px] rounded-full bg-accent/15 blur-[140px]" aria-hidden="true" />
+        <div className="pointer-events-none absolute right-0 top-20 -z-10 size-[520px] glow text-accent/15" aria-hidden="true" />
         <Container>
           <Breadcrumbs items={crumbs} />
           <div className="grid items-end gap-10 lg:grid-cols-[1.3fr_0.7fr]">

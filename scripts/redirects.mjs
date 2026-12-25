@@ -58,5 +58,6 @@ const redirects = [["/index.html", "/"], ...oldFiles, ...pairs]
   .filter(([from]) => !seen.has(from) && seen.add(from))
   .map(([from, to]) => ({ source: escape(from), destination: to, permanent: true }));
 redirects.push({ source: "/:path(.*)\\.html", destination: "/:path", permanent: true });
-fs.writeFileSync(path.resolve("vercel.json"), JSON.stringify({ $schema: "https://openapi.vercel.sh/vercel.json", redirects }, null, 2) + "\n");
+// bom1 = Mumbai: the database is there too, so logins and the admin panel do not wait on trips to the US.
+fs.writeFileSync(path.resolve("vercel.json"), JSON.stringify({ $schema: "https://openapi.vercel.sh/vercel.json", regions: ["bom1"], redirects }, null, 2) + "\n");
 console.log(`${redirects.length} Vercel redirects written`);

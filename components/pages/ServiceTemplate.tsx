@@ -5,6 +5,7 @@ import { BrandLogos } from "@/components/ui/BrandLogos";
 import { CardPhoto } from "@/components/ui/CardPhoto";
 import { photoFor, pickPhotos } from "@/lib/photos";
 import { Faq } from "@/components/ui/Faq";
+import { LazyVideo } from "@/components/ui/LazyVideo";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { OurWork } from "@/components/sections/Shared";
 import { LaunchContact } from "@/components/sections/LaunchContact";
@@ -16,9 +17,7 @@ export function ServiceTemplate({ page, crumbs }: { page: ServicePage; crumbs: {
   return (
     <>
       <section className="relative overflow-hidden pb-20 pt-36 sm:pt-44">
-        <video className="absolute inset-0 -z-10 size-full object-cover opacity-25" autoPlay muted loop playsInline preload="metadata" aria-hidden="true">
-          <source src="/videos/one.mp4" type="video/mp4" />
-        </video>
+        <LazyVideo name="one" className="absolute inset-0 -z-10 size-full object-cover opacity-25" />
         <div className="absolute inset-0 -z-10 bg-gradient-to-b from-black/70 via-black/60 to-[var(--bg)]" aria-hidden="true" />
         <Container>
           <Breadcrumbs items={crumbs} />
@@ -66,9 +65,7 @@ export function ServiceTemplate({ page, crumbs }: { page: ServicePage; crumbs: {
             ) : null}
           </div>
           <div className="card overflow-hidden p-2 shadow-[0_40px_120px_-40px_rgba(57,255,20,0.5)]" data-reveal>
-            <video className="aspect-video w-full rounded-[14px] object-cover" autoPlay muted loop playsInline preload="none" aria-hidden="true">
-              <source src="/videos/nine.mp4" type="video/mp4" />
-            </video>
+            <LazyVideo name="nine" className="aspect-video w-full rounded-[14px] object-cover" />
           </div>
         </div>
       </Section>

@@ -52,7 +52,7 @@ export function ScholarshipPopup() {
       data-lenis-prevent
       onClose={() => localStorage.setItem(KEY, String(Date.now()))}
       onClick={(e) => e.target === e.currentTarget && close()}
-      className="m-auto max-h-[92dvh] w-[calc(100%-2rem)] max-w-md overflow-y-auto rounded-3xl border border-brand/40 bg-[#050805] p-0 text-text shadow-[0_0_80px_-20px_rgba(57,255,20,0.6)] backdrop:bg-black/75 backdrop:backdrop-blur-sm"
+      className="m-auto max-h-[92dvh] w-[calc(100%-2rem)] max-w-md overflow-y-auto rounded-3xl border border-brand/40 bg-[#050805] p-0 text-text shadow-[0_0_80px_-20px_rgba(57,255,20,0.6)] backdrop:bg-black/85"
     >
       <div className="relative overflow-hidden bg-gradient-to-br from-brand/25 via-black to-accent/10 px-6 pb-6 pt-8 text-center">
         <div className="bg-grid absolute inset-0 opacity-60" aria-hidden="true" />

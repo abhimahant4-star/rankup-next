@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/ui/SmartLink";
 import { CalendarDays, Clock, Newspaper } from "lucide-react";
 import type { PostCard as Post } from "@/lib/server/blog";
 

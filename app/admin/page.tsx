@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/ui/SmartLink";
 import { Briefcase, CalendarDays, LogOut as CheckOutIcon, ScanFace, UserCheck, UserPlus, Users, UserX } from "lucide-react";
 import { requireRole } from "@/lib/server/auth";
 import { dayReport, isPresent } from "@/lib/server/attendance";

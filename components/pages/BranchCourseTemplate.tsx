@@ -160,7 +160,7 @@ function Block({ b, courseName, city, photos }: { b: BranchBlock; courseName: st
       return (
         <Section>
           <div className="relative overflow-hidden rounded-3xl border border-brand/40 bg-gradient-to-br from-brand/15 via-black/50 to-accent/10 p-8 sm:p-12" data-reveal>
-            <div className="absolute -right-20 -top-20 size-64 rounded-full bg-brand/20 blur-3xl" aria-hidden="true" />
+            <div className="absolute -right-20 -top-20 size-64 glow text-brand/20" aria-hidden="true" />
             <div className="relative grid gap-8 lg:grid-cols-[1.2fr_1fr] lg:items-center">
               <div>
                 <Badge>
