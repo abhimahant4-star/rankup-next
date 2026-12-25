@@ -80,10 +80,10 @@ export function Header() {
             <Image src="/images/rank-logo.webp" alt={SITE.name} width={144} height={64} priority className="h-12 w-auto sm:h-14" />
           </Link>
 
-          <ul className="hidden items-center lg:flex xl:gap-1">
+          <ul className="hidden items-center lg:flex">
             {/* The logo also links home, so this item waits for wider screens. */}
             <li className="hidden xl:block">
-              <Link href="/" className={`rounded-full px-1.5 py-2 text-sm font-medium hover:text-brand xl:px-3 ${isActive("/") ? "text-brand" : "text-text"}`}>
+              <Link href="/" className={`rounded-full px-1.5 py-2 text-sm font-medium hover:text-brand xl:px-2 ${isActive("/") ? "text-brand" : "text-text"}`}>
                 Home
               </Link>
             </li>
@@ -96,7 +96,7 @@ export function Header() {
                     type="button"
                     aria-expanded={expanded}
                     onClick={() => setOpen(expanded ? null : g.label)}
-                    className={`flex min-h-11 items-center gap-1 whitespace-nowrap rounded-full px-1.5 text-sm xl:px-3 font-medium transition-colors hover:text-brand ${
+                    className={`flex min-h-11 items-center gap-1 whitespace-nowrap rounded-full px-1.5 text-sm xl:px-2 font-medium transition-colors hover:text-brand ${
                       g.branch ? "text-accent" : "text-text"
                     }`}
                   >
@@ -140,17 +140,23 @@ export function Header() {
               );
             })}
             <li>
-              <Link href="/about" className={`rounded-full px-1.5 py-2 text-sm font-medium hover:text-brand xl:px-3 ${isActive("/about") ? "text-brand" : "text-text"}`}>
+              <Link href="/about" className={`rounded-full px-1.5 py-2 text-sm font-medium hover:text-brand xl:px-2 ${isActive("/about") ? "text-brand" : "text-text"}`}>
                 About
               </Link>
             </li>
-            <li>
-              <Link href="/gallery" className={`rounded-full px-1.5 py-2 text-sm font-medium hover:text-brand xl:px-3 ${isActive("/gallery") ? "text-brand" : "text-text"}`}>
+            {/* Ten items do not fit on small laptops; there Gallery is reached from the footer. */}
+            <li className="hidden xl:block">
+              <Link href="/gallery" className={`rounded-full px-1.5 py-2 text-sm font-medium hover:text-brand xl:px-2 ${isActive("/gallery") ? "text-brand" : "text-text"}`}>
                 Gallery
               </Link>
             </li>
             <li>
-              <Link href="/blog" className={`rounded-full px-1.5 py-2 text-sm font-medium hover:text-brand xl:px-3 ${isActive("/blog") ? "text-brand" : "text-text"}`}>
+              <Link href="/jobs" className={`rounded-full px-1.5 py-2 text-sm font-medium hover:text-brand xl:px-2 ${isActive("/jobs") ? "text-brand" : "text-text"}`}>
+                Jobs
+              </Link>
+            </li>
+            <li>
+              <Link href="/blog" className={`rounded-full px-1.5 py-2 text-sm font-medium hover:text-brand xl:px-2 ${isActive("/blog") ? "text-brand" : "text-text"}`}>
                 Blog
               </Link>
             </li>
@@ -237,6 +243,9 @@ export function Header() {
           </Link>
           <Link href="/gallery" className="border-b border-line py-3.5 font-medium">
             Gallery
+          </Link>
+          <Link href="/jobs" className="border-b border-line py-3.5 font-medium">
+            Jobs
           </Link>
           <Link href="/blog" className="border-b border-line py-3.5 font-medium">
             Blog

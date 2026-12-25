@@ -26,6 +26,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...SERVICES.map((c) => entry(c.href, 0.8, "monthly")),
     entry("/about", 0.6, "monthly"),
     entry("/gallery", 0.6, "weekly", gallery.images.map((i) => i.src)),
+    entry("/jobs", 0.8, "weekly"),
     { ...entry("/blog", 0.7, "daily"), lastModified: posts[0]?.publishedAt ? new Date(posts[0].publishedAt) : now },
     ...posts.map((p) => ({
       url: abs(`/blog/${p.slug}`),

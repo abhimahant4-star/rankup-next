@@ -5,6 +5,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { usePathname, useRouter } from "next/navigation";
 import {
+  Briefcase,
   CalendarCheck,
   CalendarDays,
   LayoutDashboard,
@@ -27,6 +28,7 @@ const NAV = {
     { href: "/admin/teachers/new", label: "Add Teacher", icon: UserPlus },
     { href: "/admin/attendance", label: "Attendance", icon: CalendarDays },
     { href: "/admin/face", label: "Face Registration", icon: ScanFace },
+    { href: "/admin/jobs", label: "Job Applications", icon: Briefcase },
     { href: "/admin/blog", label: "Blog", icon: Newspaper },
     { href: "/admin/settings", label: "Settings", icon: Settings },
   ],

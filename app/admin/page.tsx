@@ -1,7 +1,8 @@
 import Link from "next/link";
-import { CalendarDays, LogOut as CheckOutIcon, ScanFace, UserCheck, UserPlus, Users, UserX } from "lucide-react";
+import { Briefcase, CalendarDays, LogOut as CheckOutIcon, ScanFace, UserCheck, UserPlus, Users, UserX } from "lucide-react";
 import { requireRole } from "@/lib/server/auth";
 import { dayReport, isPresent } from "@/lib/server/attendance";
+import { newApplicationCount } from "@/lib/server/jobs";
 import { dayKey, formatDay, formatDuration, formatTime, isOffDay } from "@/lib/time";
 import { Avatar, btn, Empty, PageHeader, Panel, StatCard, Table } from "@/components/portal/ui";
 import { StatusPill } from "@/components/portal/StatusPill";
@@ -11,7 +12,7 @@ export const metadata = { title: "Admin Dashboard" };
 export default async function AdminDashboard() {
   const admin = await requireRole("admin");
   const today = dayKey();
-  const rows = await dayReport(today);
+  const [rows, newJobs] = await Promise.all([dayReport(today), newApplicationCount()]);
   const active = rows.filter((r) => r.teacher.status === "active");
   const present = rows.filter((r) => isPresent(r.status));
   const checkedOut = rows.filter((r) => r.status === "present");
@@ -42,6 +43,15 @@ export default async function AdminDashboard() {
         <StatCard label="Not checked in" value={off ? "—" : notIn.length} tone="red" hint={off ? "Sunday off" : undefined} icon={<UserX className="size-6" aria-hidden="true" />} />
         <StatCard label="Checked out" value={checkedOut.length} tone="muted" icon={<CheckOutIcon className="size-6" aria-hidden="true" />} />
       </div>
+
+      {newJobs ? (
+        <Link href="/admin/jobs?status=new" className="mt-4 flex items-center gap-3 rounded-2xl border border-line-strong bg-brand/5 px-5 py-4 text-sm hover:border-brand">
+          <Briefcase className="size-5 shrink-0 text-brand" aria-hidden="true" />
+          <span>
+            <strong>{newJobs}</strong> new job application{newJobs > 1 ? "s" : ""} to contact. View now →
+          </span>
+        </Link>
+      ) : null}
 
       {noFace.length ? (
         <Link href="/admin/face" className="mt-4 flex items-center gap-3 rounded-2xl border border-amber-400/30 bg-amber-400/5 px-5 py-4 text-sm hover:border-amber-400/60">

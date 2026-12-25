@@ -1,4 +1,5 @@
 import { z } from "zod";
+import { EXPERIENCE, JOB_FIELDS, JOB_STATUS, LOOKING_FOR, STUDENT } from "./jobs";
 
 /** Request schemas, shared by the API routes (which enforce them) and the forms (which pre-check them). */
 
@@ -135,4 +136,34 @@ export const blogImage = z.object({
   width: z.number().int().min(1).max(4000).optional(),
   height: z.number().int().min(1).max(4000).optional(),
   name: z.string().max(120).optional(),
+});
+
+/** Job / internship request from the public Jobs page. */
+export const jobApplication = z.object({
+  fullName: text("Full name", 2, 80),
+  mobile,
+  email: z.string({ error: "Email is required." }).trim().toLowerCase().max(120, "Email is too long.").pipe(z.email("Enter a valid email address.")),
+  city: text("City", 2, 60),
+  lookingFor: z.enum(LOOKING_FOR, { error: "Choose job or internship." }),
+  field: z.enum(JOB_FIELDS, { error: "Choose the field you want to work in." }),
+  qualification: text("Qualification", 2, 120),
+  experience: z.enum(EXPERIENCE, { error: "Choose your experience." }),
+  student: z.enum(STUDENT, { error: "Tell us if you are a Rank Up student." }),
+  skills: z.string().trim().max(300, "Skills: at most 300 characters.").default(""),
+  // Opened from the admin panel, so only real web links are accepted.
+  resumeUrl: z
+    .string()
+    .trim()
+    .max(500, "Resume link is too long.")
+    .refine((u) => !u || (/^https?:\/\//i.test(u) && URL.canParse(u)), "Paste the full link, starting with https://")
+    .default(""),
+  message: z.string().trim().max(1000, "Message: at most 1000 characters.").default(""),
+  consent: z.literal(true, { error: "Please tick the box so we can contact you." }),
+  // Hidden from people; bots fill it in.
+  website: z.string().max(200).default(""),
+});
+
+export const jobUpdate = z.object({
+  status: z.enum(JOB_STATUS),
+  notes: z.string().trim().max(2000, "Notes: at most 2000 characters."),
 });

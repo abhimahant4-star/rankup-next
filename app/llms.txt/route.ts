@@ -34,6 +34,7 @@ export function GET() {
     "## About",
     line("/about", "About Rank Up Digitaly"),
     line("/gallery", "Gallery"),
+    line("/jobs", "Jobs and internships: help for students and freshers"),
     line("/blog", "Blog: guides on digital marketing, SEO, web development and IT careers"),
     "",
   ].join("\n");

@@ -10,6 +10,7 @@ const COMPANY: NavLink[] = [
   { label: "About", href: "/about" },
   ...BRANCHES.map((b) => ({ label: `${b.city} Branch`, href: b.hub })),
   { label: "Gallery", href: "/gallery" },
+  { label: "Jobs & Internships", href: "/jobs" },
   { label: "Blog", href: "/blog" },
   { label: "Contact", href: "/contact-us" },
 ];

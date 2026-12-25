@@ -13,14 +13,14 @@ const DELAY_MS = 10000; // shows after 10 seconds, or earlier once the visitor s
 /**
  * "Up to 50% scholarship" popup. Native <dialog>: Escape and the X close it, focus returns to the page.
  * It waits for the visitor to read first (Google penalises pop-ups that cover a page right away on phones)
- * and never shows on the contact page, which already has the form.
+ * and never shows on the contact and jobs pages, which have their own form.
  */
 export function ScholarshipPopup() {
   const ref = useRef<HTMLDialogElement>(null);
   const pathname = usePathname();
 
   useEffect(() => {
-    if (pathname === "/contact-us") return;
+    if (pathname === "/contact-us" || pathname === "/jobs") return;
     const closedAt = Number(localStorage.getItem(KEY) ?? 0);
     if (Date.now() - closedAt < WAIT_DAYS * 864e5) return;
 
