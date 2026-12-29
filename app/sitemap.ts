@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { BRANCHES, COURSES, LANGUAGES, SERVICES } from "@/lib/site";
+import { BRANCHES, COURSES, LANGUAGES, MOHALI, SERVICES } from "@/lib/site";
 import { abs, ogImage } from "@/lib/seo";
 import gallery from "@/content/gallery.json";
 import { publishedPosts } from "@/lib/server/blog";
@@ -22,6 +22,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     entry("/", 1, "daily"),
     ...COURSES.map((c) => entry(c.href, 0.9)),
     ...LANGUAGES.map((c) => entry(c.href, 0.85)),
+    entry(MOHALI.hub, 0.9),
     ...BRANCHES.flatMap((b) => [entry(b.hub, 0.9), ...b.courses.map((c) => entry(c.href, 0.85))]),
     ...SERVICES.map((c) => entry(c.href, 0.8, "monthly")),
     entry("/about", 0.6, "monthly"),

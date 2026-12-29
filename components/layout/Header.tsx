@@ -3,10 +3,24 @@
 import Link from "@/components/ui/SmartLink";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
-import { useEffect, useRef, useState } from "react";
-import { ChevronDown, Mail, Menu, Phone, X } from "lucide-react";
+import { useEffect, useRef, useState, type PointerEvent, type ReactNode } from "react";
+import { ChevronDown, Mail, MapPin, Menu, Phone, X } from "lucide-react";
+import { BranchNames } from "./BranchNames";
 import { BrandLogos } from "@/components/ui/BrandLogos";
 import { NAV_GROUPS, SITE } from "@/lib/site";
+
+/** One expandable row of the phone menu. Closed content stays in the page (crawlable) but can't be focused. */
+function DrawerGroup({ label, open, onToggle, children }: { label: string; open: boolean; onToggle: () => void; children: ReactNode }) {
+  return (
+    <div className="border-b border-line last:border-b-0">
+      <button type="button" aria-expanded={open} onClick={onToggle} className="flex w-full items-center justify-between py-3.5 font-medium">
+        {label}
+        <ChevronDown className={`size-4 transition-transform ${open ? "rotate-180" : ""}`} aria-hidden="true" />
+      </button>
+      <div hidden={!open}>{children}</div>
+    </div>
+  );
+}
 
 export function Header() {
   const pathname = usePathname();
@@ -52,6 +66,23 @@ export function Header() {
   }, [drawer]);
 
   const isActive = (href: string) => pathname === href;
+  // Menus open on mouse hover. A tap also sends "enter", which would open the menu just before the click closes it.
+  const hover = (label: string) => ({
+    onPointerEnter: (e: PointerEvent) => e.pointerType === "mouse" && setOpen(label),
+    onPointerLeave: (e: PointerEvent) => e.pointerType === "mouse" && setOpen(null),
+  });
+  const menuButton = (label: string) => (
+    <button
+      type="button"
+      aria-expanded={open === label}
+      onClick={() => setOpen(open === label ? null : label)}
+      className="flex min-h-11 items-center gap-1 whitespace-nowrap rounded-full px-2 text-sm font-medium transition-colors hover:text-brand xl:px-3"
+    >
+      {label}
+      <ChevronDown className={`size-4 transition-transform ${open === label ? "rotate-180" : ""}`} aria-hidden="true" />
+    </button>
+  );
+  const shown = (label: string) => (open === label ? "visible translate-y-0 opacity-100" : "invisible -translate-y-1 opacity-0");
 
   return (
     <>
@@ -71,7 +102,7 @@ export function Header() {
                 <Mail className="size-3.5 text-brand" aria-hidden="true" /> {SITE.email}
               </a>
             </div>
-            <span>Mohali · Patiala · Kharar</span>
+            <BranchNames className="h-9" />
           </div>
         </div>
 
@@ -81,82 +112,50 @@ export function Header() {
           </Link>
 
           <ul className="hidden items-center lg:flex">
-            {/* The logo also links home, so this item waits for wider screens. */}
-            <li className="hidden xl:block">
-              <Link href="/" className={`rounded-full px-1.5 py-2 text-sm font-medium hover:text-brand xl:px-2 ${isActive("/") ? "text-brand" : "text-text"}`}>
+            <li>
+              <Link href="/" className={`rounded-full px-2 py-2 text-sm font-medium hover:text-brand xl:px-3 ${isActive("/") ? "text-brand" : "text-text"}`}>
                 Home
               </Link>
             </li>
-            {NAV_GROUPS.map((g, i) => {
-              const expanded = open === g.label;
-              const wide = g.links.length > 6;
-              return (
-                <li key={g.label} className="relative" onMouseEnter={() => setOpen(g.label)} onMouseLeave={() => setOpen(null)}>
-                  <button
-                    type="button"
-                    aria-expanded={expanded}
-                    onClick={() => setOpen(expanded ? null : g.label)}
-                    className={`flex min-h-11 items-center gap-1 whitespace-nowrap rounded-full px-1.5 text-sm xl:px-2 font-medium transition-colors hover:text-brand ${
-                      g.branch ? "text-accent" : "text-text"
-                    }`}
-                  >
-                    {g.label}
-                    <ChevronDown className={`size-4 transition-transform ${expanded ? "rotate-180" : ""}`} aria-hidden="true" />
-                  </button>
-                  {/* Always in the DOM (links stay crawlable); shown on hover/click. */}
-                  <div
-                    className={`absolute top-full pt-3 transition-all duration-200 ${
-                      // The first menu opens from its left edge on small laptops; centred, it would run off the screen.
-                      i === 0 ? "left-0 xl:left-1/2 xl:-translate-x-1/2" : "left-1/2 -translate-x-1/2"
-                    } ${
-                      expanded ? "visible translate-y-0 opacity-100" : "invisible -translate-y-1 opacity-0"
-                    }`}
-                  >
-                    <div className={`card bg-black/90 p-3 shadow-2xl ${wide ? "w-[520px]" : "w-64"}`}>
-                      <ul className={`grid gap-1 ${wide ? "grid-cols-2" : ""}`}>
-                        {g.links.map((l) => (
-                          <li key={l.href}>
-                            <Link
-                              href={l.href}
-                              className={`flex items-center gap-2 rounded-lg px-3 py-2.5 text-sm transition-colors hover:bg-brand/10 hover:text-brand ${isActive(l.href) ? "text-brand" : "text-text/90"}`}
-                            >
-                              {l.label}
-                              <BrandLogos text={l.label} />
-                            </Link>
-                          </li>
-                        ))}
-                      </ul>
-                      {g.all ? (
+            {NAV_GROUPS.map((g) => (
+              <li key={g.label} className="relative" {...hover(g.label)}>
+                {menuButton(g.label)}
+                {/* Always in the DOM (links stay crawlable); shown on hover/click. */}
+                <div className={`absolute left-1/2 top-full -translate-x-1/2 pt-3 transition-all duration-200 ${shown(g.label)}`}>
+                  <ul className="card grid w-64 gap-1 !bg-[#0a100a] !bg-none p-3 shadow-2xl">
+                    {g.links.map((l) => (
+                      <li key={l.href}>
                         <Link
-                          href={g.all.href}
-                          className="mt-2 block rounded-lg border border-line-strong px-3 py-2.5 text-center text-sm font-semibold text-brand hover:bg-brand/10"
+                          href={l.href}
+                          className={`flex items-center gap-2 rounded-lg px-3 py-2.5 text-sm transition-colors hover:bg-brand/10 hover:text-brand ${isActive(l.href) ? "text-brand" : "text-text/90"}`}
                         >
-                          {g.all.label} →
+                          {g.label === "Branches" ? <MapPin className="size-4 text-brand" aria-hidden="true" /> : null}
+                          {l.label}
+                          <BrandLogos text={l.label} />
                         </Link>
-                      ) : null}
-                    </div>
-                  </div>
-                </li>
-              );
-            })}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              </li>
+            ))}
             <li>
-              <Link href="/about" className={`rounded-full px-1.5 py-2 text-sm font-medium hover:text-brand xl:px-2 ${isActive("/about") ? "text-brand" : "text-text"}`}>
+              <Link href="/about" className={`rounded-full px-2 py-2 text-sm font-medium hover:text-brand xl:px-3 ${isActive("/about") ? "text-brand" : "text-text"}`}>
                 About
               </Link>
             </li>
-            {/* Ten items do not fit on small laptops; there Gallery is reached from the footer. */}
-            <li className="hidden xl:block">
-              <Link href="/gallery" className={`rounded-full px-1.5 py-2 text-sm font-medium hover:text-brand xl:px-2 ${isActive("/gallery") ? "text-brand" : "text-text"}`}>
+            <li>
+              <Link href="/gallery" className={`rounded-full px-2 py-2 text-sm font-medium hover:text-brand xl:px-3 ${isActive("/gallery") ? "text-brand" : "text-text"}`}>
                 Gallery
               </Link>
             </li>
             <li>
-              <Link href="/jobs" className={`rounded-full px-1.5 py-2 text-sm font-medium hover:text-brand xl:px-2 ${isActive("/jobs") ? "text-brand" : "text-text"}`}>
+              <Link href="/jobs" className={`rounded-full px-2 py-2 text-sm font-medium hover:text-brand xl:px-3 ${isActive("/jobs") ? "text-brand" : "text-text"}`}>
                 Jobs
               </Link>
             </li>
             <li>
-              <Link href="/blog" className={`rounded-full px-1.5 py-2 text-sm font-medium hover:text-brand xl:px-2 ${isActive("/blog") ? "text-brand" : "text-text"}`}>
+              <Link href="/blog" className={`rounded-full px-2 py-2 text-sm font-medium hover:text-brand xl:px-3 ${isActive("/blog") ? "text-brand" : "text-text"}`}>
                 Blog
               </Link>
             </li>
@@ -202,41 +201,21 @@ export function Header() {
           <Link href="/" className="border-b border-line py-3.5 font-medium">
             Home
           </Link>
-          {NAV_GROUPS.map((g) => {
-            const ex = mobileGroup === g.label;
-            return (
-              <div key={g.label} className="border-b border-line">
-                <button
-                  type="button"
-                  aria-expanded={ex}
-                  onClick={() => setMobileGroup(ex ? null : g.label)}
-                  className="flex w-full items-center justify-between py-3.5 font-medium"
-                >
-                  <span className={g.branch ? "text-accent" : ""}>
-                    {g.label}
-                  </span>
-                  <ChevronDown className={`size-4 transition-transform ${ex ? "rotate-180" : ""}`} aria-hidden="true" />
-                </button>
-                <ul className={`grid overflow-hidden transition-all ${ex ? "max-h-[800px] pb-3" : "max-h-0"}`}>
-                  {g.all ? (
-                    <li>
-                      <Link href={g.all.href} className="block py-2.5 pl-3 text-sm font-semibold text-brand">
-                        {g.all.label}
-                      </Link>
-                    </li>
-                  ) : null}
-                  {g.links.map((l) => (
-                    <li key={l.href}>
-                      <Link href={l.href} className="flex items-center gap-2 py-2.5 pl-3 text-sm text-muted hover:text-brand">
-                        {l.label}
-                        <BrandLogos text={l.label} />
-                      </Link>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            );
-          })}
+          {NAV_GROUPS.map((g) => (
+            <DrawerGroup key={g.label} label={g.label} open={mobileGroup === g.label} onToggle={() => setMobileGroup(mobileGroup === g.label ? null : g.label)}>
+              <ul className="pb-3">
+                {g.links.map((l) => (
+                  <li key={l.href}>
+                    <Link href={l.href} className="flex items-center gap-2 py-2.5 pl-3 text-sm text-muted hover:text-brand">
+                      {g.label === "Branches" ? <MapPin className="size-4 text-brand" aria-hidden="true" /> : null}
+                      {l.label}
+                      <BrandLogos text={l.label} />
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </DrawerGroup>
+          ))}
           <Link href="/about" className="border-b border-line py-3.5 font-medium">
             About
           </Link>

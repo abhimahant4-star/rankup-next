@@ -1,4 +1,4 @@
-import { BRANCHES, COURSES, LANGUAGES, SERVICES, SITE } from "@/lib/site";
+import { BRANCHES, COURSES, LANGUAGES, MOHALI, SERVICES, SITE } from "@/lib/site";
 import { abs, seoFor } from "@/lib/seo";
 
 export const dynamic = "force-static";
@@ -22,6 +22,7 @@ export function GET() {
     `- Contact page: ${abs("/contact-us")}`,
     "",
     "## Mohali branch: courses in Chandigarh and Mohali",
+    line(MOHALI.hub, "Mohali branch overview"),
     ...COURSES.map((c) => line(c.href, c.label)),
     "",
     "## Programming languages",

@@ -122,10 +122,104 @@ p {
     transform 0.25s ease,
     box-shadow 0.25s ease;
 }
-.card-hover:hover {
-  border-color: var(--line-strong);
-  transform: translateY(-3px);
-  box-shadow: 0 18px 50px -24px rgba(57, 255, 20, 0.45);
+/* Only for a mouse: on touch screens a tapped card would stay lifted. */
+@media (hover: hover) {
+  .card-hover:hover {
+    border-color: var(--line-strong);
+    transform: translateY(-3px);
+    box-shadow: 0 18px 50px -24px rgba(57, 255, 20, 0.45);
+  }
+}
+
+/* Text boxes and dropdowns on the public forms */
+.field {
+  width: 100%;
+  min-height: 52px;
+  border: 1px solid rgba(169, 184, 165, 0.32);
+  border-radius: 14px;
+  background-color: rgba(255, 255, 255, 0.045);
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.5;
+  color: var(--text);
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+.field::placeholder {
+  color: color-mix(in srgb, var(--muted) 70%, transparent);
+}
+.field:focus {
+  border-color: var(--brand);
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(57, 255, 20, 0.16);
+}
+.field[aria-invalid="true"] {
+  border-color: #f87171;
+}
+textarea.field {
+  min-height: 112px;
+  resize: vertical;
+}
+select.field {
+  appearance: none;
+  padding-right: 2.75rem;
+  text-overflow: ellipsis;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2339ff14' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  background-position: right 0.9rem center;
+  background-repeat: no-repeat;
+  background-size: 1.25rem;
+}
+select.field option {
+  background: #0a100a;
+  color: var(--text);
+}
+
+/* iPhones zoom the whole page in when a text box smaller than 16px is tapped, which breaks the layout. */
+@media (max-width: 1023px) {
+  input,
+  select,
+  textarea {
+    font-size: 16px !important;
+  }
+}
+
+/* Phones only: long card lists become one row to swipe sideways, with the next card peeking in.
+   "swipe-3" stacks three small cards per swipe. */
+@media (max-width: 639px) {
+  .swipe,
+  .swipe-3 {
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: 84%;
+    columns: auto;
+    gap: 0.75rem;
+    margin-inline: -1rem;
+    padding: 4px 1rem 10px;
+    overflow: auto hidden;
+    scroll-snap-type: x mandatory;
+    scroll-padding-inline: 1rem;
+    overscroll-behavior-x: contain;
+    scrollbar-width: none;
+  }
+  .swipe::-webkit-scrollbar,
+  .swipe-3::-webkit-scrollbar {
+    display: none;
+  }
+  .swipe-3 {
+    grid-template-rows: repeat(3, auto);
+  }
+  .swipe > *,
+  .swipe-3 > * {
+    margin-bottom: 0;
+    scroll-snap-align: start;
+  }
+  /* Buttons side by side on laptops are full width and equal on phones. */
+  .btn-row > * {
+    width: 100%;
+    justify-content: center;
+  }
 }
 
 /* Soft light behind sections: a gradient, not a blur filter, which is slow to draw on weak devices.

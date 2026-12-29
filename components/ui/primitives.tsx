@@ -14,7 +14,7 @@ export function Container({ children, className = "" }: { children: ReactNode; c
 
 export function Section({ children, id, className = "" }: { children: ReactNode; id?: string; className?: string }) {
   return (
-    <section id={id} className={`relative py-16 sm:py-24 ${className}`}>
+    <section id={id} className={`relative py-11 sm:py-24 ${className}`}>
       <Container>{children}</Container>
     </section>
   );
@@ -23,9 +23,9 @@ export function Section({ children, id, className = "" }: { children: ReactNode;
 export function Badge({ children, className = "" }: { children: ReactNode; className?: string }) {
   return (
     <span
-      className={`inline-flex items-center gap-2 rounded-full border border-line-strong bg-brand/10 px-3.5 py-1.5 text-xs font-semibold uppercase tracking-[0.14em] text-brand ${className}`}
+      className={`inline-flex items-center gap-2 rounded-full border border-line-strong bg-brand/10 px-3.5 py-1.5 text-xs font-semibold uppercase tracking-[0.08em] text-brand sm:tracking-[0.14em] ${className}`}
     >
-      <span className="size-1.5 rounded-full bg-brand shadow-[0_0_10px_var(--brand)]" aria-hidden="true" />
+      <span className="size-1.5 shrink-0 rounded-full bg-brand shadow-[0_0_10px_var(--brand)]" aria-hidden="true" />
       {children}
     </span>
   );
@@ -46,10 +46,10 @@ export function SectionHeader({
 }) {
   const center = align === "center";
   return (
-    <div className={`mb-12 max-w-3xl ${center ? "mx-auto text-center" : ""} ${className}`} data-reveal>
+    <div className={`mb-7 max-w-3xl sm:mb-12 ${center ? "mx-auto text-center" : ""} ${className}`} data-reveal>
       {badge ? <Badge>{badge}</Badge> : null}
       <Rich as="h2" html={title} className="mt-4 text-3xl font-bold text-text sm:text-4xl lg:text-[2.75rem]" />
-      {subtitle ? <Rich as="p" html={subtitle} className="mt-4 text-base text-muted sm:text-lg" /> : null}
+      {subtitle ? <Rich as="p" html={subtitle} className="mt-3 text-base text-muted sm:mt-4 sm:text-lg" /> : null}
     </div>
   );
 }
@@ -91,7 +91,7 @@ export function StatGrid({ stats, className = "" }: { stats: { value: string; la
   return (
     <dl className={`grid grid-cols-2 gap-px overflow-hidden rounded-2xl border border-line bg-line sm:grid-cols-4 ${className}`} data-reveal>
       {stats.map((s) => (
-        <div key={s.label} className="bg-surface px-4 py-6 text-center">
+        <div key={s.label} className="bg-surface px-3 py-5 text-center sm:px-4 sm:py-6">
           <dt className="sr-only">{s.label}</dt>
           <dd>
             <span className="block font-display text-3xl font-bold text-brand sm:text-4xl" data-count={s.value}>

@@ -28,7 +28,7 @@ export function PostCard({ post, priority }: { post: Post; priority?: boolean })
         <div className="flex flex-1 flex-col p-6">
           <span className="w-fit rounded-full bg-brand/10 px-2.5 py-1 text-xs font-semibold text-brand">{post.category}</span>
           <h3 className="mt-3 text-xl font-bold leading-snug group-hover:text-brand">{post.title}</h3>
-          <p className="mt-2 line-clamp-3 flex-1 text-sm text-muted">{post.excerpt}</p>
+          <p className="mt-2 mb-auto line-clamp-3 text-sm text-muted">{post.excerpt}</p>
           <p className="mt-5 flex flex-wrap items-center gap-x-4 gap-y-1 text-xs text-muted">
             <span className="flex items-center gap-1.5">
               <CalendarDays className="size-3.5" aria-hidden="true" />

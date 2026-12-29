@@ -78,7 +78,7 @@ export default async function PostPage({ params }: PageProps<"/blog/[slug]">) {
 
   return (
     <>
-      <section className="pb-6 pt-36 sm:pt-44">
+      <section className="pb-6 pt-28 sm:pt-44">
         <Container>
           <div className="mx-auto max-w-4xl">
           <Breadcrumbs items={crumbs} />
@@ -128,10 +128,10 @@ export default async function PostPage({ params }: PageProps<"/blog/[slug]">) {
             {headings.length >= 3 ? (
               <nav aria-label="On this page" className="card p-5">
                 <p className="text-sm font-semibold">On this page</p>
-                <ol className="mt-3 grid gap-2 text-sm">
+                <ol className="mt-2 grid text-sm">
                   {headings.map((h) => (
                     <li key={h.id} className={h.depth === 3 ? "pl-4" : ""}>
-                      <a href={`#${h.id}`} className="text-muted hover:text-brand">{h.text}</a>
+                      <a href={`#${h.id}`} className="block py-2 text-muted hover:text-brand lg:py-1">{h.text}</a>
                     </li>
                   ))}
                 </ol>
@@ -160,7 +160,7 @@ export default async function PostPage({ params }: PageProps<"/blog/[slug]">) {
             ))}
           </div>
           <div className="mt-10 text-center">
-            <Link href="/blog" className="text-sm font-semibold text-brand hover:underline">See all articles →</Link>
+            <Link href="/blog" className="inline-flex min-h-11 items-center px-4 text-sm font-semibold text-brand hover:underline">See all articles →</Link>
           </div>
         </Section>
       ) : null}

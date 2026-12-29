@@ -8,7 +8,7 @@ export function Tabs({ tabs }: { tabs: { name: string; content: ReactNode }[] })
   const id = useId();
   return (
     <div>
-      <div role="tablist" aria-label="Curriculum" className="mb-8 flex flex-wrap justify-center gap-2">
+      <div role="tablist" aria-label="Curriculum" className="mb-6 flex flex-wrap justify-center gap-2 sm:mb-8">
         {tabs.map((t, i) => (
           <button
             key={t.name}
@@ -17,7 +17,7 @@ export function Tabs({ tabs }: { tabs: { name: string; content: ReactNode }[] })
             aria-selected={active === i}
             aria-controls={`${id}-panel-${i}`}
             onClick={() => setActive(i)}
-            className={`min-h-11 rounded-full border px-5 text-sm font-semibold transition-colors ${
+            className={`min-h-11 rounded-full border px-4 text-sm sm:px-5 font-semibold transition-colors ${
               active === i ? "border-brand bg-brand text-brand-ink" : "border-line-strong text-text hover:border-brand hover:text-brand"
             }`}
           >

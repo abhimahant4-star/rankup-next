@@ -16,7 +16,7 @@ import { PickLink } from "@/components/jobs/PickLink";
 
 export const metadata: Metadata = pageMetadata(
   {
-    title: "Jobs & Internships Help for Students | Rank Up Digitaly",
+    title: "Jobs & Internships in Mohali, Chandigarh | Rank Up Digitaly",
     description:
       "Looking for a job or internship in Mohali, Chandigarh, Patiala or Kharar? Send your details and the Rank Up Digitaly team will contact you and help.",
   },
@@ -68,6 +68,8 @@ const FIELDS: { field: (typeof JOB_FIELDS)[number]; title: string; roles: string
 const READY = ["Your mobile number and email", "Your qualification or current course", "Names of tools or software you know", "Resume link, if you have one"];
 
 const FAQ = [
+  { q: "Where can you help me find a job or internship?", a: "Mainly in Mohali, Chandigarh, Patiala and Kharar. Write your city in the form, and tell us in the message if you can move or want to work from home." },
+  { q: "Can freshers get IT jobs in Mohali and Chandigarh?", a: "Freshers can apply for beginner roles such as SEO executive, junior web developer, graphic designer or computer operator. An internship is a good first step if you have no work experience." },
   { q: "Who can fill this form?", a: "Anyone looking for a job or internship in digital marketing, web development, design or computer work. Freshers can apply too." },
   { q: "What happens after I send my details?", a: "Our team reads your details and contacts you by phone, WhatsApp or email to talk about your skills and suitable openings." },
   { q: "Do you guarantee a job?", a: "No. We help you find openings and prepare for them, but the company makes the final decision." },
@@ -81,17 +83,17 @@ const cta =
 export default function JobsPage() {
   return (
     <>
-      <section className="pb-8 pt-36 sm:pt-44">
+      <section className="pb-8 pt-28 sm:pt-44">
         <Container>
           <Breadcrumbs items={crumbs} />
           <div className="grid items-center gap-10 lg:grid-cols-[1.15fr_1fr]">
             <div>
               <Badge>Jobs and internships</Badge>
               <h1 className="mt-5 text-4xl font-bold sm:text-5xl xl:text-6xl">
-                Get help finding a <span className="text-gradient">job or internship</span>
+                Find a <span className="text-gradient">job or internship</span> in Mohali and Chandigarh
               </h1>
-              <p className="mt-5 max-w-xl text-lg text-muted">Fill one short form. Our team will contact you, understand what you want to do and help you find the right opening.</p>
-              <div className="mt-7 flex flex-wrap gap-3">
+              <p className="mt-5 max-w-xl text-lg text-muted">Fill one short form. Our team will contact you, understand what you want to do and help you find the right opening in Mohali, Chandigarh, Patiala or Kharar. Freshers can apply too.</p>
+              <div className="btn-row mt-7 flex flex-wrap gap-3">
                 <Button href="#apply">Fill the form</Button>
                 <Button href={WA} variant="ghost">
                   <WhatsAppIcon className="size-4" /> Ask on WhatsApp
@@ -164,7 +166,7 @@ export default function JobsPage() {
 
       <Section className="!py-12 sm:!py-16">
         <h2 className="text-3xl font-bold sm:text-4xl">Choose the work you like</h2>
-        <p className="mt-3 max-w-2xl text-muted">Tap one and we will select it in the form for you. The names under each are examples of roles, not open vacancies.</p>
+        <p className="mt-3 max-w-2xl text-muted">We help with IT, digital marketing, design and computer jobs. Tap one and we will select it in the form for you. The names under each are examples of roles, not open vacancies.</p>
         <ul className="mt-8 grid grid-cols-2 gap-3 sm:gap-5 lg:grid-cols-4">
           {FIELDS.map((f) => (
             <li key={f.field}>

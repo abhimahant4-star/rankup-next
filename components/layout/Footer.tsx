@@ -2,13 +2,15 @@ import Link from "@/components/ui/SmartLink";
 import Image from "next/image";
 import { ArrowRight, Clock, Lock, Mail, MapPin, Phone } from "lucide-react";
 import { WhatsAppIcon } from "@/components/ui/WhatsAppIcon";
-import { BRANCHES, COURSES, LANGUAGES, SERVICES, SITE, waLink, type NavLink } from "@/lib/site";
+import { BRANCH_LINKS, BRANCHES, COURSES, LANGUAGES, SERVICES, SITE, waLink, type NavLink } from "@/lib/site";
 import { BrandLogos } from "@/components/ui/BrandLogos";
+import { FooterGroup } from "./FooterGroup";
+import { BranchNames } from "./BranchNames";
 import { SocialIcons } from "./SocialIcons";
 
 const COMPANY: NavLink[] = [
   { label: "About", href: "/about" },
-  ...BRANCHES.map((b) => ({ label: `${b.city} Branch`, href: b.hub })),
+  ...BRANCH_LINKS,
   { label: "Gallery", href: "/gallery" },
   { label: "Jobs & Internships", href: "/jobs" },
   { label: "Blog", href: "/blog" },
@@ -26,7 +28,7 @@ const CONTACT: { icon: typeof Phone; text: string; text2?: string; href?: string
 const linkClass = "inline-flex items-center gap-2.5 py-2.5 lg:py-1.5 text-sm text-muted transition-colors hover:text-brand";
 
 function Heading({ children }: { children: string }) {
-  return <h2 className="mb-4 text-sm font-semibold text-text">{children}</h2>;
+  return <h2 className="mb-4 text-sm font-semibold text-text max-sm:hidden">{children}</h2>;
 }
 
 // Slightly shorter names so every footer link stays on one line.
@@ -55,16 +57,16 @@ function LinkList({ links, className = "", logos }: { links: NavLink[]; classNam
 
 export function Footer() {
   return (
-    <footer className="relative mt-16 border-t border-line bg-[#040704]">
+    <footer className="relative mt-8 border-t sm:mt-16 border-line bg-[#040704]">
       <div className="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-brand to-transparent opacity-60" aria-hidden="true" />
-      <div className="mx-auto max-w-[1200px] px-4 pb-28 pt-12 sm:px-6 lg:pb-10 lg:pt-16">
+      <div className="mx-auto max-w-[1200px] px-4 pb-6 pt-8 sm:pb-28 sm:pt-12 sm:px-6 lg:pb-10 lg:pt-16">
         {/* Call to action */}
-        <div className="flex flex-col gap-6 rounded-3xl border border-line-strong bg-gradient-to-r from-brand/15 via-brand/5 to-transparent p-6 sm:p-8 lg:flex-row lg:items-center lg:justify-between">
+        <div className="flex flex-col gap-6 rounded-3xl border border-line-strong bg-gradient-to-r from-brand/15 via-brand/5 to-transparent p-5 sm:p-8 lg:flex-row lg:items-center lg:justify-between">
           <div>
             <p className="font-display text-xl font-bold sm:text-2xl">Not sure which course is right for you?</p>
             <p className="mt-1.5 text-sm text-muted">Talk to our advisor or attend a free demo class before you decide.</p>
           </div>
-          <div className="flex flex-wrap gap-3">
+          <div className="btn-row flex flex-wrap gap-3">
             <a
               href={waLink("Hi Rank Up Digitaly, please help me choose the right course.")}
               target="_blank"
@@ -80,8 +82,8 @@ export function Footer() {
         </div>
 
         {/* Brand + links */}
-        <div className="mt-12 grid grid-cols-2 gap-x-6 gap-y-10 lg:mt-16 lg:grid-cols-[1.35fr_1.7fr_0.8fr_0.8fr] lg:gap-x-12">
-          <div className="col-span-2 lg:col-span-1">
+        <div className="mt-8 grid gap-x-6 sm:mt-12 sm:grid-cols-2 sm:gap-y-10 lg:mt-16 lg:grid-cols-[1.35fr_1.7fr_0.8fr_0.8fr] lg:gap-x-12">
+          <div className="max-sm:mb-5 sm:col-span-2 lg:col-span-1">
             <Link href="/" aria-label={`${SITE.name} — home`} className="inline-block">
               <Image src="/images/rank-logo.webp" alt={SITE.name} width={180} height={80} className="h-16 w-auto" />
             </Link>
@@ -109,30 +111,37 @@ export function Footer() {
             </div>
           </div>
 
-          <nav aria-label="Courses" className="col-span-2 lg:col-span-1">
-            <Heading>{"Courses in Mohali & Chandigarh"}</Heading>
-            <LinkList links={COURSES} className="grid grid-cols-2 gap-x-6" />
+          <nav aria-label="Courses" className="sm:col-span-2 lg:col-span-1">
+            <FooterGroup title="Courses in Mohali & Chandigarh">
+              <Heading>{"Courses in Mohali & Chandigarh"}</Heading>
+              <LinkList links={COURSES} className="grid grid-cols-2 gap-x-6" />
+            </FooterGroup>
           </nav>
 
           <nav aria-label="Programming languages">
-            <Heading>Languages</Heading>
-            <LinkList links={LANGUAGES} logos />
+            <FooterGroup title="Programming Languages">
+              <Heading>Languages</Heading>
+              <LinkList links={LANGUAGES} className="max-sm:grid max-sm:grid-cols-2 max-sm:gap-x-6" logos />
+            </FooterGroup>
           </nav>
 
           <nav aria-label="Company">
-            <Heading>Company</Heading>
-            <LinkList links={COMPANY} />
-            <h2 className="mb-4 mt-8 text-sm font-semibold text-text">Services</h2>
-            <LinkList links={SERVICES} />
+            <FooterGroup title="Company and Services">
+              <Heading>Company</Heading>
+              <LinkList links={COMPANY} className="max-sm:grid max-sm:grid-cols-2 max-sm:gap-x-6" />
+              <h2 className="mb-4 mt-8 text-sm font-semibold text-text max-sm:mb-1 max-sm:mt-3">Services</h2>
+              <LinkList links={SERVICES} className="max-sm:grid max-sm:grid-cols-2 max-sm:gap-x-6" />
+            </FooterGroup>
           </nav>
         </div>
 
         {/* Branches */}
-        <div className="mt-12 grid gap-5 lg:grid-cols-2">
+        <div className="grid sm:mt-12 sm:gap-5 lg:grid-cols-2">
           {BRANCHES.map((b) => (
-            <nav key={b.key} aria-label={`${b.city} branch courses`} className="rounded-3xl border border-line bg-surface p-6 sm:p-7">
-              <div className="flex items-center justify-between gap-4 border-b border-line pb-4">
-                <h2 className="flex flex-wrap items-center gap-2.5 text-lg font-bold">
+            <nav key={b.key} aria-label={`${b.city} branch courses`} className="border-line bg-surface max-sm:bg-transparent sm:rounded-3xl sm:border sm:p-7">
+              <FooterGroup title={`${b.city} Branch`}>
+              <div className="flex items-center justify-between gap-4 sm:border-b sm:border-line sm:pb-4">
+                <h2 className="max-sm:hidden flex flex-wrap items-center gap-2.5 text-lg font-bold">
                   <MapPin className="size-5 text-accent" aria-hidden="true" />
                   {b.city} Branch
                 </h2>
@@ -140,7 +149,7 @@ export function Footer() {
                   View branch <ArrowRight className="size-4" aria-hidden="true" />
                 </Link>
               </div>
-              <ul className="mt-4 grid grid-cols-2 gap-x-6">
+              <ul className="mt-2 grid grid-cols-2 gap-x-6 sm:mt-4">
                 {b.courses.map((c) => (
                   <li key={c.href}>
                     <Link href={c.href} className={linkClass}>
@@ -152,15 +161,16 @@ export function Footer() {
                   </li>
                 ))}
               </ul>
+              </FooterGroup>
             </nav>
           ))}
         </div>
 
         {/* Right padding keeps the text clear of the floating call/WhatsApp buttons. */}
-        <div className="mt-10 flex flex-col gap-2 border-t border-line pt-6 text-xs text-muted sm:flex-row sm:justify-between sm:pr-20">
+        <div className="mt-6 flex flex-col gap-2 border-line pt-2 sm:mt-10 sm:border-t sm:pt-6 text-xs text-muted sm:flex-row sm:justify-between sm:pr-20">
           <p>© {new Date().getFullYear()} Rank Up Digitaly — Your Growth Partner</p>
           <div className="flex items-center gap-4">
-            <p>Mohali · Patiala · Kharar</p>
+            <BranchNames className="min-h-11" />
             {/* Staff portal: always a new tab, so the public site stays open. */}
             <a
               href="/admin"

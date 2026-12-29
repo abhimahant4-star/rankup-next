@@ -28,7 +28,7 @@ export default async function BlogPage() {
   const posts = await publishedPosts();
   return (
     <>
-      <section className="pb-4 pt-36 sm:pt-44">
+      <section className="pb-4 pt-28 sm:pt-44">
         <Container>
           <Breadcrumbs items={crumbs} />
           <Badge>Blog</Badge>

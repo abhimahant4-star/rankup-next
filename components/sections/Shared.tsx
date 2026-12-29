@@ -41,9 +41,9 @@ export function Testimonials() {
   return (
     <Section id="testimonials">
       <SectionHeader badge={t.badge} title={t.title} subtitle={t.text} />
-      <div className="columns-1 gap-5 md:columns-2 lg:columns-3" data-stagger>
+      <div className="swipe gap-5 sm:columns-2 lg:columns-3" data-stagger>
         {all.map((r) => (
-          <figure key={r.name} className="card card-hover mb-5 break-inside-avoid p-6">
+          <figure key={r.name} className="card card-hover mb-5 flex break-inside-avoid flex-col p-5 sm:block sm:p-6">
             <div className="flex items-center justify-between">
               <div className="flex gap-0.5 text-brand" aria-label="5 out of 5 stars">
                 {Array.from({ length: 5 }).map((_, i) => (
@@ -53,18 +53,18 @@ export function Testimonials() {
               <Quote className="size-6 text-brand/40" aria-hidden="true" />
             </div>
             <blockquote className="mt-4 text-[15px] leading-relaxed text-text/90">“{r.text}”</blockquote>
-            <figcaption className="mt-5 flex items-center gap-3">
-              <span className="grid size-11 place-items-center rounded-full bg-brand/15 font-display text-sm font-bold text-brand">{r.initials}</span>
-              <span>
+            <figcaption className="mt-auto flex flex-wrap items-center gap-3 pt-5">
+              <span className="grid size-11 shrink-0 place-items-center rounded-full bg-brand/15 font-display text-sm font-bold text-brand">{r.initials}</span>
+              <span className="min-w-32 flex-1">
                 <span className="block font-semibold">{r.name}</span>
                 <span className="block text-xs text-muted">{r.role}</span>
               </span>
-              {r.course ?<span className="ml-auto rounded-full border border-line px-2.5 py-1 text-[11px] text-muted">{r.course}</span> : null}
+              {r.course ? <span className="shrink-0 whitespace-nowrap rounded-full border border-line px-2.5 py-1 text-xs text-muted">{r.course}</span> : null}
             </figcaption>
           </figure>
         ))}
       </div>
-      <StatGrid stats={t.stats.slice(0, 4)} className="mt-10" />
+      <StatGrid stats={t.stats.slice(0, 4)} className="mt-6 sm:mt-10" />
       <p className="sr-only">
         {t.stats[4]?.value} {t.stats[4]?.label}
       </p>
@@ -77,17 +77,17 @@ export function OurWork() {
   return (
     <Section id="our-work">
       <SectionHeader badge="Portfolio" title={w.title} subtitle={w.text} />
-      <div className="mx-auto mb-10 grid max-w-3xl grid-cols-3 gap-3" data-stagger>
+      <div className="mx-auto mb-6 grid max-w-3xl grid-cols-3 gap-2 sm:mb-10 sm:gap-3" data-stagger>
         {w.stats.map((s) => (
-          <div key={s.label} className="card p-4 text-center">
+          <div key={s.label} className="card px-2 py-4 text-center sm:p-4">
             <span className="block font-display text-2xl font-bold text-brand sm:text-3xl" data-count={s.value}>
               {s.value}
             </span>
-            <span className="text-xs text-muted sm:text-sm">{s.label}</span>
+            <span className="mt-1 block text-xs leading-snug text-muted sm:text-sm">{s.label}</span>
           </div>
         ))}
       </div>
-      <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3" data-stagger>
+      <div className="swipe grid gap-5 sm:grid-cols-2 lg:grid-cols-3" data-stagger>
         {w.projects.map((p) => {
           const src = p.image.replace(/\s+/g, "-").replace(/\.(png|jpe?g)$/, ".webp");
           const [width, height] = sizes[src] ?? [1400, 680];
@@ -118,7 +118,7 @@ export function OurWork() {
           );
         })}
       </div>
-      <div className="marquee mt-10 overflow-hidden" aria-hidden="true">
+      <div className="marquee mt-6 sm:mt-10 overflow-hidden" aria-hidden="true">
         <div className="marquee-track items-center gap-12 pr-12">
           {[...TOOL_LOGOS, ...TOOL_LOGOS].map((id, i) => (
             <BrandLogo key={i} id={id} size="size-10" />
@@ -147,7 +147,7 @@ export function Tagline({ text }: { text: string }) {
   if (!text) return null;
   return (
     <div className="py-10 text-center" data-reveal>
-      <Badge className="text-[11px]">Rank Up Digitaly</Badge>
+      <Badge>Rank Up Digitaly</Badge>
       <Rich as="p" html={text} className="mt-4 font-display text-xl font-semibold text-text/90 sm:text-2xl" />
     </div>
   );

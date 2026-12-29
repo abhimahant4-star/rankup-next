@@ -25,7 +25,7 @@ export function CourseTemplate({ page, crumbs }: { page: CoursePage; crumbs: { n
   return (
     <>
       {/* HERO */}
-      <section className="relative overflow-hidden pb-16 pt-36 sm:pt-44">
+      <section className="relative overflow-hidden pb-8 sm:pb-16 pt-28 sm:pt-44">
         <Container>
           <Breadcrumbs items={crumbs} />
           <div className="grid items-center gap-12 lg:grid-cols-[1.15fr_0.85fr]">
@@ -35,9 +35,9 @@ export function CourseTemplate({ page, crumbs }: { page: CoursePage; crumbs: { n
                 <span className="text-gradient">{hero.title}</span>
               </h1>
               <Rich as="p" html={hero.subtitle} className="mt-6 max-w-2xl text-lg text-muted" />
-              <ul className="mt-8 grid gap-3 sm:grid-cols-2" data-stagger>
+              <ul className="mt-6 grid grid-cols-2 gap-x-3 gap-y-3 sm:mt-8" data-stagger>
                 {hero.features.map((f) => (
-                  <li key={f} className="flex items-center gap-3 text-sm text-text/90">
+                  <li key={f} className="flex items-center gap-2 text-sm text-text/90 sm:gap-3">
                     <span className="grid size-6 shrink-0 place-items-center rounded-full bg-brand/15 text-brand">
                       <Check className="size-3.5" aria-hidden="true" />
                     </span>
@@ -46,7 +46,7 @@ export function CourseTemplate({ page, crumbs }: { page: CoursePage; crumbs: { n
                   </li>
                 ))}
               </ul>
-              <div className="mt-9 flex flex-wrap gap-3">
+              <div className="btn-row mt-9 flex flex-wrap gap-3">
                 {hero.ctas[0] ? <Button href="#contact">{cleanLabel(hero.ctas[0])}</Button> : null}
                 {hero.ctas[1] ? (
                   <Button href={waLink(`Hi Rank Up Digitaly, please share the ${courseName} curriculum.`)} variant="ghost">
@@ -124,7 +124,7 @@ export function CourseTemplate({ page, crumbs }: { page: CoursePage; crumbs: { n
           </div>
           {!sameStats(problem.stats, hero.stats) ? <StatGrid stats={problem.stats} className="mt-10" /> : null}
           {problem.cta ? (
-            <div className="mt-12 text-center" data-reveal>
+            <div className="mt-7 text-center sm:mt-12" data-reveal>
               <Button href="#contact">{cleanLabel(problem.cta.label)}</Button>
               <p className="mx-auto mt-4 max-w-xl text-sm text-muted">{problem.cta.text}</p>
             </div>
@@ -136,7 +136,7 @@ export function CourseTemplate({ page, crumbs }: { page: CoursePage; crumbs: { n
       {highlights ? (
         <Section>
           <SectionHeader badge={highlights.badge} title={highlights.title} subtitle={highlights.subtitle} />
-          <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4" data-stagger>
+          <div className="swipe grid gap-5 sm:grid-cols-2 lg:grid-cols-4" data-stagger>
             {highlights.cards.map((c, i) => (
               <article key={c.title} className="card card-hover group flex flex-col overflow-hidden">
                 <CardPhoto id={highlightPhotos[i]} />
@@ -160,8 +160,8 @@ export function CourseTemplate({ page, crumbs }: { page: CoursePage; crumbs: { n
       {why ? (
         <Section>
           <SectionHeader badge={why.badge} title={why.title} subtitle={why.subtitle} />
-          <div className="grid gap-6 lg:grid-cols-[1.4fr_1fr]">
-            <div className="grid gap-4 sm:grid-cols-2" data-stagger>
+          <div className="grid gap-6 *:min-w-0 lg:grid-cols-[1.4fr_1fr]">
+            <div className="swipe grid gap-4 sm:grid-cols-2" data-stagger>
               {why.cards.map((c, i) => (
                 <article key={c.title} className="card card-hover group overflow-hidden">
                   <CardPhoto id={whyPhotos[i]} />
@@ -172,7 +172,7 @@ export function CourseTemplate({ page, crumbs }: { page: CoursePage; crumbs: { n
                 </article>
               ))}
             </div>
-            <aside className="card flex flex-col border-line-strong lg:sticky lg:top-28 lg:self-start p-8 shadow-[0_30px_90px_-40px_rgba(57,255,20,0.5)]" data-reveal>
+            <aside className="card flex flex-col border-line-strong lg:sticky lg:top-28 lg:self-start p-5 sm:p-8 shadow-[0_30px_90px_-40px_rgba(57,255,20,0.5)]" data-reveal>
               <div>
                 <h3 className="text-2xl font-bold">{why.impact.title}</h3>
                 <p className="mt-2 text-muted">{why.impact.text}</p>
@@ -206,7 +206,7 @@ export function CourseTemplate({ page, crumbs }: { page: CoursePage; crumbs: { n
             tabs={curriculum.tabs.map((t) => ({
               name: t.name,
               content: (
-                <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+                <div className="swipe grid gap-5 md:grid-cols-2 lg:grid-cols-3">
                   {t.modules.map((m) => (
                     <article key={m.title} className="card card-hover flex flex-col p-6">
                       <div className="flex items-center gap-3">
@@ -309,7 +309,7 @@ export function CourseTemplate({ page, crumbs }: { page: CoursePage; crumbs: { n
                 ))}
               </ul>
             </div>
-            <div data-reveal>
+            <div className="max-lg:order-first" data-reveal>
               <EnquiryForm
                 context={courseName}
                 title={contact.form.title}

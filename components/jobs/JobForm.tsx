@@ -7,12 +7,9 @@ import { JOB_PICK, type JobPick } from "./PickLink";
 import { EXPERIENCE, JOB_FIELDS, LOOKING_FOR, STUDENT } from "@/lib/jobs";
 import { waLink } from "@/lib/site";
 
-const input =
-  "w-full rounded-xl border border-line bg-black/40 px-4 py-3 text-base text-text placeholder:text-muted/60 transition-colors focus:border-brand focus:outline-none aria-[invalid=true]:border-red-500/70";
-
 function Row({ label, hint, error, optional, wide, children }: { label: string; hint?: string; error?: string; optional?: boolean; wide?: boolean; children: ReactNode }) {
   return (
-    <label className={`grid content-start gap-1.5 text-sm font-medium ${wide ? "sm:col-span-2" : ""}`}>
+    <label className={`grid min-w-0 content-start gap-2 text-[15px] font-medium ${wide ? "sm:col-span-2" : ""}`}>
       <span>
         {label}
         {optional ? <span className="font-normal text-muted"> (optional)</span> : null}
@@ -30,7 +27,7 @@ function Part({ n, title, children }: { n: number; title: string; children: Reac
         <span className="grid size-7 shrink-0 place-items-center rounded-full bg-brand/15 text-sm text-brand">{n}</span>
         {title}
       </legend>
-      <div className="clear-both grid gap-4 sm:grid-cols-2">{children}</div>
+      <div className="clear-both grid gap-5 sm:grid-cols-2">{children}</div>
     </fieldset>
   );
 }
@@ -95,7 +92,7 @@ export function JobForm() {
     );
   }
 
-  const props = (name: string) => ({ name, className: input, "aria-invalid": errors[name] ? true : undefined });
+  const props = (name: string) => ({ name, className: "field", "aria-invalid": errors[name] ? true : undefined });
   const select = (name: string, options: readonly string[]) => (
     <select {...props(name)} required defaultValue="">
       <option value="" disabled>
@@ -182,7 +179,7 @@ export function JobForm() {
       <button
         type="submit"
         disabled={state === "sending"}
-        className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-brand px-6 font-semibold text-brand-ink transition-shadow hover:shadow-[0_0_32px_-4px_rgba(57,255,20,0.7)] disabled:opacity-60"
+        className="inline-flex min-h-13 items-center justify-center gap-2 rounded-full bg-brand px-6 font-semibold text-brand-ink transition-shadow hover:shadow-[0_0_32px_-4px_rgba(57,255,20,0.7)] disabled:opacity-60"
       >
         {state === "sending" ? "Sending…" : "Send my details"}
         {state === "sending" ? <LoaderCircle className="size-4 animate-spin" aria-hidden="true" /> : <Send className="size-4" aria-hidden="true" />}

@@ -21,7 +21,7 @@ const ICON_NAMES: Record<string, string> = {
 function Ctas({ ctas, center }: { ctas: { label: string; href: string }[]; center?: boolean }) {
   if (!ctas.length) return null;
   return (
-    <div className={`mt-8 flex flex-wrap gap-3 ${center ? "justify-center" : ""}`}>
+    <div className={`btn-row mt-7 flex flex-wrap gap-3 sm:mt-8 ${center ? "justify-center" : ""}`}>
       {ctas.map((c, i) => (
         <Button key={c.label} href={c.href} variant={i === 0 ? "primary" : "ghost"}>
           {c.label}
@@ -68,7 +68,7 @@ function Block({ b, courseName, city, photos }: { b: BranchBlock; courseName: st
               </div>
             <ul className="grid gap-3 sm:grid-cols-2" data-stagger>
               {b.checks.map((c) => (
-                <li key={c} className="card flex items-center gap-4 p-5">
+                <li key={c} className="card flex items-center gap-4 p-3.5 sm:p-5">
                   <IconBox>
                     <CircleCheck className="size-5" aria-hidden="true" />
                   </IconBox>
@@ -85,7 +85,7 @@ function Block({ b, courseName, city, photos }: { b: BranchBlock; courseName: st
       return (
         <Section>
           <SectionHeader title={b.title} subtitle={b.sub} />
-          <div className={`grid gap-5 ${cols}`} data-stagger>
+          <div className={`swipe grid gap-5 ${cols}`} data-stagger>
             {b.cards.map((c, i) => (
               <article key={c.title} className="card card-hover group flex flex-col overflow-hidden">
                 <CardPhoto id={photos[i]} />
@@ -116,7 +116,7 @@ function Block({ b, courseName, city, photos }: { b: BranchBlock; courseName: st
       return (
         <Section id={b.id}>
           <SectionHeader title={b.title} subtitle={b.sub} />
-          <ol className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4" data-stagger>
+          <ol className="swipe-3 grid gap-4 sm:grid-cols-2 lg:grid-cols-4" data-stagger>
             {b.modules.map((m) => (
               <li key={m.number} className="card card-hover p-5">
                 <span className="font-display text-sm font-bold text-brand">{m.number}</span>
@@ -186,7 +186,7 @@ function Block({ b, courseName, city, photos }: { b: BranchBlock; courseName: st
       return (
         <Section>
           <SectionHeader title={b.title} />
-          <ol className="relative mx-auto grid max-w-3xl gap-6 border-l border-line-strong pl-8" data-stagger>
+          <ol className="relative mx-auto grid max-w-3xl gap-4 border-l border-line-strong pl-8 max-sm:ml-5 sm:gap-6" data-stagger>
             {b.items.map((it) => (
               <li key={it.number} className="relative">
                 <span className="absolute -left-[3.05rem] top-0 grid size-10 place-items-center rounded-full border border-brand bg-black font-display text-sm font-bold text-brand shadow-[0_0_20px_rgba(57,255,20,0.4)]">
@@ -207,11 +207,11 @@ function Block({ b, courseName, city, photos }: { b: BranchBlock; courseName: st
         <Section>
           <SectionHeader title={b.title} />
           <div className="card mx-auto max-w-4xl overflow-x-auto p-0" data-reveal>
-            <table className="w-full min-w-[560px] text-left text-sm">
+            <table className="w-full text-left text-[13px] sm:min-w-[560px] sm:text-sm">
               <thead>
                 <tr className="border-b border-line">
                   {b.head.map((h, i) => (
-                    <th key={h} scope="col" className={`px-5 py-4 font-display font-semibold ${i === 1 ? "bg-brand/10 text-brand" : "text-text"}`}>
+                    <th key={h} scope="col" className={`px-3 py-3.5 font-display sm:px-5 sm:py-4 font-semibold ${i === 1 ? "bg-brand/10 text-brand" : "text-text"}`}>
                       {h}
                     </th>
                   ))}
@@ -220,16 +220,16 @@ function Block({ b, courseName, city, photos }: { b: BranchBlock; courseName: st
               <tbody>
                 {b.rows.map((r) => (
                   <tr key={r[0]} className="border-b border-line/60 last:border-0">
-                    <th scope="row" className="px-5 py-3.5 font-medium text-text/90">
+                    <th scope="row" className="px-3 py-3 font-medium sm:px-5 sm:py-3.5 text-text/90">
                       {r[0]}
                     </th>
-                    <td className="bg-brand/5 px-5 py-3.5">
+                    <td className="bg-brand/5 px-3 py-3 sm:px-5 sm:py-3.5">
                       <span className="flex items-center gap-2 text-text">
                         <CircleCheck className="size-4 shrink-0 text-brand" aria-hidden="true" />
                         {r[1]}
                       </span>
                     </td>
-                    <td className="px-5 py-3.5 text-muted">
+                    <td className="px-3 py-3 text-muted sm:px-5 sm:py-3.5">
                       <span className="flex items-center gap-2">
                         <CircleX className="size-4 shrink-0 text-[#ff8a8a]/70" aria-hidden="true" />
                         {r[2]}
@@ -323,19 +323,19 @@ function Block({ b, courseName, city, photos }: { b: BranchBlock; courseName: st
               </Badge>
               <h2 className="mt-4 text-3xl font-bold sm:text-4xl">{b.title}</h2>
               <p className="mt-4 text-muted">{b.text}</p>
-              <dl className="mt-8 grid grid-cols-3 gap-3">
+              <dl className="mt-6 grid grid-cols-3 gap-2 sm:mt-8 sm:gap-3">
                 {b.counters.map((s) => (
-                  <div key={s.label} className="card p-4 text-center">
+                  <div key={s.label} className="card p-3 text-center sm:p-4">
                     <dt className="sr-only">{s.label}</dt>
                     <dd>
                       <span className="block font-display text-2xl font-bold text-brand">{s.value}</span>
-                      <span className="text-xs text-muted">{s.label}</span>
+                      <span className="mt-1 block text-xs leading-snug text-muted">{s.label}</span>
                     </dd>
                   </div>
                 ))}
               </dl>
             </div>
-            <div data-reveal>
+            <div className="max-lg:order-first" data-reveal>
               <EnquiryForm
                 context={`${courseName} (${city} branch)`}
                 fields={b.fields.map((f, i) => ({
@@ -377,7 +377,7 @@ export function BranchCourseTemplate({ page, city, crumbs }: { page: BranchPage;
   return (
     <>
       {hero?.type === "hero" ? (
-        <section className="relative overflow-hidden pb-16 pt-36 sm:pt-44">
+        <section className="relative overflow-hidden pb-10 sm:pb-16 pt-28 sm:pt-44">
           <Container>
             <Breadcrumbs items={crumbs} />
             <div className="grid items-center gap-12 lg:grid-cols-[1.15fr_0.85fr]">
@@ -412,7 +412,7 @@ export function BranchCourseTemplate({ page, city, crumbs }: { page: BranchPage;
             </div>
           </Container>
           {hero.marquee.length ? (
-            <div className="marquee mt-16 overflow-hidden border-y border-line bg-black/40 py-4">
+            <div className="marquee mt-8 sm:mt-16 overflow-hidden border-y border-line bg-black/40 py-4">
               <ul className="marquee-track gap-10 pr-10">
                 {[...hero.marquee, ...hero.marquee].map((m, i) => (
                   <li key={i} className="flex items-center gap-10 whitespace-nowrap font-display text-lg font-semibold text-text/80" aria-hidden={i >= hero.marquee.length}>

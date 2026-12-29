@@ -73,7 +73,7 @@ const SKILL_LINKS = [
 
 function CardGrid({ group, cols = 3, links, photos }: { group: CardGroup; cols?: 3 | 4; links?: string[]; photos?: PhotoId[] }) {
   return (
-    <div className={`grid gap-5 sm:grid-cols-2 ${cols === 4 ? "lg:grid-cols-4" : "lg:grid-cols-3"}`} data-stagger>
+    <div className={`swipe grid gap-5 sm:grid-cols-2 ${cols === 4 ? "lg:grid-cols-4" : "lg:grid-cols-3"}`} data-stagger>
       {group.cards.map((c, i) => (
         <article key={c.title} className="card card-hover group flex flex-col overflow-hidden">
           <CardPhoto id={photos?.[i]} />
@@ -113,7 +113,7 @@ export default function HomePage() {
   return (
     <>
       {/* HERO */}
-      <section className="relative flex min-h-[92svh] items-center overflow-hidden pb-20 pt-40">
+      <section className="relative flex items-center overflow-hidden pb-10 pt-28 sm:min-h-[92svh] sm:pb-20 sm:pt-40">
         <div className="pointer-events-none absolute inset-0 -z-10" aria-hidden="true">
           <div className="absolute left-1/2 top-1/3 size-[640px] -translate-x-1/2 -translate-y-1/2 glow text-brand/20" />
           {HERO_LABELS.map(([t, left, top], i) => (
@@ -136,19 +136,19 @@ export default function HomePage() {
           <Rich
             as="h1"
             html={hero.title}
-            className="mx-auto mt-6 max-w-5xl font-display text-5xl font-bold leading-[1.02] sm:text-6xl lg:text-[5.5rem] [&_span]:whitespace-nowrap [&_span]:bg-gradient-to-r [&_span]:from-brand [&_span]:to-accent [&_span]:bg-clip-text [&_span]:text-transparent"
+            className="mx-auto mt-6 max-w-5xl font-display text-[9.8vw] font-bold leading-[1.08] sm:leading-[1.02] sm:text-6xl lg:text-[5.5rem] [&_span]:whitespace-nowrap [&_span]:bg-gradient-to-r [&_span]:from-brand [&_span]:to-accent [&_span]:bg-clip-text [&_span]:text-transparent"
           />
           <p className="mx-auto mt-7 max-w-2xl text-lg text-muted sm:text-xl">{hero.text}</p>
-          <div className="mt-10 flex flex-wrap justify-center gap-3">
+          <div className="btn-row mt-10 flex flex-wrap justify-center gap-3">
             <Button href="#courses">Explore Courses</Button>
             <Button href="/contact-us" variant="ghost">
               Book a Free Demo
             </Button>
           </div>
-          <ul className="mx-auto mt-12 flex max-w-3xl flex-wrap justify-center gap-3" data-stagger>
+          <ul className="mx-auto mt-7 flex max-w-3xl flex-wrap justify-center gap-2 sm:mt-12 sm:gap-3" data-stagger>
             {hero.features.map((f) => (
-              <li key={f} className="card flex items-center gap-2 px-4 py-2.5 text-sm font-medium">
-                <ShieldCheck className="size-4 text-brand" aria-hidden="true" />
+              <li key={f} className="card flex items-center gap-2 px-3 py-2 text-[13px] font-medium sm:px-4 sm:py-2.5 sm:text-sm">
+                <ShieldCheck className="size-4 shrink-0 text-brand" aria-hidden="true" />
                 {f.replace(/^✔\s*/, "")}
               </li>
             ))}
@@ -166,8 +166,8 @@ export default function HomePage() {
       <Section id="courses">
         <SectionHeader badge="Courses" title={skills.title} subtitle={skills.text} />
         <CardGrid group={skills} links={SKILL_LINKS} photos={SKILL_PHOTOS} />
-        <div className="mt-12 grid gap-5 lg:grid-cols-[2fr_1fr]">
-          <div className="card p-6" data-reveal>
+        <div className="mt-6 grid gap-5 sm:mt-12 lg:grid-cols-[2fr_1fr]">
+          <div className="card p-4 sm:p-6" data-reveal>
             <h3 className="text-lg font-bold">Courses in Mohali &amp; Chandigarh</h3>
             <ul className="mt-4 grid gap-2 sm:grid-cols-2">
               {COURSES.map((c) => (
@@ -183,7 +183,7 @@ export default function HomePage() {
               ))}
             </ul>
           </div>
-          <div className="card p-6" data-reveal>
+          <div className="card p-4 sm:p-6" data-reveal>
             <h3 className="text-lg font-bold">Programming Languages</h3>
             <ul className="mt-4 grid gap-2">
               {LANGUAGES.map((c) => (
@@ -207,14 +207,14 @@ export default function HomePage() {
         <SectionHeader title={technologies.title} subtitle={technologies.text} />
         <CardGrid group={technologies} cols={4} />
         <p className="mt-10 flex items-center justify-center gap-2 text-center text-sm text-muted" data-reveal>
-          <Rocket className="size-4 text-brand" aria-hidden="true" />
+          <Rocket className="size-4 shrink-0 text-brand" aria-hidden="true" />
           {technologies.footer}
         </p>
       </Section>
 
       {/* BANNER */}
       <Section>
-        <div className="relative grid items-center gap-10 overflow-hidden rounded-3xl border border-line-strong bg-gradient-to-br from-brand/10 via-black/50 to-transparent p-8 sm:p-12 lg:grid-cols-2" data-reveal>
+        <div className="relative grid items-center gap-10 overflow-hidden rounded-3xl border border-line-strong bg-gradient-to-br from-brand/10 via-black/50 to-transparent p-5 sm:p-12 lg:grid-cols-2" data-reveal>
           <div>
             <Rich as="h2" html={banner.title} className="text-3xl font-bold sm:text-5xl" />
             <p className="mt-5 text-lg text-muted">{banner.text}</p>
@@ -222,9 +222,9 @@ export default function HomePage() {
               <Button href="/contact-us">{banner.cta.replace(/\s*→$/, "")}</Button>
             </div>
           </div>
-          <ul className="grid grid-cols-4 gap-3" aria-label="Technologies we use">
+          <ul className="grid grid-cols-4 gap-2 sm:gap-3" aria-label="Technologies we use">
             {banner.icons.map((i) => (
-              <li key={i} className="flex aspect-square flex-col items-center justify-center gap-2 rounded-2xl border border-line bg-black/40 p-2 text-center font-display text-[11px] font-semibold text-text/80 transition-colors hover:border-brand hover:text-brand sm:text-xs">
+              <li key={i} className="flex aspect-square flex-col items-center justify-center gap-2 rounded-2xl border border-line bg-black/40 p-1 text-center font-display text-xs font-semibold sm:p-2 text-text/80 transition-colors hover:border-brand hover:text-brand sm:text-xs">
                 <BrandLogos text={TECH[i] ?? i} size="size-7 sm:size-9" />
                 {TECH[i] ?? i}
               </li>
@@ -235,12 +235,12 @@ export default function HomePage() {
 
       {/* WHY LEARN DIGITAL SKILLS */}
       <Section>
-        <div className="mx-auto mb-12 max-w-3xl text-center" data-reveal>
+        <div className="mx-auto mb-7 max-w-3xl text-center sm:mb-12" data-reveal>
           <Rich as="h2" html={whyLearn.title} className="text-3xl font-bold sm:text-5xl" />
           <h3 className="mt-4 text-lg font-semibold text-accent sm:text-xl">{whyLearn.subtitle}</h3>
           <p className="mt-3 text-muted">{whyLearn.text}</p>
         </div>
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4" data-stagger>
+        <div className="swipe grid gap-4 sm:grid-cols-2 lg:grid-cols-4" data-stagger>
           {whyLearn.cards.map((c, i) => (
             <article key={c.title} className="card card-hover group flex flex-col overflow-hidden">
               <CardPhoto id={WHY_PHOTOS[i]} />
@@ -255,7 +255,7 @@ export default function HomePage() {
             </article>
           ))}
         </div>
-        <div className="mt-14 rounded-3xl border border-line-strong bg-[radial-gradient(circle_at_50%_0%,rgba(57,255,20,0.2),transparent_65%)] px-6 py-12 text-center" data-reveal>
+        <div className="mt-8 rounded-3xl border border-line-strong bg-[radial-gradient(circle_at_50%_0%,rgba(57,255,20,0.2),transparent_65%)] px-5 py-9 sm:mt-14 sm:px-6 sm:py-12 text-center" data-reveal>
           <h3 className="text-2xl font-bold sm:text-3xl">{whyLearn.cta.title}</h3>
           <p className="mx-auto mt-3 max-w-xl text-muted">{whyLearn.cta.text}</p>
           <div className="mt-7 flex justify-center">
@@ -265,7 +265,7 @@ export default function HomePage() {
             </Button>
           </div>
           <p className="mt-5 flex items-center justify-center gap-2 text-xs text-muted">
-            <Clock className="size-3.5" aria-hidden="true" />
+            <Clock className="size-3.5 shrink-0" aria-hidden="true" />
             {whyLearn.cta.note}
           </p>
         </div>
@@ -281,12 +281,12 @@ export default function HomePage() {
           title="Admissions Open at Our New <span>Patiala &amp; Kharar Branches</span>"
           subtitle="The same practical, project-based training from Rank Up Digitaly, beyond Mohali and Chandigarh. LED smart classrooms, 2 days free demo classes, live projects and 100% placement assistance."
         />
-        <div className="grid gap-6 lg:grid-cols-2">
+        <div className="swipe grid gap-6 lg:grid-cols-2">
           {BRANCHES.map((b) => (
             <div key={b.key} className="group relative overflow-hidden rounded-3xl border border-accent/40 bg-gradient-to-br from-accent/15 via-black/60 to-brand/10" data-reveal>
               <CardPhoto id={`branch-${b.key}`} className="aspect-[21/9]" />
               <div className="absolute -right-24 -top-24 size-64 glow text-accent/15" aria-hidden="true" />
-              <div className="relative p-6 sm:p-8">
+              <div className="relative p-4 sm:p-8">
                 <h3 className="flex items-center gap-3 text-2xl font-bold sm:text-3xl">
                   <MapPin className="size-7 text-accent" aria-hidden="true" />
                   {b.city} Branch
@@ -304,7 +304,7 @@ export default function HomePage() {
                     </li>
                   ))}
                 </ul>
-                <div className="mt-6">
+                <div className="btn-row mt-5 flex sm:mt-6">
                   <Button href={b.hub}>{`Explore ${b.city} Branch`}</Button>
                 </div>
               </div>

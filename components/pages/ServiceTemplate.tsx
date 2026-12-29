@@ -16,7 +16,7 @@ export function ServiceTemplate({ page, crumbs }: { page: ServicePage; crumbs: {
   const whyPhotos = pickPhotos(why.cards.map((c) => c.title), page.meta.title, servicePhotos);
   return (
     <>
-      <section className="relative overflow-hidden pb-20 pt-36 sm:pt-44">
+      <section className="relative overflow-hidden pb-10 sm:pb-20 pt-28 sm:pt-44">
         <LazyVideo name="one" className="absolute inset-0 -z-10 size-full object-cover opacity-25" />
         <div className="absolute inset-0 -z-10 bg-gradient-to-b from-black/70 via-black/60 to-[var(--bg)]" aria-hidden="true" />
         <Container>
@@ -29,7 +29,7 @@ export function ServiceTemplate({ page, crumbs }: { page: ServicePage; crumbs: {
                 <Rich key={p} as="p" html={p} />
               ))}
             </div>
-            <div className="mt-9 flex flex-wrap gap-3">
+            <div className="btn-row mt-9 flex flex-wrap gap-3">
               {hero.buttons.map((b, i) => (
                 <Button key={b} href="#contact" variant={i === 0 ? "primary" : "ghost"}>
                   {b}
@@ -72,7 +72,7 @@ export function ServiceTemplate({ page, crumbs }: { page: ServicePage; crumbs: {
 
       <Section>
         <SectionHeader title={why.title} subtitle={why.text} />
-        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4" data-stagger>
+        <div className="swipe grid gap-5 sm:grid-cols-2 lg:grid-cols-4" data-stagger>
           {why.cards.map((c, i) => (
             <article key={c.title} className="card card-hover group overflow-hidden">
               <CardPhoto id={whyPhotos[i]} />
@@ -87,13 +87,13 @@ export function ServiceTemplate({ page, crumbs }: { page: ServicePage; crumbs: {
       </Section>
 
       <Section id="services">
-        <div className="grid gap-10 lg:grid-cols-[0.9fr_1.1fr]">
+        <div className="grid gap-6 *:min-w-0 sm:gap-10 lg:grid-cols-[0.9fr_1.1fr]">
           <div className="lg:sticky lg:top-28 lg:self-start" data-reveal>
             <Badge>What we do</Badge>
             <Rich as="h2" html={services.title} className="mt-4 text-3xl font-bold sm:text-4xl" />
             <p className="mt-4 text-muted">{services.text}</p>
           </div>
-          <div className="grid gap-4" data-stagger>
+          <div className="swipe grid gap-4" data-stagger>
             {services.items.map((s) => (
               <article key={s.title} className="card card-hover group overflow-hidden">
                 <CardPhoto id={photoFor(s.title)} className="aspect-[21/9]" />
@@ -127,10 +127,10 @@ export function ServiceTemplate({ page, crumbs }: { page: ServicePage; crumbs: {
 
       <Section>
         <SectionHeader title={results.title} subtitle={results.text} />
-        <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3" data-stagger>
+        <ul className="grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-3" data-stagger>
           {results.items.map((r) => (
-            <li key={r.label} className="card p-6">
-              <span className="block font-display text-3xl font-bold text-brand">{r.value}</span>
+            <li key={r.label} className="card p-4 sm:p-6">
+              <span className="block font-display text-2xl sm:text-3xl font-bold text-brand">{r.value}</span>
               <span className="mt-2 block text-muted">{r.label}</span>
             </li>
           ))}
@@ -147,10 +147,10 @@ export function ServiceTemplate({ page, crumbs }: { page: ServicePage; crumbs: {
       </Section>
 
       <Section>
-        <div className="rounded-3xl border border-line-strong bg-[radial-gradient(circle_at_50%_0%,rgba(57,255,20,0.25),transparent_60%)] px-6 py-14 text-center" data-reveal>
+        <div className="rounded-3xl border border-line-strong bg-[radial-gradient(circle_at_50%_0%,rgba(57,255,20,0.25),transparent_60%)] px-5 py-10 text-center sm:py-14" data-reveal>
           <h2 className="text-3xl font-bold sm:text-4xl">{final.title}</h2>
           <p className="mx-auto mt-4 max-w-xl text-muted">{final.text}</p>
-          <div className="mt-8 flex flex-wrap justify-center gap-3">
+          <div className="btn-row mt-8 flex flex-wrap justify-center gap-3">
             {final.buttons.map((b, i) => (
               <Button key={b} href="#contact" variant={i === 0 ? "primary" : "ghost"}>
                 {b}

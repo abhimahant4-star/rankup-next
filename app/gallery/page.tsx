@@ -8,10 +8,25 @@ import { JsonLd } from "@/components/JsonLd";
 
 const { images } = readJson<{ images: GalleryImage[] }>("gallery.json");
 
-const sections = [
-  { id: "certification", title: "Certification", text: "Students receiving their course completion certificates.", images: images.filter((i) => i.category === "certification") },
-  { id: "moments", title: "Classroom & Events", text: "Practical classes, college seminars and celebrations.", images: images.filter((i) => !i.category) },
-];
+// The collage at the top. A photo that is removed from the gallery is simply left out.
+const FEATURED = ["completion-certificates-4307", "award-presented", "new-one", "group-photo-at-ganga", "newthree"];
+const featured = FEATURED.flatMap((name) => images.find((i) => i.src.includes(name)) ?? []);
+const rest = images.filter((i) => !featured.includes(i));
+
+// Photos are sorted by their description, so new ones added with scripts/gallery.mjs land in the right section.
+const groupOf = (i: GalleryImage) =>
+  i.category ? "certificates" : /seminar|college|event|award/i.test(i.alt) ? "events" : /birthday|festive|celebrat|office/i.test(i.alt) ? "team" : "classroom";
+
+const sections = (
+  [
+    { id: "classroom", title: "In the classroom", text: "Small batches, practical work and one-to-one help from trainers.", layout: "rows" },
+    { id: "certificates", title: "Certificate wall", text: "Students who completed their course with us.", layout: "wall" },
+    { id: "events", title: "Seminars and events", text: "Career talks at colleges and industry events.", layout: "rows" },
+    { id: "team", title: "Celebrations and team", text: "Birthdays, festivals and everyday life at the institute.", layout: "rows" },
+  ] as const
+)
+  .map((s) => ({ ...s, images: rest.filter((i) => groupOf(i) === s.id) }))
+  .filter((s) => s.images.length);
 
 export const metadata: Metadata = pageMetadata(
   {
@@ -29,17 +44,24 @@ const crumbs = [
 export default function GalleryPage() {
   return (
     <>
-      <section className="pb-4 pt-36 sm:pt-44">
+      <section className="pb-8 pt-28 sm:pt-44">
         <Container>
           <Breadcrumbs items={crumbs} />
-          <Badge>Gallery</Badge>
-          <h1 className="mt-5 max-w-3xl text-4xl font-bold sm:text-6xl">
-            Life at <span className="text-gradient">Rank Up Digitaly</span>
-          </h1>
-          <p className="mt-5 max-w-2xl text-lg text-muted">Real photos from our classrooms, practical sessions and student moments. Tap any photo to see it larger.</p>
-          <nav aria-label="Gallery sections" className="mt-7 flex flex-wrap gap-3">
+          <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
+            <div>
+              <Badge>Gallery</Badge>
+              <h1 className="mt-5 max-w-3xl text-4xl font-bold sm:text-6xl">
+                Life at <span className="text-gradient">Rank Up Digitaly</span>
+              </h1>
+            </div>
+            <p className="max-w-sm text-muted lg:pb-2">Real photos of our students, classes and events. Tap any photo to see it larger.</p>
+          </div>
+          <div className="mt-10">
+            <GalleryGrid images={featured} layout="feature" />
+          </div>
+          <nav aria-label="Gallery sections" className="mt-6 flex flex-wrap gap-2.5 sm:gap-3">
             {sections.map((s) => (
-              <a key={s.id} href={`#${s.id}`} className="inline-flex min-h-11 items-center gap-2 rounded-full border border-line-strong px-5 text-sm font-semibold transition-colors hover:border-brand hover:text-brand">
+              <a key={s.id} href={`#${s.id}`} className="inline-flex min-h-11 items-center gap-2 rounded-full border border-line-strong px-4 text-sm font-semibold transition-colors hover:border-brand hover:text-brand sm:px-5">
                 {s.title} <span className="text-muted">{s.images.length}</span>
               </a>
             ))}
@@ -47,10 +69,10 @@ export default function GalleryPage() {
         </Container>
       </section>
       {sections.map((s) => (
-        <Section key={s.id} id={s.id} className="scroll-mt-20 !py-10 sm:!py-14">
+        <Section key={s.id} id={s.id} className="!py-10 sm:!py-14">
           <h2 className="text-3xl font-bold sm:text-4xl">{s.title}</h2>
           <p className="mb-8 mt-2 text-muted">{s.text}</p>
-          <GalleryGrid images={s.images} />
+          <GalleryGrid images={s.images} layout={s.layout} />
         </Section>
       ))}
       <Section className="!pt-6">

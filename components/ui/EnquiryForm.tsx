@@ -7,6 +7,15 @@ import { SITE } from "@/lib/site";
 type Field = { name: string; label: string; type?: "text" | "email" | "tel" | "textarea"; required?: boolean };
 type Select = { name: string; label: string; options: string[] };
 
+const HINTS: Record<string, string> = {
+  name: "Your name",
+  phone: "10-digit number",
+  email: "name@gmail.com",
+  business: "Business name",
+  message: "Course, timing or fees you want to ask about",
+  goal: "Tell us what you want to achieve",
+};
+
 /**
  * Enquiry form. The old site's forms had no backend, so submissions open WhatsApp with the details
  * pre-filled — the team's existing enquiry channel.
@@ -61,11 +70,8 @@ export function EnquiryForm({
     );
   }
 
-  const input =
-    "w-full rounded-xl border border-line bg-black/40 px-4 py-3 text-text placeholder:text-muted/60 transition-colors focus:border-brand focus:outline-none";
-
   return (
-    <form onSubmit={onSubmit} className="card grid gap-4 p-6 sm:p-8">
+    <form onSubmit={onSubmit} className="card grid gap-5 p-5 sm:p-8">
       {title ? (
         <div className="mb-1">
           <h3 className="flex items-center gap-2 text-xl font-bold">
@@ -76,25 +82,30 @@ export function EnquiryForm({
         </div>
       ) : null}
       {fields.map((f) => (
-        <label key={f.name} className="grid gap-1.5 text-sm font-medium">
-          {f.label}
+        <label key={f.name} className="grid gap-2 text-[15px] font-medium">
+          <span>
+            {f.label}
+            {f.required ? null : <span className="font-normal text-muted"> (optional)</span>}
+          </span>
           {f.type === "textarea" ? (
-            <textarea name={f.name} rows={4} required={f.required} className={input} />
+            <textarea name={f.name} rows={4} required={f.required} placeholder={HINTS[f.name]} className="field" />
           ) : (
             <input
               name={f.name}
               type={f.type ?? "text"}
               required={f.required}
-              autoComplete={f.type === "email" ? "email" : f.type === "tel" ? "tel" : f.name === "name" ? "name" : undefined}
-              className={input}
+              inputMode={f.type === "tel" ? "tel" : f.type === "email" ? "email" : undefined}
+              autoComplete={f.type === "email" ? "email" : f.type === "tel" ? "tel" : f.name === "name" ? "name" : f.name === "business" ? "organization" : undefined}
+              placeholder={HINTS[f.name]}
+              className="field"
             />
           )}
         </label>
       ))}
       {selects.map((s) => (
-        <label key={s.name} className="grid gap-1.5 text-sm font-medium">
+        <label key={s.name} className="grid min-w-0 gap-2 text-[15px] font-medium">
           {s.label}
-          <select name={s.name} className={input} defaultValue="">
+          <select name={s.name} className="field" defaultValue="">
             <option value="" disabled>
               Select…
             </option>
@@ -106,11 +117,11 @@ export function EnquiryForm({
       ))}
       {consent ? (
         <label className="flex items-start gap-3 text-sm text-muted">
-          <input type="checkbox" required className="mt-1 size-4 accent-[var(--brand)]" />
+          <input type="checkbox" required className="mt-0.5 size-5 shrink-0 accent-[var(--brand)]" />
           {consent}
         </label>
       ) : null}
-      <button type="submit" className="mt-1 inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-brand px-6 font-semibold text-brand-ink transition-shadow hover:shadow-[0_0_32px_-4px_rgba(57,255,20,0.7)]">
+      <button type="submit" className="mt-1 inline-flex min-h-13 items-center justify-center gap-2 rounded-full bg-brand px-6 font-semibold text-brand-ink transition-shadow hover:shadow-[0_0_32px_-4px_rgba(57,255,20,0.7)]">
         {submit}
         <Send className="size-4" aria-hidden="true" />
       </button>

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { getBranch } from "@/lib/site";
 import { pageMetadata } from "@/lib/seo";
-import { BranchHub, type HubCopy } from "@/components/pages/BranchHub";
+import { BranchHub, cityBranch, type HubCopy } from "@/components/pages/BranchHub";
 
 const branch = getBranch("kharar");
 
@@ -44,5 +44,5 @@ const copy: HubCopy = {
 };
 
 export default function KhararBranchPage() {
-  return <BranchHub branchKey="kharar" copy={copy} />;
+  return <BranchHub branch={cityBranch(branch)} copy={copy} />;
 }

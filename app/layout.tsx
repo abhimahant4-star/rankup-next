@@ -9,6 +9,7 @@ import { SiteOnly } from "@/components/layout/SiteOnly";
 import { Motion } from "@/components/motion/Motion";
 import { ParticleField } from "@/components/motion/Particles";
 import { JsonLd } from "@/components/JsonLd";
+import { GoogleAnalytics } from "@/components/GoogleAnalytics";
 import { SITE } from "@/lib/site";
 import { organizationLd } from "@/lib/seo";
 import { readJson } from "@/lib/content";
@@ -61,6 +62,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           <FloatingActions />
           <ScholarshipPopup />
           <Motion />
+          <GoogleAnalytics />
           <JsonLd data={organizationLd()} />
         </SiteOnly>
       </body>

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "@/components/ui/SmartLink";
 import { Clock, Mail, MapPin, Phone } from "lucide-react";
 import { WhatsAppIcon } from "@/components/ui/WhatsAppIcon";
-import { BRANCHES, SITE, waLink } from "@/lib/site";
+import { BRANCH_LINKS, BRANCHES, SITE, waLink } from "@/lib/site";
 import { breadcrumbLd, faqLd, pageMetadata } from "@/lib/seo";
 import { Badge, Container, IconBox, Section } from "@/components/ui/primitives";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
@@ -44,7 +44,7 @@ export default function ContactPage() {
   ];
   return (
     <>
-      <section className="pb-6 pt-36 sm:pt-44">
+      <section className="pb-2 pt-28 sm:pb-6 sm:pt-44">
         <Container>
           <Breadcrumbs items={crumbs} />
           <Badge>Get in touch</Badge>
@@ -57,9 +57,9 @@ export default function ContactPage() {
         </Container>
       </section>
 
-      <Section className="!pt-10">
+      <Section className="!pt-6 sm:!pt-10">
         <div className="grid gap-10 lg:grid-cols-[1fr_1fr]">
-          <div className="grid content-start gap-4" data-stagger>
+          <div className="grid content-start gap-3 sm:gap-4" data-stagger>
             <div className="card group overflow-hidden">
               <CardPhoto id="own-office" className="border-0" />
             </div>
@@ -86,17 +86,17 @@ export default function ContactPage() {
                 </>
               );
               return c.href ? (
-                <a key={c.title} href={c.href} className="card card-hover flex gap-4 p-5">
+                <a key={c.title} href={c.href} className="card card-hover flex items-center gap-4 p-4 sm:p-5">
                   {body}
                 </a>
               ) : (
-                <div key={c.title} className="card flex gap-4 p-5">
+                <div key={c.title} className="card flex items-center gap-4 p-4 sm:p-5">
                   {body}
                 </div>
               );
             })}
-            <a href={waLink("Hi Rank Up Digitaly, I'd like to book a free demo class.")} target="_blank" rel="noopener noreferrer" className="card card-hover flex items-center gap-4 border-[#25d366]/40 p-5">
-              <span className="grid size-12 place-items-center rounded-xl bg-[#25d366] text-white">
+            <a href={waLink("Hi Rank Up Digitaly, I'd like to book a free demo class.")} target="_blank" rel="noopener noreferrer" className="card card-hover flex items-center gap-4 border-[#25d366]/40 p-4 sm:p-5">
+              <span className="grid size-12 shrink-0 place-items-center rounded-xl bg-[#25d366] text-white">
                 <WhatsAppIcon className="size-6" />
               </span>
               <span>
@@ -104,19 +104,19 @@ export default function ContactPage() {
                 <span className="text-sm text-muted">Fastest way to reach our course advisors</span>
               </span>
             </a>
-            {BRANCHES.map((b) => (
-              <Link key={b.key} href={b.hub} className="card card-hover flex items-center gap-4 border-accent/40 p-5">
+            {BRANCH_LINKS.map((b) => (
+              <Link key={b.href} href={b.href} className="card card-hover flex items-center gap-4 border-accent/40 p-4 sm:p-5">
                 <IconBox>
                   <MapPin className="size-5" aria-hidden="true" />
                 </IconBox>
                 <span>
-                  <span className="block font-semibold text-accent">{b.city} Branch</span>
+                  <span className="block font-semibold text-accent">{b.label}</span>
                   <span className="text-sm text-muted">Admissions open. See courses, timings and directions</span>
                 </span>
               </Link>
             ))}
           </div>
-          <div id="enquiry" className="scroll-mt-28" data-reveal>
+          <div id="enquiry" className="max-lg:order-first" data-reveal>
             <EnquiryForm
               context="Contact page"
               title="Request a Free Callback"
@@ -139,12 +139,12 @@ export default function ContactPage() {
             title="Map — Rank Up Digitaly, Mohali"
             loading="lazy"
             referrerPolicy="no-referrer-when-downgrade"
-            className="h-[380px] w-full border-0 grayscale-[0.4] invert-[0.9] hue-rotate-180"
+            className="h-[300px] w-full sm:h-[380px] border-0 grayscale-[0.4] invert-[0.9] hue-rotate-180"
           />
         </div>
       </Section>
       <Section className="!pt-4">
-        <h2 className="mb-8 text-center text-3xl font-bold sm:text-4xl">Frequently asked questions</h2>
+        <h2 className="mb-6 text-center text-3xl font-bold sm:text-4xl">Frequently asked questions</h2>
         <div className="mx-auto max-w-3xl">
           <Faq items={FAQ} />
         </div>

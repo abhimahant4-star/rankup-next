@@ -1,6 +1,6 @@
 import Link from "@/components/ui/SmartLink";
 import type { Metadata } from "next";
-import { BRANCHES, COURSES } from "@/lib/site";
+import { BRANCH_LINKS, COURSES } from "@/lib/site";
 import { Button, Container } from "@/components/ui/primitives";
 
 export const metadata: Metadata = {
@@ -17,9 +17,9 @@ export default function NotFound() {
         <p className="mx-auto mt-4 max-w-xl text-muted">Try one of our popular courses below, or head back to the homepage.</p>
         <div className="mt-8 flex flex-wrap justify-center gap-3">
           <Button href="/">Go to Homepage</Button>
-          {BRANCHES.map((b) => (
-            <Button key={b.key} href={b.hub} variant="ghost">
-              {`${b.city} Branch`}
+          {BRANCH_LINKS.map((b) => (
+            <Button key={b.href} href={b.href} variant="ghost">
+              {b.label}
             </Button>
           ))}
         </div>

@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
-import { ArrowUpRight, Award, MonitorPlay, Briefcase, MapPin, Navigation, Phone, Trophy } from "lucide-react";
+import { ArrowUpRight, Award, MonitorPlay, Briefcase, MapPin, Phone, Trophy } from "lucide-react";
 import Link from "@/components/ui/SmartLink";
 import { readJson } from "@/lib/content";
-import { BRANCHES, COURSES, LANGUAGES, SITE } from "@/lib/site";
+import { BRANCHES, MOHALI, SITE } from "@/lib/site";
 import { breadcrumbLd, pageMetadata } from "@/lib/seo";
 import type { Meta } from "@/lib/types";
 import { Badge, Button, Chip, Container, Rich, Section } from "@/components/ui/primitives";
@@ -58,17 +58,16 @@ const WHY_PHOTOS: PhotoId[] = ["lead-generation", "training", "own-certificate",
 const WHY_ICONS = [Trophy, MonitorPlay, Award, Briefcase];
 
 /** All three branches. Mohali is the main institute; its courses are the main course pages. */
-const ALL_BRANCHES: { city: string; tag: string; address: string; note: string; photo: PhotoId; courses: number; href: string; cta: string; external?: boolean }[] = [
+const ALL_BRANCHES: { city: string; tag: string; address: string; note: string; photo: PhotoId; courses: number; href: string; cta: string }[] = [
   {
     city: "Mohali",
     tag: "Main Branch",
     address: `${SITE.address.street}, Mohali, Punjab`,
     note: "Serving Chandigarh, Mohali and the Tricity",
     photo: "own-office",
-    courses: COURSES.length + LANGUAGES.length,
-    href: "https://www.google.com/maps/search/?api=1&query=Rank+Up+Digitaly+Sohana+Mohali",
-    cta: "Get Directions",
-    external: true,
+    courses: MOHALI.courses.length,
+    href: MOHALI.hub,
+    cta: "Explore Mohali Branch",
   },
   ...BRANCHES.map((b) => ({
     city: b.city,
@@ -99,7 +98,7 @@ export default function AboutPage() {
   ];
   return (
     <>
-      <section className="relative overflow-hidden pb-10 pt-36 sm:pt-44">
+      <section className="relative overflow-hidden pb-10 pt-28 sm:pt-44">
         <Container>
           <Breadcrumbs items={crumbs} />
           <Badge>{hero.eyebrow}</Badge>
@@ -160,7 +159,7 @@ export default function AboutPage() {
 
       <Section>
         <Head label={values.label} title={values.title} />
-        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3" data-stagger>
+        <div className="swipe grid gap-5 sm:grid-cols-2 lg:grid-cols-3" data-stagger>
           {values.items.map((v, i) => (
             <article key={v.title} className="card card-hover group overflow-hidden">
               <CardPhoto id={VALUE_PHOTOS[i]} />
@@ -212,7 +211,7 @@ export default function AboutPage() {
 
       <Section id="team">
         <Head label={team.label} title={team.title} />
-        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4" data-stagger>
+        <div className="swipe grid gap-5 sm:grid-cols-2 lg:grid-cols-4" data-stagger>
           {team.members.map((m) => (
             <article key={m.name} className="card card-hover p-6">
               <span className="grid size-14 place-items-center rounded-2xl bg-brand/15 font-display text-lg font-bold text-brand">{m.initials}</span>
@@ -227,7 +226,7 @@ export default function AboutPage() {
       <Section id="courses">
         <Head label={courses.label} title={courses.title} />
         {courses.text ? <p className="-mt-6 mb-10 max-w-2xl text-muted">{courses.text}</p> : null}
-        <div className="grid gap-5 lg:grid-cols-3" data-stagger>
+        <div className="swipe grid gap-5 lg:grid-cols-3" data-stagger>
           {courses.items.map((c, i) => (
             <Link key={c.title} href={COURSE_LINKS[i] ?? "/"} className="card card-hover group flex flex-col overflow-hidden">
               <CardPhoto id={photoFor(c.title)} />
@@ -253,7 +252,7 @@ export default function AboutPage() {
             </Link>
           ))}
         </div>
-        <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4" data-stagger>
+        <div className="swipe mt-6 grid gap-4 sm:mt-8 sm:grid-cols-2 lg:grid-cols-4" data-stagger>
           {courses.why.map((w, i) => {
             const I = WHY_ICONS[i] ?? Award;
             return (
@@ -272,7 +271,7 @@ export default function AboutPage() {
 
       <Section id="branches">
         <Head label="Our Branches" title="Learn at a branch <span>near you</span>" />
-        <div className="grid gap-5 lg:grid-cols-3" data-stagger>
+        <div className="swipe grid gap-5 lg:grid-cols-3" data-stagger>
           {ALL_BRANCHES.map((b) => (
             <article key={b.city} className="card group flex flex-col overflow-hidden">
               <CardPhoto id={b.photo} />
@@ -297,13 +296,7 @@ export default function AboutPage() {
                   </li>
                 </ul>
                 <div className="mt-auto pt-6">
-                  {b.external ? (
-                    <a href={b.href} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-12 items-center gap-2 rounded-full bg-brand px-6 text-sm font-semibold text-brand-ink transition-shadow hover:shadow-[0_0_28px_-4px_rgba(57,255,20,0.8)]">
-                      <Navigation className="size-4" aria-hidden="true" /> {b.cta}
-                    </a>
-                  ) : (
-                    <Button href={b.href}>{b.cta}</Button>
-                  )}
+                  <Button href={b.href}>{b.cta}</Button>
                 </div>
               </div>
             </article>
@@ -315,7 +308,7 @@ export default function AboutPage() {
 
       <Section>
         <Head label={reviews.label} title={reviews.title} />
-        <div className="grid gap-5 md:grid-cols-2" data-stagger>
+        <div className="swipe grid gap-5 md:grid-cols-2" data-stagger>
           {reviews.items.map((r) => (
             <figure key={r.author} className="card p-6">
               <p className="text-brand" aria-label={`${r.stars.replace(/[^★]/g, "").length} out of 5 stars`}>
@@ -332,14 +325,14 @@ export default function AboutPage() {
       </Section>
 
       <Section>
-        <div className="relative overflow-hidden rounded-3xl border border-line-strong px-6 py-16 text-center sm:px-12" data-reveal>
+        <div className="relative overflow-hidden rounded-3xl border border-line-strong px-5 py-10 text-center sm:py-16 sm:px-12" data-reveal>
           <div className="bg-grid absolute inset-0" aria-hidden="true" />
           <div className="absolute left-1/2 top-0 size-96 -translate-x-1/2 glow text-brand/20" aria-hidden="true" />
           <div className="relative">
             <p className="font-mono text-sm text-brand">{cta.label}</p>
             <Rich as="h2" html={cta.title} className="mt-4 font-display text-5xl font-bold leading-[0.95] sm:text-7xl" />
             <p className="mx-auto mt-6 max-w-2xl text-muted">{cta.text}</p>
-            <div className="mt-8 flex flex-wrap justify-center gap-3">
+            <div className="btn-row mt-8 flex flex-wrap justify-center gap-3">
               <Button href={SITE.phoneHref}>{cta.buttons[0]?.label.replace(/^\S+\s/, "") ?? `Call ${SITE.phone}`}</Button>
               <Button href="/#courses" variant="ghost">
                 {cta.buttons[1]?.label ?? "Explore Courses"}
