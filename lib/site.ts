@@ -89,11 +89,13 @@ export const getBranch = (key: BranchKey): Branch => BRANCHES.find((b) => b.key 
 /** The main institute. Its courses are the main course pages, so it is not in BRANCHES, which have their own copies. */
 export const MOHALI = { city: "Mohali", hub: "/mohali-branch", courses: [...COURSES, ...LANGUAGES], postalCode: "140308" };
 
-/** Links to every branch page: the "Branches" menu, footer and contact page. */
+/** Links to every branch page: header top bar, footer and contact page. */
 export const BRANCH_LINKS: NavLink[] = [MOHALI, ...BRANCHES].map((b) => ({ label: `${b.city} Branch`, href: b.hub }));
 
+/** Columns of the "Branches" menu. Mohali leaves out the languages, which have their own menu beside it. */
+export const BRANCH_MENU: { city: string; hub: string; courses: NavLink[] }[] = [{ ...MOHALI, courses: COURSES }, ...BRANCHES];
+
 export const NAV_GROUPS: { label: string; links: NavLink[] }[] = [
-  { label: "Branches", links: BRANCH_LINKS },
   { label: "Services", links: SERVICES },
   { label: "Languages", links: LANGUAGES },
 ];

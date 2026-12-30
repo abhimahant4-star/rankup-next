@@ -4,10 +4,10 @@ import Link from "@/components/ui/SmartLink";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState, type PointerEvent, type ReactNode } from "react";
-import { ChevronDown, Mail, MapPin, Menu, Phone, X } from "lucide-react";
+import { ArrowRight, ChevronDown, Mail, MapPin, Menu, Phone, X } from "lucide-react";
 import { BranchNames } from "./BranchNames";
 import { BrandLogos } from "@/components/ui/BrandLogos";
-import { NAV_GROUPS, SITE } from "@/lib/site";
+import { BRANCH_MENU, NAV_GROUPS, SITE } from "@/lib/site";
 
 /** One expandable row of the phone menu. Closed content stays in the page (crawlable) but can't be focused. */
 function DrawerGroup({ label, open, onToggle, children }: { label: string; open: boolean; onToggle: () => void; children: ReactNode }) {
@@ -27,6 +27,7 @@ export function Header() {
   const [open, setOpen] = useState<string | null>(null);
   const [drawer, setDrawer] = useState(false);
   const [mobileGroup, setMobileGroup] = useState<string | null>(null);
+  const [mobileBranch, setMobileBranch] = useState<string | null>(null);
   const [stuck, setStuck] = useState(false);
   const navRef = useRef<HTMLElement>(null);
 
@@ -106,7 +107,7 @@ export function Header() {
           </div>
         </div>
 
-        <nav ref={navRef} aria-label="Main" className="mx-auto flex h-[72px] max-w-[1200px] items-center justify-between gap-4 px-4 sm:px-6">
+        <nav ref={navRef} aria-label="Main" className="relative mx-auto flex h-[72px] max-w-[1200px] items-center justify-between gap-4 px-4 sm:px-6">
           <Link href="/" className="shrink-0" aria-label={`${SITE.name} — home`}>
             <Image src="/images/rank-logo.webp" alt={SITE.name} width={144} height={64} priority className="h-12 w-auto sm:h-14" />
           </Link>
@@ -116,6 +117,39 @@ export function Header() {
               <Link href="/" className={`rounded-full px-2 py-2 text-sm font-medium hover:text-brand xl:px-3 ${isActive("/") ? "text-brand" : "text-text"}`}>
                 Home
               </Link>
+            </li>
+            {/* Not "relative": the wide panel is centred on the whole bar and starts right under the button. */}
+            <li {...hover("Branches")}>
+              {menuButton("Branches")}
+              <div className={`absolute left-1/2 top-[calc(50%+22px)] w-[800px] max-w-[calc(100vw-3rem)] -translate-x-1/2 pt-3 transition-all duration-200 ${shown("Branches")}`}>
+                <div className="card grid max-h-[calc(100dvh-8.5rem)] grid-cols-3 gap-3 overflow-y-auto overscroll-contain !bg-[#0a100a] !bg-none p-4 shadow-2xl">
+                  {BRANCH_MENU.map((b) => (
+                    <div key={b.city} className="flex flex-col">
+                      <Link href={b.hub} className="flex items-center gap-2 border-b border-line px-3 pb-2.5 pt-1 font-display font-bold hover:text-brand">
+                        <MapPin className="size-4 text-brand" aria-hidden="true" /> {b.city}
+                      </Link>
+                      <ul className="py-1.5">
+                        {b.courses.map((l) => (
+                          <li key={l.href}>
+                            <Link
+                              href={l.href}
+                              className={`block rounded-lg px-3 py-1.5 text-sm transition-colors hover:bg-brand/10 hover:text-brand ${isActive(l.href) ? "text-brand" : "text-text/90"}`}
+                            >
+                              {l.label}
+                            </Link>
+                          </li>
+                        ))}
+                      </ul>
+                      <Link
+                        href={b.hub}
+                        className="mt-auto flex min-h-10 items-center justify-center gap-2 rounded-xl border border-line-strong text-sm font-semibold text-brand transition-colors hover:bg-brand/10"
+                      >
+                        {b.city} Branch page <ArrowRight className="size-4" aria-hidden="true" />
+                      </Link>
+                    </div>
+                  ))}
+                </div>
+              </div>
             </li>
             {NAV_GROUPS.map((g) => (
               <li key={g.label} className="relative" {...hover(g.label)}>
@@ -129,7 +163,6 @@ export function Header() {
                           href={l.href}
                           className={`flex items-center gap-2 rounded-lg px-3 py-2.5 text-sm transition-colors hover:bg-brand/10 hover:text-brand ${isActive(l.href) ? "text-brand" : "text-text/90"}`}
                         >
-                          {g.label === "Branches" ? <MapPin className="size-4 text-brand" aria-hidden="true" /> : null}
                           {l.label}
                           <BrandLogos text={l.label} />
                         </Link>
@@ -201,13 +234,34 @@ export function Header() {
           <Link href="/" className="border-b border-line py-3.5 font-medium">
             Home
           </Link>
+          <DrawerGroup label="Branches" open={mobileGroup === "Branches"} onToggle={() => setMobileGroup(mobileGroup === "Branches" ? null : "Branches")}>
+            <div className="mb-3 rounded-xl border border-line px-4">
+              {BRANCH_MENU.map((b) => (
+                <DrawerGroup key={b.city} label={b.city} open={mobileBranch === b.city} onToggle={() => setMobileBranch(mobileBranch === b.city ? null : b.city)}>
+                  <ul className="pb-3">
+                    <li>
+                      <Link href={b.hub} className="flex min-h-11 items-center gap-2 text-sm font-semibold text-brand">
+                        <MapPin className="size-4" aria-hidden="true" /> {b.city} Branch page
+                      </Link>
+                    </li>
+                    {b.courses.map((l) => (
+                      <li key={l.href}>
+                        <Link href={l.href} className="flex items-center py-2.5 pl-3 text-sm text-muted hover:text-brand">
+                          {l.label}
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                </DrawerGroup>
+              ))}
+            </div>
+          </DrawerGroup>
           {NAV_GROUPS.map((g) => (
             <DrawerGroup key={g.label} label={g.label} open={mobileGroup === g.label} onToggle={() => setMobileGroup(mobileGroup === g.label ? null : g.label)}>
               <ul className="pb-3">
                 {g.links.map((l) => (
                   <li key={l.href}>
                     <Link href={l.href} className="flex items-center gap-2 py-2.5 pl-3 text-sm text-muted hover:text-brand">
-                      {g.label === "Branches" ? <MapPin className="size-4 text-brand" aria-hidden="true" /> : null}
                       {l.label}
                       <BrandLogos text={l.label} />
                     </Link>
